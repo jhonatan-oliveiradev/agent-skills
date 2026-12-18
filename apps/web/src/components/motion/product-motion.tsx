@@ -14,10 +14,10 @@ export function ProductMotion() {
     const header = document.querySelector<HTMLElement>(".site-header");
     const surfaces = [
       [".product-hero", "blue"],
-      [".product-demo", "ink"],
+      [".product-demo", "demo"],
       [".product-thesis", "light"],
       [".product-work", "mist"],
-      [".product-skills", "light"],
+      [".product-skills", "skills"],
       [".product-install", "green"],
       [".product-packs", "pale"],
       [".product-close", "blue"],
@@ -114,16 +114,6 @@ export function ProductMotion() {
     });
 
     media.add("(min-width: 700px) and (prefers-reduced-motion: no-preference)", () => {
-      const leadingCase = root.querySelector<HTMLElement>(".product-case--1");
-      if (leadingCase) {
-        const nodes = leadingCase.querySelectorAll(".product-proof__ping-node");
-        gsap.from(nodes, {
-          x: -18, autoAlpha: 0, duration: 0.55, stagger: 0.13, ease: "power2.out",
-          scrollTrigger: { trigger: leadingCase, start: "top 74%", once: true },
-          onComplete: () => gsap.set(nodes, { clearProps: "transform,opacity,visibility" }),
-        });
-      }
-
       const leadingPack = root.querySelector<HTMLElement>(".product-pack--1");
       const map = leadingPack?.querySelector<HTMLElement>(".product-pack__map");
       if (leadingPack && map) {
