@@ -1,4 +1,3 @@
-import type { LocalizedPack } from "@/lib/catalog";
 import type { Locale } from "@/lib/locales";
 
 const labels = {
@@ -6,21 +5,11 @@ const labels = {
     ping: ["Voice credential", "Voice channel", "Active Space membership", "Credential issued", "Verified at issuance"],
     rocket: ["Dependency review", "Obsolete Cosmic SDK", "Public runtime: payload + local fallback", "Historical migration: native fetch", "Change illustrated; not a code excerpt"],
     motion: ["Motion study", "Eclipse reconstruction", "Continuous motion", "On-demand frame", "Illustration of the reduced-motion behavior"],
-    example: "EXAMPLE WORKFLOW",
-    request: "A new product interface",
-    output: "A reviewable interface system",
-    methods: "METHODS IN THE PACK",
-    sample: "A SAMPLE OF THE METHOD",
   },
   "pt-BR": {
     ping: ["Credencial de voz", "Canal de voz", "Vínculo ativo no Space", "Credencial emitida", "Verificado na emissão"],
     rocket: ["Revisão de dependências", "SDK Cosmic obsoleto", "Runtime público: payload + fallback local", "Migração histórica: fetch nativo", "Mudança ilustrada; não é trecho de código"],
     motion: ["Estudo de movimento", "Reconstrução do eclipse", "Movimento contínuo", "Quadro sob demanda", "Ilustração do comportamento com movimento reduzido"],
-    example: "EXEMPLO DE WORKFLOW",
-    request: "Uma nova interface de produto",
-    output: "Uma interface de produto pronta para revisão",
-    methods: "MÉTODOS DO PACK",
-    sample: "UMA AMOSTRA DO MÉTODO",
   },
 } as const;
 
@@ -98,28 +87,6 @@ export function CaseProofArt({ slug, locale }: Readonly<{ slug: string; locale: 
         <div className="product-proof__frame-labels"><span>{motion[2]}</span><span>{motion[3]}</span></div>
         <figcaption>{motion[4]}</figcaption>
       </figure>
-    </div>
-  );
-}
-
-export function PackMethodMap({ pack, locale, featured }: Readonly<{
-  pack: LocalizedPack;
-  locale: Locale;
-  featured: boolean;
-}>) {
-  const copy = labels[locale];
-  return (
-    <div className={`product-pack__map${featured ? " product-pack__map--featured" : ""}`}>
-      <span className="product-pack__map-label">{featured ? copy.example : copy.methods}</span>
-      {featured && <span className="product-pack__flow-line" aria-hidden="true" />}
-      {featured && <div className="product-pack__request"><span>INPUT / 01</span><strong>{copy.request}</strong></div>}
-      <ol className="product-pack__methods">
-        {pack.skills.slice(0, 3).map((skill, index) => (
-          <li key={skill.slug}><span>0{index + 1}</span><strong>{skill.displayName}</strong><span>↗</span></li>
-        ))}
-      </ol>
-      {featured && <div className="product-pack__output"><span>OUTPUT / 03</span><strong>{copy.output}</strong><span>✓</span></div>}
-      <span className="product-pack__map-foot">{copy.sample} / 03—{String(pack.skills.length).padStart(2, "0")}</span>
     </div>
   );
 }
