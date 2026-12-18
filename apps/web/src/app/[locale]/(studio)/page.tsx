@@ -2,7 +2,7 @@ import type { Metadata, Route } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { resolveLocale } from "@/components/foundation-route";
-import { CaseProofArt, PackMethodMap } from "@/components/home/product-proof-art";
+import { CaseProofArt, PackMethodMap, ProofArrow } from "@/components/home/product-proof-art";
 import { ThesisJourney } from "@/components/home/thesis-journey";
 import { MethodEngine } from "@/components/motion/method-engine";
 import { ProductMotion } from "@/components/motion/product-motion";
@@ -195,15 +195,15 @@ export default async function HomePage({ params }: HomePageProps) {
           <header className="product-section-heading"><div><p className="product-eyebrow">{copy.workLabel}</p><h2 id="work-title" aria-label={locale === "pt-BR" ? "Trabalho real. Decisões rastreáveis." : "Real work. Traceable decisions."}>{copy.workTitle}</h2></div><p>{copy.workText}</p></header>
           <div className="product-work__grid">
             {featuredCases.map((item, index) => (
-              <Link className={`product-case product-case--${index + 1}`} key={item.slug} href={href(`/built-with-skills/${item.slug}`)}>
-                <div className="product-case__top"><span>{item.project.name}</span><span>↗</span></div>
-                <div className="product-case__art"><CaseProofArt index={index} locale={locale} /></div>
+              <Link className={`product-case product-case--${index + 1}`} key={item.slug} href={href(`/built-with-skills/${item.slug}`)} aria-labelledby={`case-${item.slug}`}>
+                <div className="product-case__top"><span>{item.project.name}</span><ProofArrow /></div>
+                <div className="product-case__art"><CaseProofArt slug={item.slug} locale={locale} /></div>
                 <div className="product-case__content">
                   <span>{item.skills.slice(0, 2).map((slug) => slug.replaceAll("-", " ")).join(" / ")}</span>
-                  <h3>{item.title}</h3>
+                  <h3 id={`case-${item.slug}`}>{item.title}</h3>
                   <p>{item.summary || copy.caseFallback}</p>
                   <span className="product-case__result"><small>{copy.resultLabel}</small>{copy.workResults[index]}</span>
-                  <strong>{copy.viewCase} <span aria-hidden="true">↗</span></strong>
+                  <strong>{copy.viewCase} <ProofArrow /></strong>
                 </div>
               </Link>
             ))}
