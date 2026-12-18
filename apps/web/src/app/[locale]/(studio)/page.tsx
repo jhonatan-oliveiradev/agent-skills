@@ -10,6 +10,7 @@ import { getBuiltWithSkillsCases } from "@/lib/built-with-skills";
 import { getCatalog, getLocalizedPacks, getLocalizedSkills } from "@/lib/catalog";
 import { homeManifesto } from "@/lib/home-content";
 import { HeroButton } from "@/registry/cojeev/ui/hero-button";
+import { StatueScene } from "@/components/home/agent-hero/statue-scene";
 import { LivingLink } from "@/registry/cojeev/ui/living-link";
 import { ShapeArtwork } from "@/registry/cojeev/ui/shape-artwork";
 
@@ -17,9 +18,12 @@ type HomePageProps = Readonly<{ params: Promise<{ locale: string }> }>;
 
 const content = {
   en: {
-    marker: "A WORKING SYSTEM FOR AI AGENTS",
-    headline: <>Your agent can do more.<br /><em>Give it a way to.</em></>,
-    intro: "A collection of installable skills that turns a request into a considered process. Better decisions, stronger execution, work you can inspect.",
+    marker: "AN OPEN LIBRARY FOR AI AGENTS",
+    headline: ["Your agent has\ntools.", "Give it\na method."],
+    intro: "Install skills that show your agent what to investigate, how to do the work, and what to check before handing it back.",
+    plate: "01 / THE METHOD",
+    reveal: "Reveal glass",
+    reset: "Show stone",
     discover: "Explore the skills",
     seeHow: "See how it works",
     lab: "THE PRODUCT, IN PRACTICE",
@@ -64,9 +68,12 @@ const content = {
     caseFallback: "An inspectable account of the work, decisions and verification.",
   },
   "pt-BR": {
-    marker: "UM SISTEMA DE TRABALHO PARA AGENTES DE IA",
-    headline: <>Seu agente pode fazer mais.<br /><em>Dê a ele um método.</em></>,
-    intro: "Uma coleção de skills instaláveis que transforma um pedido em um processo pensado. Decisões melhores, execução mais forte e trabalho que você pode inspecionar.",
+    marker: "BIBLIOTECA ABERTA PARA AGENTES DE IA",
+    headline: ["Seu agente\ntem ferramentas.", "Dê a ele\num método."],
+    intro: "Instale skills que orientam seu agente sobre o que investigar, como executar e o que conferir antes de entregar.",
+    plate: "01 / O MÉTODO",
+    reveal: "Revelar o vidro",
+    reset: "Mostrar a pedra",
     discover: "Explorar as skills",
     seeHow: "Veja como funciona",
     lab: "O PRODUTO NA PRÁTICA",
@@ -149,24 +156,17 @@ export default async function HomePage({ params }: HomePageProps) {
       </div>
       <div className="product-scroll-track" aria-hidden="true"><span /></div>
       <ProductMotion />
-      <section className="product-hero" aria-labelledby="product-title">
-        <div className="product-hero__orbit" aria-hidden="true"><span /><span /><span /></div>
-        <div className="product-shell product-hero__inner">
-          <div className="product-hero__copy">
-            <p className="product-kicker"><span className="product-kicker__dot" />{copy.marker}</p>
-            <h1 id="product-title" aria-label={locale === "pt-BR" ? "Seu agente pode fazer mais. Dê a ele um método." : "Your agent can do more. Give it a way to."}>{copy.headline}</h1>
-            <p className="product-hero__intro">{copy.intro}</p>
-            <div className="product-actions">
-              <HeroButton asChild shape="capsule" appearance="ink-sweep" className="studio-hero-button"><Link href={href("/skills")}>{copy.discover}</Link></HeroButton>
-              <LivingLink className="studio-living-link" href="#product-demo" direction="forward" treatment="underline-start">{copy.seeHow}</LivingLink>
-            </div>
+      <section className="product-hero agent-hero" aria-labelledby="product-title">
+        <StatueScene labels={{ reveal: copy.reveal, reset: copy.reset }} />
+        <p className="agent-hero__index" aria-hidden="true"><span /> {copy.plate}</p>
+        <p className="agent-hero__marker">{copy.marker}</p>
+        <h1 id="product-title"><span>{copy.headline[0]}</span>{" "}<span>{copy.headline[1]}</span></h1>
+        <div className="agent-hero__intro">
+          <p>{copy.intro}</p>
+          <div className="agent-hero__actions">
+            <Link href={href("/skills")}>{copy.discover}<svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8" /></svg></Link>
+            <a href="#product-demo">{copy.seeHow}<span aria-hidden="true">↓</span></a>
           </div>
-          <div className="product-hero__graphic" aria-hidden="true">
-            <span className="product-hero__graphic-ring" /><span className="product-hero__graphic-core">a<span>✳</span>s</span>
-            <span className="product-hero__graphic-label product-hero__graphic-label--top">01 / DISCOVER</span>
-            <span className="product-hero__graphic-label product-hero__graphic-label--bottom">02 / BUILD</span>
-          </div>
-          <div className="product-hero__bottom"><span>AGENT SKILLS STUDIO</span><span>{catalog.skills.length} SKILLS&nbsp; · &nbsp;{catalog.packs.length} PACKS</span><span>SCROLL TO EXPLORE ↓</span></div>
         </div>
       </section>
 

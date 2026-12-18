@@ -13,7 +13,7 @@ export function ProductMotion() {
     if (!root) return;
     const header = document.querySelector<HTMLElement>(".site-header");
     const surfaces = [
-      [".product-hero", "blue"],
+      [".agent-hero", "statue"],
       [".product-demo", "demo"],
       [".product-thesis", "light"],
       [".product-work", "mist"],
@@ -36,7 +36,7 @@ export function ProductMotion() {
         const rect = element.getBoundingClientRect();
         return rect.top <= edge && rect.bottom > edge;
       });
-      const tone = current?.tone ?? (window.scrollY > 0 ? sections.at(-1)?.tone : "blue");
+      const tone = current?.tone ?? (window.scrollY > 0 ? sections.at(-1)?.tone : "statue");
       if (tone && header.dataset.productTone !== tone) header.dataset.productTone = tone;
     };
     const onToneScroll = () => {
@@ -48,13 +48,18 @@ export function ProductMotion() {
 
     const media = gsap.matchMedia();
     media.add("(prefers-reduced-motion: no-preference)", () => {
-      gsap.timeline({ delay: 1.08, defaults: { ease: "power3.out" } })
-        .from(root.querySelector(".product-kicker"), { y: 18, autoAlpha: 0, duration: 0.65 })
-        .from(root.querySelector(".product-hero h1"), { y: 35, autoAlpha: 0, duration: 0.85 }, "-=0.35")
-        .from(root.querySelector(".product-hero__intro"), { y: 20, autoAlpha: 0, duration: 0.7 }, "-=0.55")
-        .from(root.querySelector(".product-hero .product-actions"), { y: 16, autoAlpha: 0, duration: 0.65 }, "-=0.45")
-        .from(root.querySelector(".product-hero__graphic"), { scale: 0.9, autoAlpha: 0, duration: 1.15 }, 0.5)
-        .from(root.querySelector(".product-hero__bottom"), { autoAlpha: 0, duration: 0.7 }, 1.15);
+      const hero = root.querySelector(".agent-hero");
+      if (hero) {
+        const beats = [
+          [hero.querySelector(".agent-hero__sculpture"), 10, 0],
+          [hero.querySelector(".agent-hero__marker"), 12, .16],
+          [hero.querySelector("#product-title span:first-child"), 24, .27],
+          [hero.querySelector("#product-title span:last-child"), 24, .46],
+          [hero.querySelector(".agent-hero__intro"), 12, .60],
+        ] as const;
+        const arrival = gsap.timeline({ delay: .95, defaults: { ease: "power3.out" } });
+        for (const [target, y, start] of beats) if (target) arrival.from(target, { y, opacity: 0, duration: .75, clearProps: "transform,opacity" }, start);
+      }
 
       const progress = root.querySelector<HTMLElement>(".product-scroll-track > span");
       if (progress) {
@@ -102,10 +107,10 @@ export function ProductMotion() {
       });
 
       if (window.matchMedia("(min-width: 1060px) and (pointer: fine)").matches) {
-        const graphic = root.querySelector<HTMLElement>(".product-hero__graphic");
+        const graphic = root.querySelector<HTMLElement>(".agent-hero__sculpture");
         if (graphic) {
           gsap.to(graphic, {
-            yPercent: 12,
+            yPercent: 7,
             ease: "none",
             scrollTrigger: { trigger: ".product-hero", start: "top top", end: "bottom top", scrub: 0.7 },
           });
