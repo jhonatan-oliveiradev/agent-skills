@@ -21,7 +21,7 @@ export function ProductMotion() {
       [".product-work", "mist"],
       [".product-skills", "gallery"],
       [".product-install", "green"],
-      [".product-packs", "pale"],
+      [".product-packs", "packs"],
       [".product-close", "blue"],
       [".site-footer", "ink"],
     ] as const;
@@ -75,7 +75,7 @@ export function ProductMotion() {
       }
 
       const storyBlocks = root.querySelectorAll<HTMLElement>(
-        ".product-demo__copy, .product-thesis__lead, .product-section-heading:not(.product-skills .product-section-heading), .product-install__intro, .product-close__inner",
+        ".product-demo__copy, .product-thesis__lead, .product-section-heading:not(.product-skills .product-section-heading, .product-packs .product-section-heading), .product-install__intro, .product-close__inner",
       );
       const entryBlur = window.matchMedia("(min-width: 700px)").matches ? 9 : 0;
       storyBlocks.forEach((block) => {
@@ -95,7 +95,7 @@ export function ProductMotion() {
         );
       });
 
-      const groups = ["[data-method-table]", ".product-thesis__step", ".product-thesis__preview", ".product-case", ".product-skill", ".product-pack", ".product-install__detail"];
+      const groups = ["[data-method-table]", ".product-thesis__step", ".product-thesis__preview", ".product-case", ".product-skill", ".product-install__detail"];
       groups.forEach((selector) => {
         root.querySelectorAll<HTMLElement>(selector).forEach((element, index) => {
           gsap.from(element, {
