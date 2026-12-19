@@ -48,6 +48,7 @@ import "../../method-artifacts.css";
 import "../../product-showcase.css";
 import "../../pack-workshop.css";
 import "../../agent-hero.css";
+import "../../agent-thesis.css";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { resolveLocale } from "@/components/foundation-route";

@@ -4,7 +4,7 @@ import Link from "next/link";
 import { resolveLocale } from "@/components/foundation-route";
 import { CaseProofArt, ProofArrow } from "@/components/home/product-proof-art";
 import { PackWorkshop } from "@/components/home/pack-workshop";
-import { ThesisJourney } from "@/components/home/thesis-journey";
+import { AgentThesis } from "@/components/home/agent-thesis";
 import { MethodEngine } from "@/components/motion/method-engine";
 import { ProductMotion } from "@/components/motion/product-motion";
 import { getBuiltWithSkillsCases } from "@/lib/built-with-skills";
@@ -29,14 +29,6 @@ const content = {
     lab: "THE PRODUCT, IN PRACTICE",
     labTitle: "A skill changes the way the work gets done.",
     labText: "Choose a discipline. See an illustrative deliverable take shape from the brief and the method. Then inspect the skill behind it.",
-    thesisLabel: "WHY IT EXISTS",
-    thesis: <>A good result starts <em>before</em> the first output.</>,
-    thesisText: "Skills give your agent a repeatable way to investigate, decide, build and verify. The instructions, boundaries and source stay open for you to inspect.",
-    principles: [
-      { title: "Understand the brief", text: "Establish context and constraints before making anything." },
-      { title: "Work with a method", text: "Follow a clear process shaped for the task, not a generic response." },
-      { title: "Show the evidence", text: "Make decisions and the finished work possible to review." },
-    ],
     workLabel: "BUILT WITH SKILLS",
     workTitle: <>Real work.<br /><em>Traceable decisions.</em></>,
     workText: "See where these methods were used in actual projects. Each case documents the problem, the decisions and the evidence.",
@@ -78,14 +70,6 @@ const content = {
     lab: "O PRODUTO NA PRÁTICA",
     labTitle: "Uma skill muda a forma de fazer o trabalho.",
     labText: "Escolha uma disciplina. Veja uma entrega ilustrativa nascer do pedido e do método. Depois, explore a skill por trás dela.",
-    thesisLabel: "POR QUE EXISTE",
-    thesis: <>Um bom resultado começa <em>antes</em> da primeira entrega.</>,
-    thesisText: "As skills dão ao agente um caminho repetível para investigar, decidir, construir e verificar. Instruções, limites e código-fonte ficam abertos para inspeção.",
-    principles: [
-      { title: "Entenda o pedido", text: "Estabeleça contexto e restrições antes de criar qualquer coisa." },
-      { title: "Trabalhe com método", text: "Siga um processo próprio para a tarefa, em vez de uma resposta genérica." },
-      { title: "Mostre as evidências", text: "Torne as decisões e o resultado possíveis de revisar." },
-    ],
     workLabel: "FEITO COM SKILLS",
     workTitle: <>Trabalho real.<br /><em>Decisões rastreáveis.</em></>,
     workText: "Veja onde estes métodos foram usados em projetos reais. Cada caso documenta o problema, as decisões e as evidências.",
@@ -169,6 +153,8 @@ export default async function HomePage({ params }: HomePageProps) {
         </div>
       </section>
 
+      <AgentThesis locale={locale} />
+
       <section className="product-demo" id="product-demo" aria-labelledby="demo-title">
         <div className="product-shell product-demo__grid">
           <div className="product-demo__copy">
@@ -178,14 +164,6 @@ export default async function HomePage({ params }: HomePageProps) {
             <div className="product-demo__number" aria-hidden="true">01 — 03</div>
           </div>
           <MethodEngine copy={homeManifesto[locale].engine} metrics={[`${catalog.skills.length} skills`, `${catalog.packs.length} packs`]} locale={locale} />
-        </div>
-      </section>
-
-      <section className="product-thesis" aria-labelledby="thesis-title">
-        <ShapeArtwork className="studio-artwork studio-artwork--thesis" name="seed-wing" tone="blue" rotation={-24} shadow echo ambient morphTo="pebble-tall" morphDuration={16} />
-        <div className="product-shell">
-          <div className="product-thesis__lead"><p className="product-eyebrow">{copy.thesisLabel}</p><h2 id="thesis-title">{copy.thesis}</h2><p>{copy.thesisText}</p></div>
-          <ThesisJourney locale={locale} principles={copy.principles} />
         </div>
       </section>
 
