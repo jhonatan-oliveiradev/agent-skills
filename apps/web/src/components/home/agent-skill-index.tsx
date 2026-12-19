@@ -7,11 +7,11 @@ import { useState } from "react";
 import styles from "./agent-skill-index.module.css";
 
 type Locale = "en" | "pt-BR";
-type Skill = Readonly<{ slug: string; displayName: string; primaryBenefit: string; category: string; href: Route }>;
+type Skill = Readonly<{ slug: string; displayName: string; href: Route }>;
 
 const copy = {
-  en: { preview: "Preview", open: "Open skill", sphere: "Armillary sphere", column: "Fragment of a column", knight: "Chess knight" },
-  "pt-BR": { preview: "Prévia", open: "Abrir skill", sphere: "Esfera armilar", column: "Fragmento de coluna", knight: "Cavalo de xadrez" },
+  en: { preview: "Preview", open: "Open skill" },
+  "pt-BR": { preview: "Prévia", open: "Abrir skill" },
 } as const;
 
 const pieces = {
@@ -46,21 +46,11 @@ export function AgentSkillIndex({ skills, locale }: Readonly<{ skills: Skill[]; 
               aria-label={`${labels.preview}: ${skill.displayName}`}
               aria-pressed={selected === index}
               aria-controls="skill-art-stage"
-              onFocus={() => setSelected(index)}
               onClick={() => setSelected(index)}
             >
               <span className={styles.number}>{plate(index)}</span>
-              <span className={styles.entry}>
-                <span className={styles.category}>{skill.category}</span>
-                <span className={styles.title}>{skill.displayName}</span>
-                <span className={styles.benefit}>{skill.primaryBenefit}</span>
-              </span>
+              <span className={styles.title}>{skill.displayName}</span>
             </button>
-            <Link className={styles.open} href={skill.href} aria-label={`${labels.open}: ${skill.displayName}`} onFocus={() => setSelected(index)}>
-              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none">
-                <path d="M4 14L14 4M6 4h8v8" stroke="currentColor" strokeWidth="1.35" strokeLinecap="round" strokeLinejoin="round" />
-              </svg>
-            </Link>
           </li>
         ))}
       </ol>
@@ -84,10 +74,10 @@ export function AgentSkillIndex({ skills, locale }: Readonly<{ skills: Skill[]; 
             );
           })}
         </div>
-        <figcaption className={styles.caption}>
-          <span>{plate(selected)} / {pieceFor(active.slug) ? labels[pieceFor(active.slug)] : active.displayName}</span>
-        </figcaption>
       </figure>
+      <Link className={styles.detail} href={active.href} aria-label={`${labels.open}: ${active.displayName}`}>
+        {labels.open}
+      </Link>
     </div>
   );
 }

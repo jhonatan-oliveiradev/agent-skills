@@ -10,8 +10,6 @@ import { MethodEngine } from "@/components/motion/method-engine";
 import { ProductMotion } from "@/components/motion/product-motion";
 import { getBuiltWithSkillsCases } from "@/lib/built-with-skills";
 import { getCatalog, getLocalizedPacks, getLocalizedSkills } from "@/lib/catalog";
-import { editorialMethodsCopy } from "@/lib/editorial-methods-copy";
-import { messages } from "@/lib/messages";
 import { homeManifesto } from "@/lib/home-content";
 import { HeroButton } from "@/registry/cojeev/ui/hero-button";
 import { StatueScene } from "@/components/home/agent-hero/statue-scene";
@@ -39,7 +37,7 @@ const content = {
     resultLabel: "VERIFIED RESULT",
     viewCase: "Read the case",
     allCases: "Explore all cases",
-    skillsTitle: "Skills for your next project.",
+    skillsTitle: "Skill index",
     allSkills: "Browse all skills",
     installLabel: "FROM INTEREST TO PRACTICE",
     installTitle: <>A method you can <em>actually use.</em></>,
@@ -77,7 +75,7 @@ const content = {
     resultLabel: "RESULTADO VERIFICADO",
     viewCase: "Ler o case",
     allCases: "Explorar todos os cases",
-    skillsTitle: "Skills para o seu próximo projeto.",
+    skillsTitle: "Índice de skills",
     allSkills: "Ver todas as skills",
     installLabel: "DA DESCOBERTA À PRÁTICA",
     installTitle: <>Um método para <em>usar de verdade.</em></>,
@@ -115,10 +113,6 @@ export async function generateMetadata({ params }: HomePageProps): Promise<Metad
 export default async function HomePage({ params }: HomePageProps) {
   const locale = await resolveLocale(params);
   const copy = content[locale];
-  const categoryNames: Readonly<Record<string, string>> = {
-    ...messages[locale].skillsCatalog.categories,
-    ...editorialMethodsCopy[locale].categoryLabels,
-  };
   const catalog = getCatalog();
   const skills = getLocalizedSkills(locale);
   const packs = getLocalizedPacks(locale).filter((pack) => pack.status === "active");
@@ -199,12 +193,10 @@ export default async function HomePage({ params }: HomePageProps) {
             skills={featured.map((skill) => ({
               slug: skill.slug,
               displayName: skill.displayName,
-              category: categoryNames[skill.category] ?? skill.category.replaceAll("-", " "),
-              primaryBenefit: skill.primaryBenefit,
               href: href(`/skills/${skill.slug}`),
             }))}
           />
-          <Link className="product-inline-link" href={href("/skills")}>{copy.allSkills}<ProofArrow /></Link>
+          <Link className="product-inline-link" href={href("/skills")}>{copy.allSkills}</Link>
         </div>
       </section>
 
