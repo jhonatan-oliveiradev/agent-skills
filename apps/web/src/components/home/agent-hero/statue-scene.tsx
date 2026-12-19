@@ -122,7 +122,7 @@ export function StatueScene({ materialLabel }: { materialLabel: string }) {
   return (
     <>
       <div className="agent-hero__light" aria-hidden="true">
-        <ParticleRays className="agent-hero__rays" color="#86e69a" particleColor="#a1caff" intensity={.9} spread={1.77} length={1.34} sway={13} particleCount={7600} rippleStrength={0} sparkle={0} speed={0.74} />
+        <ParticleRays className="agent-hero__rays" color="#86e69a" particleColor="#a1caff" intensity={.9} spread={1.77} length={1.34} particleCount={6200} particleSize={1.13} rippleStrength={0} sparkle={0} speed={0.92} />
       </div>
       <div className="agent-hero__scene" ref={scene}>
         <button type="button" className="agent-hero__sculpture" ref={sculpture} aria-label={materialLabel} aria-pressed={glass} onClick={() => setGlass((value) => !value)}>

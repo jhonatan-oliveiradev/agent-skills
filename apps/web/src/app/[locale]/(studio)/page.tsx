@@ -1,15 +1,17 @@
 import type { Metadata, Route } from "next";
+import { AgentSkillIndex } from "@/components/home/agent-skill-index";
 import Image from "next/image";
 import Link from "next/link";
 import { resolveLocale } from "@/components/foundation-route";
 import { CaseProofArt, ProofArrow } from "@/components/home/product-proof-art";
 import { PackWorkshop } from "@/components/home/pack-workshop";
-import { ThesisJourney } from "@/components/home/thesis-journey";
-import { MethodEngine } from "@/components/motion/method-engine";
+import { AgentThesis } from "@/components/home/agent-thesis";
+import { AgentMethod } from "@/components/home/agent-method";
+import { methodCopy } from "@/components/home/agent-method-copy";
+import methodStyles from "@/components/home/agent-method.module.css";
 import { ProductMotion } from "@/components/motion/product-motion";
 import { getBuiltWithSkillsCases } from "@/lib/built-with-skills";
-import { getCatalog, getLocalizedPacks, getLocalizedSkills } from "@/lib/catalog";
-import { homeManifesto } from "@/lib/home-content";
+import { getLocalizedPacks, getLocalizedSkills } from "@/lib/catalog";
 import { HeroButton } from "@/registry/cojeev/ui/hero-button";
 import { StatueScene } from "@/components/home/agent-hero/statue-scene";
 import { LivingLink } from "@/registry/cojeev/ui/living-link";
@@ -26,17 +28,6 @@ const content = {
     surface: "Glass sculpture",
     discover: "Explore the skills",
     seeHow: "See how it works",
-    lab: "THE PRODUCT, IN PRACTICE",
-    labTitle: "A skill changes the way the work gets done.",
-    labText: "Choose a discipline. See an illustrative deliverable take shape from the brief and the method. Then inspect the skill behind it.",
-    thesisLabel: "WHY IT EXISTS",
-    thesis: <>A good result starts <em>before</em> the first output.</>,
-    thesisText: "Skills give your agent a repeatable way to investigate, decide, build and verify. The instructions, boundaries and source stay open for you to inspect.",
-    principles: [
-      { title: "Understand the brief", text: "Establish context and constraints before making anything." },
-      { title: "Work with a method", text: "Follow a clear process shaped for the task, not a generic response." },
-      { title: "Show the evidence", text: "Make decisions and the finished work possible to review." },
-    ],
     workLabel: "BUILT WITH SKILLS",
     workTitle: <>Real work.<br /><em>Traceable decisions.</em></>,
     workText: "See where these methods were used in actual projects. Each case documents the problem, the decisions and the evidence.",
@@ -44,10 +35,7 @@ const content = {
     resultLabel: "VERIFIED RESULT",
     viewCase: "Read the case",
     allCases: "Explore all cases",
-    skillsLabel: "START SOMEWHERE",
-    skillsTitle: "Pick the capability your next project needs.",
-    skillsText: "One skill for a focused job. Each has its own scope, guidance and installation path.",
-    skillAction: "Explore skill",
+    skillsTitle: "Skill index",
     allSkills: "Browse all skills",
     installLabel: "FROM INTEREST TO PRACTICE",
     installTitle: <>A method you can <em>actually use.</em></>,
@@ -75,17 +63,6 @@ const content = {
     surface: "Escultura de vidro",
     discover: "Explorar as skills",
     seeHow: "Veja como funciona",
-    lab: "O PRODUTO NA PRÁTICA",
-    labTitle: "Uma skill muda a forma de fazer o trabalho.",
-    labText: "Escolha uma disciplina. Veja uma entrega ilustrativa nascer do pedido e do método. Depois, explore a skill por trás dela.",
-    thesisLabel: "POR QUE EXISTE",
-    thesis: <>Um bom resultado começa <em>antes</em> da primeira entrega.</>,
-    thesisText: "As skills dão ao agente um caminho repetível para investigar, decidir, construir e verificar. Instruções, limites e código-fonte ficam abertos para inspeção.",
-    principles: [
-      { title: "Entenda o pedido", text: "Estabeleça contexto e restrições antes de criar qualquer coisa." },
-      { title: "Trabalhe com método", text: "Siga um processo próprio para a tarefa, em vez de uma resposta genérica." },
-      { title: "Mostre as evidências", text: "Torne as decisões e o resultado possíveis de revisar." },
-    ],
     workLabel: "FEITO COM SKILLS",
     workTitle: <>Trabalho real.<br /><em>Decisões rastreáveis.</em></>,
     workText: "Veja onde estes métodos foram usados em projetos reais. Cada caso documenta o problema, as decisões e as evidências.",
@@ -93,10 +70,7 @@ const content = {
     resultLabel: "RESULTADO VERIFICADO",
     viewCase: "Ler o case",
     allCases: "Explorar todos os cases",
-    skillsLabel: "COMECE POR AQUI",
-    skillsTitle: "Escolha o recurso que seu próximo projeto precisa.",
-    skillsText: "Uma skill para uma tarefa específica. Cada uma tem escopo, instruções e seu próprio caminho de instalação.",
-    skillAction: "Conhecer a skill",
+    skillsTitle: "Índice de skills",
     allSkills: "Ver todas as skills",
     installLabel: "DA DESCOBERTA À PRÁTICA",
     installTitle: <>Um método para <em>usar de verdade.</em></>,
@@ -134,7 +108,6 @@ export async function generateMetadata({ params }: HomePageProps): Promise<Metad
 export default async function HomePage({ params }: HomePageProps) {
   const locale = await resolveLocale(params);
   const copy = content[locale];
-  const catalog = getCatalog();
   const skills = getLocalizedSkills(locale);
   const packs = getLocalizedPacks(locale).filter((pack) => pack.status === "active");
   const cases = getBuiltWithSkillsCases(locale);
@@ -169,23 +142,15 @@ export default async function HomePage({ params }: HomePageProps) {
         </div>
       </section>
 
-      <section className="product-demo" id="product-demo" aria-labelledby="demo-title">
-        <div className="product-shell product-demo__grid">
-          <div className="product-demo__copy">
-            <p className="product-eyebrow">{copy.lab}</p>
-            <h2 id="demo-title">{copy.labTitle}</h2>
-            <p>{copy.labText}</p>
-            <div className="product-demo__number" aria-hidden="true">01 — 03</div>
-          </div>
-          <MethodEngine copy={homeManifesto[locale].engine} metrics={[`${catalog.skills.length} skills`, `${catalog.packs.length} packs`]} locale={locale} />
-        </div>
-      </section>
+      <AgentThesis locale={locale} />
 
-      <section className="product-thesis" aria-labelledby="thesis-title">
-        <ShapeArtwork className="studio-artwork studio-artwork--thesis" name="seed-wing" tone="blue" rotation={-24} shadow echo ambient morphTo="pebble-tall" morphDuration={16} />
-        <div className="product-shell">
-          <div className="product-thesis__lead"><p className="product-eyebrow">{copy.thesisLabel}</p><h2 id="thesis-title">{copy.thesis}</h2><p>{copy.thesisText}</p></div>
-          <ThesisJourney locale={locale} principles={copy.principles} />
+      <section className={`product-demo ${methodStyles.productSurface}`} id="product-demo" aria-labelledby="demo-title">
+        <div className={`product-shell ${methodStyles.composition}`}>
+          <div className={`product-demo__copy ${methodStyles.heading}`}>
+            <h2 id="demo-title">{methodCopy[locale].title}</h2>
+            <p>{methodCopy[locale].example}</p>
+          </div>
+          <AgentMethod locale={locale} />
         </div>
       </section>
 
@@ -211,11 +176,19 @@ export default async function HomePage({ params }: HomePageProps) {
         </div>
       </section>
 
-      <section className="product-skills" aria-labelledby="skills-title">
+      <section className="product-skills agent-gallery-index" aria-labelledby="skills-title">
+        <span className="agent-gallery-pattern agent-gallery-pattern--index" data-gallery-pattern aria-hidden="true" />
         <div className="product-shell">
-          <header className="product-section-heading"><div><p className="product-eyebrow">{copy.skillsLabel}</p><h2 id="skills-title">{copy.skillsTitle}</h2></div><p>{copy.skillsText}</p></header>
-          <div className="product-skills__list">{featured.map((skill, index) => <Link className="product-skill" href={href(`/skills/${skill.slug}`)} key={skill.slug}><span className="product-skill__number">0{index + 1}</span><div><span className="product-skill__category">{skill.category}</span><h3>{skill.displayName}</h3><p>{skill.primaryBenefit}</p></div><span className="product-skill__arrow" aria-label={copy.skillAction}>↗</span></Link>)}</div>
-          <Link className="product-inline-link" href={href("/skills")}>{copy.allSkills}<span aria-hidden="true">↗</span></Link>
+          <header className="product-section-heading"><h2 id="skills-title">{copy.skillsTitle}</h2></header>
+          <AgentSkillIndex
+            locale={locale}
+            skills={featured.map((skill) => ({
+              slug: skill.slug,
+              displayName: skill.displayName,
+              href: href(`/skills/${skill.slug}`),
+            }))}
+          />
+          <Link className="product-inline-link" href={href("/skills")}>{copy.allSkills}</Link>
         </div>
       </section>
 

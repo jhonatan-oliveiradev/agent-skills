@@ -12,8 +12,12 @@ async function readHome() {
 describe("Product home composition", () => {
   it("moves from promise to method, evidence, skills, packs and installation", async () => {
     const source = await readHome();
-    const sections = ["product-hero", "product-demo", "product-thesis", "product-work", "product-skills", "product-packs", "product-close"];
-    const locations = sections.map((section) => source.indexOf(`className="${section}"`));
+    const sections = [
+      'id="product-title"', "<AgentThesis ", 'id="product-demo"', 'className="product-work"',
+      'aria-labelledby="skills-title"', 'aria-labelledby="install-title"',
+      'className="product-packs"', 'className="product-close"',
+    ];
+    const locations = sections.map((marker) => source.indexOf(marker));
     expect(locations.every((index) => index >= 0)).toBe(true);
     expect(locations).toEqual([...locations].sort((a, b) => a - b));
     expect(source).toContain('href={href("/getting-started")}');

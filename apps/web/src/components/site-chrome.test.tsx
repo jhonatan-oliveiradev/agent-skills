@@ -109,25 +109,31 @@ describe("editorial site chrome", () => {
   });
 
   it.each([
-    ["en", "Methods only matter when they change the work.", "Explore", "Project", "Source", "Methods", "OPEN METHODS · 66 SKILLS · 13 PACKS"],
-    ["pt-BR", "Métodos só têm valor quando mudam o trabalho.", "Explorar", "Projeto", "Origem", "Métodos", "MÉTODOS ABERTOS · 66 SKILLS · 13 PACKS"],
-  ] as const)("turns the %s footer into end matter and a colophon", (locale, manifesto, explore, project, source, methodsLabel, provenance) => {
+    ["en", "Explore", "Project", "Source", "Methods"],
+    ["pt-BR", "Explorar", "Projeto", "Origem", "Métodos"],
+  ] as const)("keeps the %s shoreline footer navigable", (locale, explore, project, source, methodsLabel) => {
     const { container } = render(<SiteFooter locale={locale} />);
 
-    const footer = container.querySelector<HTMLElement>('[data-footer-mode="end-matter"]');
-    expect(footer).toBeInTheDocument();
-    expect(screen.getByRole("heading", { name: manifesto })).toBeInTheDocument();
-    expect(screen.getByText(explore)).toBeInTheDocument();
-    expect(screen.getByText(project)).toBeInTheDocument();
-    expect(screen.getByText(source)).toBeInTheDocument();
+    const footer = screen.getByRole("contentinfo");
+    expect(footer).toHaveAttribute("data-footer-mode", "ocean");
+    expect(within(footer).getByRole("link", { name: "Agent Skills" })).toHaveAttribute("href", `/${locale}`);
+    expect(within(footer).getByRole("heading", { name: explore })).toBeInTheDocument();
+    expect(within(footer).getByRole("heading", { name: project })).toBeInTheDocument();
+    expect(within(footer).getByRole("heading", { name: source })).toBeInTheDocument();
+    expect(footer.querySelector(`a[href="/${locale}/skills"]`)).toBeInTheDocument();
+    expect(footer.querySelector(`a[href="/${locale}/getting-started"]`)).toBeInTheDocument();
+    expect(within(footer).getByRole("link", { name: "GitHub" })).toHaveAttribute(
+      "href", "https://github.com/jhonatan-oliveiradev/agent-skills",
+    );
 
-    expect(footer?.querySelector(".site-footer__wordmark-wrap")).toBeNull();
-
-    const collection = footer?.querySelector<HTMLElement>(".site-footer__collection");
+    const collection = footer.querySelector<HTMLElement>(".ocean-footer__collection");
     expect(collection).toBeInTheDocument();
     expect(within(collection!).getByText(methodsLabel)).toBeInTheDocument();
-    expect(within(collection!).getByText(/66 skills/i)).toBeInTheDocument();
-    expect(within(collection!).getByText(/13 packs|13 pacotes/i)).toBeInTheDocument();
-    expect(footer).toHaveTextContent(provenance);
+    expect(within(collection!).getByText("66")).toBeInTheDocument();
+    expect(within(collection!).getByText("13")).toBeInTheDocument();
+    expect(footer).toHaveTextContent(/© \d{4} Agent Skills Studio/);
+    const water = container.querySelector(".ocean-footer__water");
+    expect(water).toHaveAttribute("aria-hidden", "true");
+    expect(water?.querySelectorAll("defs path")).toHaveLength(5);
   });
 });
