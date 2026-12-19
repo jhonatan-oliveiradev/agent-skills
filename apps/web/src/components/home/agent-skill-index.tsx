@@ -10,8 +10,8 @@ type Locale = "en" | "pt-BR";
 type Skill = Readonly<{ slug: string; displayName: string; primaryBenefit: string; category: string; href: Route }>;
 
 const copy = {
-  en: { exhibition: "Pieces from the collection", preview: "Preview", open: "Open skill", sphere: "Armillary sphere", column: "Fragment of a column", knight: "Chess knight" },
-  "pt-BR": { exhibition: "Peças da coleção", preview: "Prévia", open: "Abrir skill", sphere: "Esfera armilar", column: "Fragmento de coluna", knight: "Cavalo de xadrez" },
+  en: { preview: "Preview", open: "Open skill", sphere: "Armillary sphere", column: "Fragment of a column", knight: "Chess knight" },
+  "pt-BR": { preview: "Prévia", open: "Abrir skill", sphere: "Esfera armilar", column: "Fragmento de coluna", knight: "Cavalo de xadrez" },
 } as const;
 
 const pieces = {
@@ -65,7 +65,7 @@ export function AgentSkillIndex({ skills, locale }: Readonly<{ skills: Skill[]; 
         ))}
       </ol>
       <figure className={styles.stage} id="skill-art-stage">
-        <div className={styles.view} aria-hidden="true">
+        <div className={styles.view} data-gallery-stage-art aria-hidden="true">
           {skills.map((skill, index) => {
             const piece = pieceFor(skill.slug);
             if (!piece) return null;
@@ -85,7 +85,6 @@ export function AgentSkillIndex({ skills, locale }: Readonly<{ skills: Skill[]; 
           })}
         </div>
         <figcaption className={styles.caption}>
-          <span>{labels.exhibition}</span>
           <span>{plate(selected)} / {pieceFor(active.slug) ? labels[pieceFor(active.slug)] : active.displayName}</span>
         </figcaption>
       </figure>

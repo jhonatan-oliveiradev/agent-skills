@@ -5,6 +5,8 @@ import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
+import { animateAgentGallery } from "./agent-gallery-motion";
+
 gsap.registerPlugin(useGSAP, ScrollTrigger);
 
 export function ProductMotion() {
@@ -15,9 +17,9 @@ export function ProductMotion() {
     const surfaces = [
       [".agent-hero", "statue"],
       [".product-demo", "demo"],
-      [".product-thesis", "light"],
+      [".agent-thesis", "gallery"],
       [".product-work", "mist"],
-      [".product-skills", "skills"],
+      [".product-skills", "gallery"],
       [".product-install", "green"],
       [".product-packs", "pale"],
       [".product-close", "blue"],
@@ -48,6 +50,8 @@ export function ProductMotion() {
 
     const media = gsap.matchMedia();
     media.add("(prefers-reduced-motion: no-preference)", () => {
+      animateAgentGallery(root);
+
       const hero = root.querySelector(".agent-hero");
       if (hero) {
         const beats = [
@@ -71,7 +75,7 @@ export function ProductMotion() {
       }
 
       const storyBlocks = root.querySelectorAll<HTMLElement>(
-        ".product-demo__copy, .product-thesis__lead, .product-section-heading, .product-install__intro, .product-close__inner",
+        ".product-demo__copy, .product-thesis__lead, .product-section-heading:not(.product-skills .product-section-heading), .product-install__intro, .product-close__inner",
       );
       const entryBlur = window.matchMedia("(min-width: 700px)").matches ? 9 : 0;
       storyBlocks.forEach((block) => {

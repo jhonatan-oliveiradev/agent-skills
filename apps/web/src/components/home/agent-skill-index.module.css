@@ -1,21 +1,14 @@
 .index {
-  --index-ink: #182838;
-  --index-muted: #496174;
-  --index-accent: #3159ad;
-  --index-rule: #b6c3c7;
-  --index-mark: #e5e9ff;
+  --index-ink: #17191c;
+  --index-muted: #53545a;
+  --index-accent: #30323b;
+  --index-rule: #d8d9dc;
+  --index-mark: #f4f4f5;
   display: grid;
   grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
   gap: clamp(1.25rem, 4.4vw, 5rem);
   align-items: start;
   margin-block-end: clamp(2rem, 6vw, 5rem);
-}
-:global(.dark) .index {
-  --index-ink: #f0f4f3;
-  --index-muted: #b9c9d6;
-  --index-accent: #a1caff;
-  --index-rule: #536778;
-  --index-mark: #233347;
 }
 .rows {
   list-style: none;
@@ -32,6 +25,7 @@
   transition: background-color .28s ease-in-out;
 }
 .row[data-active="true"] { background-color: var(--index-mark); }
+.row[data-active="true"] .number { font-weight: 700; }
 .preview {
   display: grid;
   grid-template-columns: clamp(2rem, 5vw, 4rem) minmax(0, 1fr);
@@ -77,17 +71,15 @@
   border-radius: 100%;
   transition: background-color .28s ease-in-out, color .28s ease-in-out;
 }
-.open:is(:hover, :focus-visible) { background-color: var(--index-ink); color: var(--index-mark); }
+.open:is(:hover, :focus-visible) { background-color: #ebebee; }
 .stage {
   position: sticky;
   inset-block-start: 5.5rem;
   margin: 0;
   padding: clamp(.9rem, 2vw, 1.5rem);
-  color: #f0f4f3;
-  background:
-    linear-gradient(#8da4c04f, #8da4c04f) center / 1px 100% no-repeat,
-    linear-gradient(135deg, #21354d, #101a27 62%);
-  border: 1px solid #7d93b08a;
+  color: #17191c;
+  background: radial-gradient(ellipse 48% 53% at 50% 53%, #eeeef0 1%, #fafafb 62%, #fff 100%);
+  border-bottom: 1px solid var(--index-rule);
   isolation: isolate;
 }
 .view {
@@ -99,7 +91,8 @@
 }
 .art {
   object-fit: contain;
-  mix-blend-mode: screen;
+  filter: grayscale(1) invert(1) contrast(1.15);
+  mix-blend-mode: multiply;
   opacity: 0;
   transform: translateY(.5rem) scale(.98);
   transition: opacity 420ms ease-in-out, transform 500ms cubic-bezier(.2,.7,.2,1);
@@ -114,10 +107,8 @@
   gap: .5rem 1rem;
   padding-block-start: .7rem;
   margin-block-start: .5rem;
-  border-block-start: 1px solid #8da4c069;
-  color: #cfdaee;
+  color: var(--index-muted);
 }
-.caption span:last-child { color: #a1caff; }
 
 @media (max-width: 760px) {
   .index { grid-template-columns: minmax(0, 1fr); gap: 1rem; }

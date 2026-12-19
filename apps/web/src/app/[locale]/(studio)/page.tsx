@@ -39,9 +39,7 @@ const content = {
     resultLabel: "VERIFIED RESULT",
     viewCase: "Read the case",
     allCases: "Explore all cases",
-    skillsLabel: "START SOMEWHERE",
-    skillsTitle: "Pick the capability your next project needs.",
-    skillsText: "One skill for a focused job. Each has its own scope, guidance and installation path.",
+    skillsTitle: "Skills for your next project.",
     allSkills: "Browse all skills",
     installLabel: "FROM INTEREST TO PRACTICE",
     installTitle: <>A method you can <em>actually use.</em></>,
@@ -79,9 +77,7 @@ const content = {
     resultLabel: "RESULTADO VERIFICADO",
     viewCase: "Ler o case",
     allCases: "Explorar todos os cases",
-    skillsLabel: "COMECE POR AQUI",
-    skillsTitle: "Escolha o recurso que seu próximo projeto precisa.",
-    skillsText: "Uma skill para uma tarefa específica. Cada uma tem escopo, instruções e seu próprio caminho de instalação.",
+    skillsTitle: "Skills para o seu próximo projeto.",
     allSkills: "Ver todas as skills",
     installLabel: "DA DESCOBERTA À PRÁTICA",
     installTitle: <>Um método para <em>usar de verdade.</em></>,
@@ -194,9 +190,10 @@ export default async function HomePage({ params }: HomePageProps) {
         </div>
       </section>
 
-      <section className="product-skills" aria-labelledby="skills-title">
+      <section className="product-skills agent-gallery-index" aria-labelledby="skills-title">
+        <span className="agent-gallery-pattern agent-gallery-pattern--index" data-gallery-pattern aria-hidden="true" />
         <div className="product-shell">
-          <header className="product-section-heading"><div><p className="product-eyebrow">{copy.skillsLabel}</p><h2 id="skills-title">{copy.skillsTitle}</h2></div><p>{copy.skillsText}</p></header>
+          <header className="product-section-heading"><h2 id="skills-title">{copy.skillsTitle}</h2></header>
           <AgentSkillIndex
             locale={locale}
             skills={featured.map((skill) => ({

@@ -1,9 +1,9 @@
-/* The threshold takes the blue opening into the quieter Gesso Noturno room. */
+/* Match the printed grounds of the gallery in either interface theme. */
 #main-content .product-home .agent-thesis {
-  --thesis-wall: #101a27;
-  --thesis-stone: #f0f4f3;
-  --thesis-muted: #bdcbd7;
-  --thesis-rule: #edf4ff36;
+  --thesis-wall: #fff;
+  --thesis-stone: #17191c;
+  --thesis-muted: #4e5057;
+  --thesis-rule: #d8d9dc;
   position: relative;
   isolation: isolate;
   overflow: clip;
@@ -11,22 +11,39 @@
   background: var(--thesis-wall);
   padding: clamp(8rem, 14vw, 12rem) 0 clamp(4rem, 8vw, 8rem);
 }
-.agent-thesis__threshold {
+#main-content .product-home .agent-gallery-index {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  background: #fff;
+  color: #17191c;
+}
+.agent-gallery-index > .product-shell { position: relative; }
+#main-content .product-home .agent-gallery-index .product-section-heading {
+  display: block;
+}
+#main-content .product-home .agent-gallery-index .product-section-heading h2 {
+  max-width: 18ch;
+}
+#main-content .product-home .agent-gallery-index .product-inline-link {
+  color: #17191c;
+}
+.agent-gallery-pattern {
   position: absolute;
   z-index: -1;
-  inset: 0 0 auto;
-  height: clamp(7rem, 21vw, 17rem);
-  overflow: clip;
+  inset-block-start: -2rem;
+  inset-inline-end: 0;
+  width: min(78vw, 70rem);
+  height: min(100%, 52rem);
   pointer-events: none;
-  background: linear-gradient(180deg, #372cf8 0%, #27247f 25%, #161e3b 61%, transparent 100%);
+  background: radial-gradient(ellipse at 82% 22%, #27272f19, transparent 71%);
+  mask: url("/agent-thesis/receding-cells.svg") center / cover no-repeat;
+  mask-mode: luminance;
 }
-.agent-thesis__threshold span {
-  display: block;
-  width: 100%;
-  height: 100%;
-  opacity: .46;
-  background: linear-gradient(180deg, transparent 8%, #a1caff 56%, transparent 96%);
-  mask: url("/agent-thesis/receding-cells.svg") center 55% / 116% 136% no-repeat;
+.agent-gallery-pattern--index {
+  width: min(53vw, 48rem);
+  inset-block-start: -.75rem;
+  opacity: .75;
 }
 .agent-thesis__inner {
   position: relative;
@@ -35,15 +52,10 @@
   align-items: center;
   gap: clamp(2rem, 7vw, 7rem);
 }
-.agent-thesis__eyebrow,
-.agent-thesis__example-label,
-.agent-thesis__folio dt,
-.agent-thesis__art figcaption {
-  color: #a1caff;
-  font: 400 .69rem/1.45 var(--font-plex-mono), monospace;
-  letter-spacing: .115em;
+.agent-thesis__folio dt {
+  font: 500 .72rem/1.45 var(--font-plex-mono), monospace;
+  letter-spacing: .07em;
 }
-.product-home .agent-thesis__eyebrow { margin: 0 0 1.05rem; }
 #main-content .product-home .agent-thesis h2 {
   margin: 0;
   font-family: var(--font-instrument), sans-serif;
@@ -54,7 +66,7 @@
   text-wrap: balance;
 }
 .agent-thesis h2 > span { display: block; }
-.agent-thesis h2 > span:last-child { color: #a1caff; }
+.agent-thesis h2 > span:last-child { color: #51535a; }
 .product-home .agent-thesis__observation {
   max-width: 39ch;
   margin: 1.25rem 0 clamp(1.65rem, 4vw, 3rem);
@@ -62,7 +74,6 @@
   font-size: clamp(1.03rem, 1.34vw, 1.2rem);
   line-height: 1.55;
 }
-.product-home .agent-thesis__example-label { margin: 0 0 .7rem; }
 .agent-thesis__folio { margin: 0; border-block: 1px solid var(--thesis-rule); }
 .agent-thesis__folio > div {
   display: grid;
@@ -85,8 +96,8 @@
   font-weight: 600;
   text-underline-offset: .3em;
 }
-#main-content .agent-thesis .agent-thesis__next:hover { color: #a1caff; }
-#main-content .agent-thesis .agent-thesis__next:focus-visible { outline: 2px solid #a1caff; outline-offset: 4px; }
+#main-content .agent-thesis .agent-thesis__next:hover { color: #323545; }
+#main-content .agent-thesis .agent-thesis__next:focus-visible { outline: 2px solid #323545; outline-offset: 4px; }
 .agent-thesis__art {
   position: relative;
   margin: 0;
@@ -97,46 +108,26 @@
   content: "";
   position: absolute;
   z-index: -1;
-  inset: -12% -16%;
-  background: radial-gradient(ellipse 40% 43% at 52% 53%, #3159dc57, #182838a6 62%, transparent 100%);
+  inset: -6% -8%;
+  background: radial-gradient(ellipse 42% 44% at 53% 61%, #24283120, #24283112 57%, transparent 100%);
 }
 .agent-thesis__art img { object-fit: contain; object-position: center; }
-.agent-thesis__art figcaption { position: absolute; inset: auto 0 -.25rem auto; color: var(--thesis-muted); }
-@supports (animation-timeline: view()) {
-  @media (prefers-reduced-motion: no-preference) {
-    .agent-thesis__threshold span {
-      animation: agent-thesis-floor 1s ease-out both;
-      animation-timeline: view(block);
-      animation-range: entry 0% cover 26%;
-    }
-    .agent-thesis__art img {
-      animation: agent-thesis-art 1s ease-out both;
-      animation-timeline: view(block);
-      animation-range: entry 0% cover 38%;
-    }
-  }
-}
-@keyframes agent-thesis-floor {
-  from { opacity: 0; transform: translateY(16%); }
-  to { opacity: .46; transform: translateY(0); }
-}
-@keyframes agent-thesis-art {
-  from { transform: translateY(1.8rem) rotate(-4deg); }
-  to { transform: translateY(0) rotate(0); }
-}
 @media (max-width: 760px) {
   #main-content .product-home .agent-thesis { padding-top: clamp(6.75rem, 18vw, 8rem); }
   .agent-thesis__inner { grid-template-columns: 1fr; gap: 2rem; }
   #main-content .product-home .agent-thesis h2 { font-size: clamp(1.95rem, 9.7vw, 3.1rem); }
   .agent-thesis__art { width: min(82%, 21rem); margin-inline: auto; }
-  .agent-thesis__art figcaption { inset-inline-end: -.25rem; }
+  .agent-gallery-pattern { width: 91vw; height: 26rem; }
 }
-body:has(.agent-thesis) .site-header[data-site-chrome="publication-bar"][data-product-tone="light"]:not(:has(.navigation-trigger[aria-expanded="true"])) {
-  color: #f0f4f3;
-  --canvas: #101a27;
-  --text: #f0f4f3;
-  --text-muted: #bdcbd7;
-  --brand: #a1caff;
-  --border: #edf4ff36;
-  background: #101a27;
+html body:has(.product-home) .site-header[data-site-chrome="publication-bar"][data-product-tone="gallery"]:not(:has(.navigation-trigger[aria-expanded="true"])) {
+  color: #17191c;
+  --canvas: #fff;
+  --text: #17191c;
+  --text-muted: #4e5057;
+  --brand: #2f333c;
+  --border: #d8d9dc;
+  background: #fff;
+}
+body:has(.product-home) .site-header[data-site-chrome="publication-bar"][data-product-tone="gallery"]:not(:has(.navigation-trigger[aria-expanded="true"])) .brand-logo {
+  filter: brightness(0);
 }
