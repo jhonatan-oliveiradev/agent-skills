@@ -49,8 +49,8 @@ export function SiteHeader({ locale }: Readonly<{ locale: Locale }>) {
               width={745}
               alt=""
             />
-            <span className="sr-only">{copy.brandLabel}</span>
             <span className="site-identity__hero-wordmark" aria-hidden="true">Agent Skills</span>
+            <span className="sr-only">{copy.brandLabel}</span>
           </Link>
         </div>
         <div className="site-publication-context" aria-hidden="true">
