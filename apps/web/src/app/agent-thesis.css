@@ -37,7 +37,7 @@
   width: min(78vw, 70rem);
   height: min(100%, 52rem);
   pointer-events: none;
-  background: radial-gradient(ellipse at 82% 22%, #27272f19, transparent 71%);
+  background: radial-gradient(ellipse at 82% 22%, #27272f27, transparent 72%);
   mask: url("/agent-thesis/receding-cells.svg") center / cover no-repeat;
   mask-mode: luminance;
 }
