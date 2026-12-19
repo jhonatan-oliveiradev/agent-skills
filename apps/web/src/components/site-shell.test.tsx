@@ -68,7 +68,8 @@ describe("SiteHeader", () => {
       .getAllByRole("link")
       .map((link) => link.getAttribute("href"));
     expect(hrefs.filter((linkHref) => linkHref === href)).toHaveLength(2);
-    expect(new Set(hrefs).size).toBe(hrefs.length - 1);
+    const primaryDestinations = within(navigationRegion).getAllByRole("link").map((link) => link.getAttribute("href"));
+    expect(new Set(primaryDestinations).size).toBe(primaryDestinations.length);
   });
 
   it.each([
@@ -124,8 +125,8 @@ describe("SiteHeader", () => {
 
 describe("SiteFooter", () => {
   it.each([
-    ["en", "Source on GitHub", "Contribute on GitHub", "Version 1.1.0"],
-    ["pt-BR", "Código-fonte no GitHub", "Contribuir no GitHub", "Versão 1.1.0"],
+    ["en", "Source on GitHub", "Contribute on GitHub", "1.1.0"],
+    ["pt-BR", "Código-fonte no GitHub", "Contribuir no GitHub", "1.1.0"],
   ] as const)("renders equivalent project links and catalog version for %s", (locale, source, contribute, version) => {
     render(<SiteFooter locale={locale} />);
 
@@ -166,18 +167,18 @@ describe("localized layout", () => {
 
 describe("product home", () => {
   it.each([
-    ["en", "Your agent can do more. Give it a way to.", "Real work. Traceable decisions."],
-    ["pt-BR", "Seu agente pode fazer mais. Dê a ele um método.", "Trabalho real. Decisões rastreáveis."],
+    ["en", "Your agent has tools. Give it a method.", "Real work. Traceable decisions."],
+    ["pt-BR", "Seu agente tem ferramentas. Dê a ele um método.", "Trabalho real. Decisões rastreáveis."],
   ] as const)("shows a product narrative and real evidence for %s", async (locale, title, proof) => {
     const { container } = render(await HomePage({ params: Promise.resolve({ locale }) }));
-    expect(screen.getByRole("heading", { level: 1, name: title })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { level: 1, name: (name) => name.replace(/\s+/g, " ").trim() === title })).toBeInTheDocument();
     expect(screen.getByRole("heading", { name: proof })).toBeInTheDocument();
-    expect(screen.getByRole("region", { name: locale === "en" ? "Method Engine" : "Motor de Método" })).toBeInTheDocument();
+    expect(screen.getByRole("region", { name: locale === "en" ? "Anatomy of a skill" : "Anatomia de uma skill" })).toBeInTheDocument();
     expect(container.querySelectorAll(".product-case")).toHaveLength(3);
-    expect(container.querySelectorAll(".product-skill")).toHaveLength(3);
+    expect(screen.getByRole("region", { name: locale === "en" ? "Skill index" : "Índice de skills" }).querySelectorAll("ol button")).toHaveLength(3);
     expect(container.querySelectorAll(".product-pack")).toHaveLength(3);
-    expect(container.querySelector("canvas")).not.toBeInTheDocument();
-    expect(screen.getByRole("link", { name: locale === "en" ? /How to install/ : /Como instalar/ })).toHaveAttribute("href", `/${locale}/getting-started`);
+    expect(container.querySelector(".agent-hero__sculpture canvas")).toHaveAttribute("aria-hidden", "true");
+    expect(screen.getByRole("link", { name: locale === "en" ? /See the installation guide/ : /Ver guia de instalação/ })).toHaveAttribute("href", `/${locale}/getting-started`);
   });
 
   it.each([

@@ -1,0 +1,41 @@
+BOOK OF SHAPES LICENCE
+bookofshapes.com/license — November 2026
+
+USE IT FOR ANYTHING
+
+  Whatever you generate on this site is yours to use. Commercial or not,
+  modified or as it comes, in print, on screen, on products. No fee, no
+  permission needed, no attribution required.
+
+  The same applies to what the Book of Shapes MCP renders for your agent.
+  Its terms of service are at bookofshapes.com/terms.
+
+ONE LIMIT
+
+  Do not redistribute the patterns as patterns. Selling or giving away an
+  SVG pack, a clipart set, a template library or a generator built from them
+  is the one thing this licence does not cover.
+
+  The short version: a pattern can be part of what you sell. It cannot be
+  the thing you sell.
+
+  Offering the patterns for other people to choose from, inside an app, a
+  design tool, a website builder or a template, counts as redistributing
+  them, even when nobody can download the files.
+
+  If that is what you have in mind, write to me. A separate licence is
+  possible.
+
+NOT COVERED
+
+  The pattern definitions behind this site (the node graphs) and the source
+  code of the site itself are not covered by this licence.
+
+CREDIT
+
+  Not required. If you would like to give it anyway, “Pattern from
+  bookofshapes.com” is plenty.
+
+  And I would genuinely like to see what you made with it.
+
+Nikolaj Sokolowski — bookofshapes.com

@@ -1,0 +1,135 @@
+/* Match the printed grounds of the gallery in either interface theme. */
+#main-content .product-home .agent-thesis {
+  --thesis-wall: #fff;
+  --thesis-stone: #17191c;
+  --thesis-muted: #4e5057;
+  --thesis-rule: #d8d9dc;
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  color: var(--thesis-stone);
+  background: var(--thesis-wall);
+  padding: clamp(8rem, 14vw, 12rem) 0 clamp(4rem, 8vw, 8rem);
+}
+#main-content .product-home .agent-gallery-index {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  background: #fff;
+  color: #17191c;
+}
+.agent-gallery-index > .product-shell { position: relative; }
+#main-content .product-home .agent-gallery-index .product-section-heading {
+  display: block;
+}
+#main-content .product-home .agent-gallery-index .product-section-heading h2 {
+  max-width: 18ch;
+  color: var(--agent-signature-blue);
+}
+#main-content .product-home .agent-gallery-index .product-inline-link {
+  color: var(--agent-signature-blue);
+}
+.agent-gallery-pattern {
+  position: absolute;
+  z-index: -1;
+  inset-block-start: -2rem;
+  inset-inline-end: 0;
+  width: min(78vw, 70rem);
+  height: min(100%, 52rem);
+  pointer-events: none;
+  background: radial-gradient(ellipse at 82% 22%, #27272f19, transparent 71%);
+  mask: url("/agent-thesis/receding-cells.svg") center / cover no-repeat;
+  mask-mode: luminance;
+}
+.agent-gallery-pattern--index {
+  width: min(53vw, 48rem);
+  inset-block-start: -.75rem;
+  opacity: .75;
+}
+.agent-thesis__inner {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.07fr) minmax(0, .93fr);
+  align-items: center;
+  gap: clamp(2rem, 7vw, 7rem);
+}
+.agent-thesis__folio dt {
+  font: 500 .72rem/1.45 var(--font-plex-mono), monospace;
+  letter-spacing: .07em;
+}
+#main-content .product-home .agent-thesis h2 {
+  margin: 0;
+  color: var(--agent-signature-blue);
+  font-family: var(--font-instrument), sans-serif;
+  font-size: clamp(2.85rem, 5.1vw, 5.9rem);
+  font-weight: 550;
+  line-height: .96;
+  letter-spacing: -.07em;
+  text-wrap: balance;
+}
+.agent-thesis h2 > span { display: block; }
+.product-home .agent-thesis__observation {
+  max-width: 39ch;
+  margin: 1.25rem 0 clamp(1.65rem, 4vw, 3rem);
+  color: var(--thesis-muted);
+  font-size: clamp(1.03rem, 1.34vw, 1.2rem);
+  line-height: 1.55;
+}
+.agent-thesis__folio { margin: 0; border-block: 1px solid var(--thesis-rule); }
+.agent-thesis__folio > div {
+  display: grid;
+  grid-template-columns: minmax(6.25rem, .29fr) minmax(0, 1fr);
+  align-items: start;
+  gap: .75rem;
+  padding: .85rem 0;
+}
+.agent-thesis__folio > div + div { border-top: 1px solid var(--thesis-rule); }
+.agent-thesis__folio dt { color: var(--thesis-muted); padding-top: .15rem; }
+.agent-thesis__folio dd { margin: 0; max-width: 45ch; font-size: .96rem; line-height: 1.48; }
+#main-content .agent-thesis .agent-thesis__next {
+  display: inline-flex;
+  gap: .55em;
+  align-items: center;
+  margin-top: 1rem;
+  min-height: 44px;
+  color: var(--agent-signature-blue);
+  transition: color .32s ease-in-out;
+  font-size: .94rem;
+  font-weight: 600;
+  text-underline-offset: .3em;
+}
+#main-content .agent-thesis .agent-thesis__next:hover { color: #231ab6; }
+#main-content .agent-thesis .agent-thesis__next:focus-visible { outline: 2px solid var(--agent-signature-blue); outline-offset: 4px; }
+.agent-thesis__art {
+  position: relative;
+  margin: 0;
+  aspect-ratio: 4 / 5;
+  isolation: isolate;
+}
+.agent-thesis__art::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -6% -8%;
+  background: radial-gradient(ellipse 42% 44% at 53% 61%, #24283120, #24283112 57%, transparent 100%);
+}
+.agent-thesis__art img { object-fit: contain; object-position: center; }
+@media (max-width: 760px) {
+  #main-content .product-home .agent-thesis { padding-top: clamp(6.75rem, 18vw, 8rem); }
+  .agent-thesis__inner { grid-template-columns: 1fr; gap: 2rem; }
+  #main-content .product-home .agent-thesis h2 { font-size: clamp(1.95rem, 9.7vw, 3.1rem); }
+  .agent-thesis__art { width: min(82%, 21rem); margin-inline: auto; }
+  .agent-gallery-pattern { width: 91vw; height: 26rem; }
+}
+html body:has(.product-home) .site-header[data-site-chrome="publication-bar"][data-product-tone="gallery"]:not(:has(.navigation-trigger[aria-expanded="true"])) {
+  color: #17191c;
+  --canvas: #fff;
+  --text: #17191c;
+  --text-muted: #4e5057;
+  --brand: #2f333c;
+  --border: #d8d9dc;
+  background: #fff;
+}
+body:has(.product-home) .site-header[data-site-chrome="publication-bar"][data-product-tone="gallery"]:not(:has(.navigation-trigger[aria-expanded="true"])) .brand-logo {
+  filter: brightness(0);
+}
