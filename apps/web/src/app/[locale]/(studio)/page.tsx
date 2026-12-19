@@ -2,7 +2,8 @@ import type { Metadata, Route } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { resolveLocale } from "@/components/foundation-route";
-import { CaseProofArt, PackMethodMap, ProofArrow } from "@/components/home/product-proof-art";
+import { CaseProofArt, ProofArrow } from "@/components/home/product-proof-art";
+import { PackWorkshop } from "@/components/home/pack-workshop";
 import { ThesisJourney } from "@/components/home/thesis-journey";
 import { MethodEngine } from "@/components/motion/method-engine";
 import { ProductMotion } from "@/components/motion/product-motion";
@@ -242,11 +243,19 @@ export default async function HomePage({ params }: HomePageProps) {
         <ShapeArtwork className="studio-artwork studio-artwork--packs" name="aster-9" tone="blue" rotation={13} shadow echo />
         <div className="product-shell">
           <header className="product-section-heading"><div><p className="product-eyebrow">{copy.packsLabel}</p><h2 id="packs-title">{copy.packsTitle}</h2></div><p>{copy.packsText}</p></header>
-          <div className="product-packs__grid">{featuredPacks.map((pack, index) => <Link className={`product-pack product-pack--${index + 1}`} href={href(`/packs/${pack.slug}`)} key={pack.slug}>
-            <span className="product-pack__meta">PACK / 0{index + 1} <span>{pack.skills.length} SKILLS</span></span>
-            <PackMethodMap pack={pack} locale={locale} featured={index === 0} />
-            <div className="product-pack__copy"><h3>{pack.name}</h3><p>{pack.summary}</p><strong>{copy.packAction} <span aria-hidden="true">↗</span></strong></div>
-          </Link>)}</div>
+          <div className="product-packs__grid">
+            {featuredPacks.map((pack, index) => (
+              <Link className={`product-pack product-pack--${index + 1}`} href={href(`/packs/${pack.slug}`)} key={pack.slug} aria-labelledby={`pack-${pack.slug}`}>
+                <div className="product-pack__copy">
+                  <span className="product-pack__meta">Pack / 0{index + 1}<span>{pack.skills.length} skills</span></span>
+                  <h3 id={`pack-${pack.slug}`}>{pack.name}</h3>
+                  <p>{pack.summary}</p>
+                </div>
+                <PackWorkshop slug={pack.slug} locale={locale} />
+                <span className="product-pack__action">{copy.packAction}<ProofArrow /></span>
+              </Link>
+            ))}
+          </div>
           <Link className="product-inline-link" href={href("/packs")}>{copy.allPacks}<span aria-hidden="true">↗</span></Link>
         </div>
       </section>
