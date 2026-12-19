@@ -20,10 +20,9 @@ const content = {
   en: {
     marker: "AN OPEN LIBRARY FOR AI AGENTS",
     headline: ["Your agent has\ntools.", "Give it\na method."],
-    intro: "Install skills that show your agent what to investigate, how to do the work, and what to check before handing it back.",
-    plate: "01 / THE METHOD",
-    reveal: "Reveal glass",
-    reset: "Show stone",
+    intro: "Give your agent a process to investigate, build and verify.",
+    plates: ["01 / THE METHOD", "02 / INSTRUCTIONS", "03 / VERIFICATION"],
+    surface: "Glass sculpture",
     discover: "Explore the skills",
     seeHow: "See how it works",
     lab: "THE PRODUCT, IN PRACTICE",
@@ -70,10 +69,9 @@ const content = {
   "pt-BR": {
     marker: "BIBLIOTECA ABERTA PARA AGENTES DE IA",
     headline: ["Seu agente\ntem ferramentas.", "Dê a ele\num método."],
-    intro: "Instale skills que orientam seu agente sobre o que investigar, como executar e o que conferir antes de entregar.",
-    plate: "01 / O MÉTODO",
-    reveal: "Revelar o vidro",
-    reset: "Mostrar a pedra",
+    intro: "Skills para o seu agente investigar, executar e conferir a entrega.",
+    plates: ["01 / O MÉTODO", "02 / INSTRUÇÕES", "03 / VERIFICAÇÃO"],
+    surface: "Escultura de vidro",
     discover: "Explorar as skills",
     seeHow: "Veja como funciona",
     lab: "O PRODUTO NA PRÁTICA",
@@ -157,8 +155,8 @@ export default async function HomePage({ params }: HomePageProps) {
       <div className="product-scroll-track" aria-hidden="true"><span /></div>
       <ProductMotion />
       <section className="product-hero agent-hero" aria-labelledby="product-title">
-        <StatueScene labels={{ reveal: copy.reveal, reset: copy.reset }} />
-        <p className="agent-hero__index" aria-hidden="true"><span /> {copy.plate}</p>
+        <StatueScene materialLabel={copy.surface} />
+        {copy.plates.map((plate, index) => <p key={plate} className={`agent-hero__index agent-hero__index--${index + 1}`} aria-hidden="true"><span /> {plate}</p>)}
         <p className="agent-hero__marker">{copy.marker}</p>
         <h1 id="product-title"><span>{copy.headline[0]}</span>{" "}<span>{copy.headline[1]}</span></h1>
         <div className="agent-hero__intro">

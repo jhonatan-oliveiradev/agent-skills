@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { MorphIcon } from "morphicons/react";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import { TextRoll } from "./text-roll";
 
 type NavigationLink = Readonly<{
@@ -34,6 +34,7 @@ type EditorialNavigationProps = Readonly<{
   metadata: NavigationMetadata;
   openLabel: string;
   versionLabel: string;
+  utilities?: ReactNode;
 }>;
 
 export function EditorialNavigation({
@@ -48,6 +49,7 @@ export function EditorialNavigation({
   metadata,
   openLabel,
   versionLabel,
+  utilities,
 }: EditorialNavigationProps) {
   const pathname = usePathname();
   const currentIndex = links.findIndex((link) => {
@@ -129,14 +131,12 @@ export function EditorialNavigation({
         type="button"
       >
         <span className="navigation-trigger__label">{indexLabel}</span>
-        <MorphIcon
-          aria-hidden="true"
-          icon={open ? X : Menu}
-          reducedMotion="user"
-          size={17}
-          spring="snappy"
-          strokeWidth={1.7}
-        />
+        <span className="navigation-trigger__standard" aria-hidden="true">
+          <MorphIcon icon={open ? X : Menu} reducedMotion="user" size={17} spring="snappy" strokeWidth={1.7} />
+        </span>
+        <svg className="navigation-trigger__hero-mark" aria-hidden="true" width="44" height="26" viewBox="0 0 44 26" fill="none">
+          <path d={open ? "M13 4l18 18M31 4L13 22" : "M2 3h40M10 13h32M21 23h21"} stroke="currentColor" strokeWidth="3" strokeLinecap="round" />
+        </svg>
       </button>
       {visible ? (
         <div className="navigation-layer" data-navigation-transition="header-reveal">
@@ -189,6 +189,8 @@ export function EditorialNavigation({
                 </div>
                 <p>{indexSummary}</p>
               </div>
+
+              {utilities ? <div className="primary-navigation__hero-utilities">{utilities}</div> : null}
 
               <div className="primary-navigation__layout">
                 <nav aria-label={label} className="primary-navigation__list">

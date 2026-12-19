@@ -12,6 +12,8 @@ export interface ParticleRaysProps {
   length?: number;
   originX?: number;
   angle?: number;
+  /** Optional angular sway in degrees; stationary in reduced motion. */
+  sway?: number;
   rayCount?: number;
   particleCount?: number;
   particleSize?: number;
@@ -302,6 +304,7 @@ export default function ParticleRays({
   length = 1,
   originX = 0.5,
   angle = 0,
+  sway = 0,
   rayCount = 12,
   particleCount = 16500,
   particleSize = 1,
@@ -327,6 +330,7 @@ export default function ParticleRays({
     length,
     originX,
     angle: (angle * Math.PI) / 180,
+    sway: (sway * Math.PI) / 180,
     rayCount,
     particleCount,
     particleSize,
@@ -398,8 +402,9 @@ export default function ParticleRays({
       const aspect = canvas.width / canvas.height;
       const width = Math.max(0.01, s.spread) * Math.min(1, Math.max(0.46, aspect));
       const height = Math.max(0.01, s.length);
-      const sn = Math.sin(s.angle);
-      const cs = Math.cos(s.angle);
+      const angleNow = s.angle + (motion.matches ? 0 : Math.sin(time * 1.25) * s.sway);
+      const sn = Math.sin(angleNow);
+      const cs = Math.cos(angleNow);
       rotation[0] = rotation[3] = cs;
       rotation[1] = -sn;
       rotation[2] = sn;

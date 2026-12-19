@@ -31,11 +31,16 @@ export function SiteHeader({ locale }: Readonly<{ locale: Locale }>) {
     } as const;
   });
 
+  const utilities = <>
+    <LocaleSwitcher locale={locale} />
+    <ThemeTransitionToggle className="site-theme-toggle" locale={locale} />
+  </>;
+
   return (
     <header className="site-header" data-site-chrome="publication-bar">
       <div className="shell site-header__inner">
         <div className="site-identity">
-          <Link className="brand-link" href={`/${locale}` as Route}>
+          <Link className="brand-link" aria-label={copy.brandLabel} href={`/${locale}` as Route}>
             <Image
               className="brand-logo"
               height={290}
@@ -45,6 +50,7 @@ export function SiteHeader({ locale }: Readonly<{ locale: Locale }>) {
               alt=""
             />
             <span className="sr-only">{copy.brandLabel}</span>
+            <span className="site-identity__hero-wordmark" aria-hidden="true">Agent Skills</span>
           </Link>
         </div>
         <div className="site-publication-context" aria-hidden="true">
@@ -52,8 +58,7 @@ export function SiteHeader({ locale }: Readonly<{ locale: Locale }>) {
           <span>VOL. 01</span>
         </div>
         <div className="site-controls">
-          <LocaleSwitcher locale={locale} />
-          <ThemeTransitionToggle className="site-theme-toggle" locale={locale} />
+          {utilities}
         </div>
         <EditorialNavigation
           closeLabel={copy.navigation.close}
@@ -71,6 +76,7 @@ export function SiteHeader({ locale }: Readonly<{ locale: Locale }>) {
           }}
           openLabel={copy.navigation.open}
           versionLabel={chrome.versionLabel}
+          utilities={utilities}
         />
       </div>
     </header>
