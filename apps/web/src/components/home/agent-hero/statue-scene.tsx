@@ -120,12 +120,16 @@ export function StatueScene({ materialLabel }: { materialLabel: string }) {
   }, [glass]);
 
   return (
-    <div className="agent-hero__scene" ref={scene}>
-      <ParticleRays className="agent-hero__rays" color="#86e69a" particleColor="#a1caff" intensity={.9} spread={1.77} length={1.34} sway={13} particleCount={7600} rippleStrength={0} sparkle={0} speed={0.74} />
-      <button type="button" className="agent-hero__sculpture" ref={sculpture} aria-label={materialLabel} aria-pressed={glass} onClick={() => setGlass((value) => !value)}>
-        <Image src={glass ? "/agent-hero/glass.webp" : "/agent-hero/stone.webp"} width={1000} height={1475} alt="" priority unoptimized />
-        <canvas ref={canvas} aria-hidden="true" />
-      </button>
-    </div>
+    <>
+      <div className="agent-hero__light" aria-hidden="true">
+        <ParticleRays className="agent-hero__rays" color="#86e69a" particleColor="#a1caff" intensity={.9} spread={1.77} length={1.34} sway={13} particleCount={7600} rippleStrength={0} sparkle={0} speed={0.74} />
+      </div>
+      <div className="agent-hero__scene" ref={scene}>
+        <button type="button" className="agent-hero__sculpture" ref={sculpture} aria-label={materialLabel} aria-pressed={glass} onClick={() => setGlass((value) => !value)}>
+          <Image src={glass ? "/agent-hero/glass.webp" : "/agent-hero/stone.webp"} width={1000} height={1475} alt="" priority unoptimized />
+          <canvas ref={canvas} aria-hidden="true" />
+        </button>
+      </div>
+    </>
   );
 }
