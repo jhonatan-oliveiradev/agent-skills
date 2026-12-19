@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { MorphIcon } from "morphicons/react";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import { TextRoll } from "./text-roll";
 
 type NavigationLink = Readonly<{
@@ -34,6 +34,7 @@ type EditorialNavigationProps = Readonly<{
   metadata: NavigationMetadata;
   openLabel: string;
   versionLabel: string;
+  utilities?: ReactNode;
 }>;
 
 export function EditorialNavigation({
@@ -48,6 +49,7 @@ export function EditorialNavigation({
   metadata,
   openLabel,
   versionLabel,
+  utilities,
 }: EditorialNavigationProps) {
   const pathname = usePathname();
   const currentIndex = links.findIndex((link) => {
@@ -129,14 +131,31 @@ export function EditorialNavigation({
         type="button"
       >
         <span className="navigation-trigger__label">{indexLabel}</span>
-        <MorphIcon
-          aria-hidden="true"
-          icon={open ? X : Menu}
-          reducedMotion="user"
-          size={17}
-          spring="snappy"
-          strokeWidth={1.7}
-        />
+        <span className="navigation-trigger__standard" aria-hidden="true">
+          <MorphIcon icon={open ? X : Menu} reducedMotion="user" size={17} spring="snappy" strokeWidth={1.7} />
+        </span>
+        <svg className="navigation-trigger__hero-mark" aria-hidden="true" width="44" height="26" viewBox="0 0 44 26" fill="none">
+          <motion.path
+            initial={false}
+            animate={{ d: open ? "M13 4 L31 22" : "M2 3 L42 3" }}
+            transition={reducedMotion ? { duration: 0 } : { duration: .34, ease: [0.22, 1, 0.36, 1] }}
+            stroke="currentColor" strokeWidth="3" strokeLinecap="round"
+          />
+          <motion.path
+            initial={false}
+            d="M10 13 L42 13"
+            animate={{ opacity: open ? 0 : 1, scaleX: open ? .38 : 1 }}
+            transition={reducedMotion ? { duration: 0 } : { duration: .21, ease: "easeInOut" }}
+            style={{ transformOrigin: "right center", transformBox: "fill-box" }}
+            stroke="currentColor" strokeWidth="3" strokeLinecap="round"
+          />
+          <motion.path
+            initial={false}
+            animate={{ d: open ? "M13 22 L31 4" : "M21 23 L42 23" }}
+            transition={reducedMotion ? { duration: 0 } : { duration: .34, ease: [0.22, 1, 0.36, 1] }}
+            stroke="currentColor" strokeWidth="3" strokeLinecap="round"
+          />
+        </svg>
       </button>
       {visible ? (
         <div className="navigation-layer" data-navigation-transition="header-reveal">
@@ -189,6 +208,8 @@ export function EditorialNavigation({
                 </div>
                 <p>{indexSummary}</p>
               </div>
+
+              {utilities ? <div className="primary-navigation__hero-utilities">{utilities}</div> : null}
 
               <div className="primary-navigation__layout">
                 <nav aria-label={label} className="primary-navigation__list">
