@@ -43,9 +43,7 @@ const content = {
     installSteps: ["Choose a skill", "Install the method", "Start with a real brief"],
     installCommand: "From the repository root · example: Motion Direction",
     installAction: "See the installation guide",
-    packsLabel: "GO FURTHER",
-    packsTitle: "When the work needs more than one method.",
-    packsText: "Packs connect related skills into a more complete workflow. Start with a discipline and expand when the project asks for it.",
+    packsTitle: "Skill packs",
     packAction: "Explore pack",
     allPacks: "See all packs",
     closingLabel: "YOUR NEXT PROJECT STARTS HERE",
@@ -78,9 +76,7 @@ const content = {
     installSteps: ["Escolha uma skill", "Instale o método", "Comece com um pedido real"],
     installCommand: "Na raiz do repositório · exemplo: Direção de Motion",
     installAction: "Ver guia de instalação",
-    packsLabel: "VÁ ALÉM",
-    packsTitle: "Quando o trabalho precisa de mais de um método.",
-    packsText: "Os packs conectam skills relacionadas em um fluxo mais completo. Comece por uma disciplina e amplie quando o projeto pedir.",
+    packsTitle: "Packs de skills",
     packAction: "Conhecer o pack",
     allPacks: "Ver todos os packs",
     closingLabel: "SEU PRÓXIMO PROJETO COMEÇA AQUI",
@@ -213,23 +209,27 @@ export default async function HomePage({ params }: HomePageProps) {
       </section>
 
       <section className="product-packs" aria-labelledby="packs-title">
-        <ShapeArtwork className="studio-artwork studio-artwork--packs" name="aster-9" tone="blue" rotation={13} shadow echo />
         <div className="product-shell">
-          <header className="product-section-heading"><div><p className="product-eyebrow">{copy.packsLabel}</p><h2 id="packs-title">{copy.packsTitle}</h2></div><p>{copy.packsText}</p></header>
+          <header className="product-section-heading"><h2 id="packs-title">{copy.packsTitle}</h2></header>
           <div className="product-packs__grid">
             {featuredPacks.map((pack, index) => (
-              <Link className={`product-pack product-pack--${index + 1}`} href={href(`/packs/${pack.slug}`)} key={pack.slug} aria-labelledby={`pack-${pack.slug}`}>
+              <article className="product-pack" data-pack-discipline={pack.slug} key={pack.slug} aria-labelledby={`pack-${pack.slug}`}>
                 <div className="product-pack__copy">
-                  <span className="product-pack__meta">Pack / 0{index + 1}<span>{pack.skills.length} skills</span></span>
+                  <span className="product-pack__meta"><span aria-hidden="true">0{index + 1}</span><span>{pack.skills.length} skills</span></span>
                   <h3 id={`pack-${pack.slug}`}>{pack.name}</h3>
                   <p>{pack.summary}</p>
+                  <Link className="product-pack__action" href={href(`/packs/${pack.slug}`)} aria-describedby={`pack-${pack.slug}`}>
+                    {copy.packAction}<ProofArrow />
+                  </Link>
+                  <ul className="product-pack__methods" aria-label={locale === "pt-BR" ? "Skills do pack" : "Skills in this pack"}>
+                    {pack.skills.slice(0, 2).map((skill) => <li key={skill.slug}>{skill.displayName}</li>)}
+                  </ul>
                 </div>
                 <PackWorkshop slug={pack.slug} locale={locale} />
-                <span className="product-pack__action">{copy.packAction}<ProofArrow /></span>
-              </Link>
+              </article>
             ))}
           </div>
-          <Link className="product-inline-link" href={href("/packs")}>{copy.allPacks}<span aria-hidden="true">↗</span></Link>
+          <Link className="product-inline-link" href={href("/packs")}>{copy.allPacks}</Link>
         </div>
       </section>
 
