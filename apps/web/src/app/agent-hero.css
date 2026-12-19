@@ -95,7 +95,7 @@ body:has(.agent-hero) { --agent-hero-header-height: 73px; }
 .agent-hero__sculpture:focus-visible { outline:2px solid white; outline-offset:-3px; }
 #main-content .product-home:has(.agent-hero) .product-intro { background:#372cf8; }
 @media(max-width: 860px) {
-  #main-content .product-home .agent-hero { min-height: 0; padding:calc(var(--agent-hero-header-height) + 2.1rem) var(--hero-edge) 1.3rem; display:grid; }
+  #main-content .product-home .agent-hero { min-height: 0; padding:calc(var(--agent-hero-header-height) + 2.1rem) var(--hero-edge) 1.65rem; display:grid; text-align:center; }
   #main-content .product-home .agent-hero h1 { position:relative; inset:auto; grid-row:2 / 5; grid-column:1; display:grid; grid-template-rows:subgrid; font-size:clamp(2.2rem,10vw,3.8rem); }
   .agent-hero h1 span, .agent-hero__marker, .agent-hero__intro { position:relative; inset:auto; }
   .agent-hero__marker { grid-row:1; margin-bottom:.9rem; }
@@ -103,10 +103,12 @@ body:has(.agent-hero) { --agent-hero-header-height: 73px; }
   .agent-hero h1 span:last-child { grid-row:3; inset:auto; max-inline-size:none; white-space:normal; }
   .agent-hero__scene { position:relative; grid-row:3; grid-column:1; margin-inline:calc(-1 * var(--hero-edge)); min-height:clamp(16rem,75vw,27rem); }
   .agent-hero__sculpture {width:auto;height:calc(100% + 1rem);}
-  .agent-hero__scene::after {content:"";position:absolute;inset:auto 0 0;height:19%;background:linear-gradient(transparent,var(--hero-blue));}
-  .agent-hero__index--1, .agent-hero__index--2 { display:none; }
-  .agent-hero__index--3 { right:var(--hero-edge); top:40%; font-size:.55rem; }
-  .agent-hero__intro { grid-row:5; max-width:36ch; margin-top:1rem; }
+  /* Fade the alpha of the sculpture itself; never cover the shared rays with a blue strip. */
+  .agent-hero__sculpture :is(img,canvas) { mask-image:linear-gradient(to bottom, #000 77%, transparent 99%); }
+  .agent-hero__index { display:none; }
+  .agent-hero__intro { grid-row:5; max-width:35ch; margin:1rem auto 0; }
+  .agent-hero__intro p { text-wrap:balance; }
+  .agent-hero__actions { justify-content:center; }
 }
 @media(prefers-reduced-motion: reduce) {
   #main-content .agent-hero :is(a,button:not(.agent-hero__sculpture)) { transition:none; }
