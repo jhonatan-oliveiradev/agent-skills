@@ -6,11 +6,12 @@ import { resolveLocale } from "@/components/foundation-route";
 import { CaseProofArt, ProofArrow } from "@/components/home/product-proof-art";
 import { PackWorkshop } from "@/components/home/pack-workshop";
 import { AgentThesis } from "@/components/home/agent-thesis";
-import { MethodEngine } from "@/components/motion/method-engine";
+import { AgentMethod } from "@/components/home/agent-method";
+import { methodCopy } from "@/components/home/agent-method-copy";
+import methodStyles from "@/components/home/agent-method.module.css";
 import { ProductMotion } from "@/components/motion/product-motion";
 import { getBuiltWithSkillsCases } from "@/lib/built-with-skills";
-import { getCatalog, getLocalizedPacks, getLocalizedSkills } from "@/lib/catalog";
-import { homeManifesto } from "@/lib/home-content";
+import { getLocalizedPacks, getLocalizedSkills } from "@/lib/catalog";
 import { HeroButton } from "@/registry/cojeev/ui/hero-button";
 import { StatueScene } from "@/components/home/agent-hero/statue-scene";
 import { LivingLink } from "@/registry/cojeev/ui/living-link";
@@ -27,9 +28,6 @@ const content = {
     surface: "Glass sculpture",
     discover: "Explore the skills",
     seeHow: "See how it works",
-    lab: "THE PRODUCT, IN PRACTICE",
-    labTitle: "A skill changes the way the work gets done.",
-    labText: "Choose a discipline. See an illustrative deliverable take shape from the brief and the method. Then inspect the skill behind it.",
     workLabel: "BUILT WITH SKILLS",
     workTitle: <>Real work.<br /><em>Traceable decisions.</em></>,
     workText: "See where these methods were used in actual projects. Each case documents the problem, the decisions and the evidence.",
@@ -65,9 +63,6 @@ const content = {
     surface: "Escultura de vidro",
     discover: "Explorar as skills",
     seeHow: "Veja como funciona",
-    lab: "O PRODUTO NA PRÁTICA",
-    labTitle: "Uma skill muda a forma de fazer o trabalho.",
-    labText: "Escolha uma disciplina. Veja uma entrega ilustrativa nascer do pedido e do método. Depois, explore a skill por trás dela.",
     workLabel: "FEITO COM SKILLS",
     workTitle: <>Trabalho real.<br /><em>Decisões rastreáveis.</em></>,
     workText: "Veja onde estes métodos foram usados em projetos reais. Cada caso documenta o problema, as decisões e as evidências.",
@@ -113,7 +108,6 @@ export async function generateMetadata({ params }: HomePageProps): Promise<Metad
 export default async function HomePage({ params }: HomePageProps) {
   const locale = await resolveLocale(params);
   const copy = content[locale];
-  const catalog = getCatalog();
   const skills = getLocalizedSkills(locale);
   const packs = getLocalizedPacks(locale).filter((pack) => pack.status === "active");
   const cases = getBuiltWithSkillsCases(locale);
@@ -150,15 +144,13 @@ export default async function HomePage({ params }: HomePageProps) {
 
       <AgentThesis locale={locale} />
 
-      <section className="product-demo" id="product-demo" aria-labelledby="demo-title">
-        <div className="product-shell product-demo__grid">
-          <div className="product-demo__copy">
-            <p className="product-eyebrow">{copy.lab}</p>
-            <h2 id="demo-title">{copy.labTitle}</h2>
-            <p>{copy.labText}</p>
-            <div className="product-demo__number" aria-hidden="true">01 — 03</div>
+      <section className={`product-demo ${methodStyles.productSurface}`} id="product-demo" aria-labelledby="demo-title">
+        <div className={`product-shell ${methodStyles.composition}`}>
+          <div className={`product-demo__copy ${methodStyles.heading}`}>
+            <h2 id="demo-title">{methodCopy[locale].title}</h2>
+            <p>{methodCopy[locale].example}</p>
           </div>
-          <MethodEngine copy={homeManifesto[locale].engine} metrics={[`${catalog.skills.length} skills`, `${catalog.packs.length} packs`]} locale={locale} />
+          <AgentMethod locale={locale} />
         </div>
       </section>
 

@@ -45,7 +45,7 @@ describe("Living Research Archive Home", () => {
     expect(container.querySelectorAll(".product-pack")).toHaveLength(3);
     expect(container.querySelectorAll("[data-home-act]")).toHaveLength(0);
     expect(container.querySelectorAll("[data-pack-stage]")).toHaveLength(0);
-    expect(container.querySelector(".product-demo .skill-lab")).toBeInTheDocument();
+    expect(container.querySelector(".product-demo [data-method-table]")).toBeInTheDocument();
   });
 
   it("renders Case 001 as one scrubbed four-checkpoint scene with a reading dwell", () => {

@@ -16,7 +16,7 @@ export function ProductMotion() {
     const header = document.querySelector<HTMLElement>(".site-header");
     const surfaces = [
       [".agent-hero", "statue"],
-      [".product-demo", "demo"],
+      [".product-demo", "gallery"],
       [".agent-thesis", "gallery"],
       [".product-work", "mist"],
       [".product-skills", "gallery"],
@@ -95,7 +95,7 @@ export function ProductMotion() {
         );
       });
 
-      const groups = [".product-demo .skill-lab", ".product-thesis__step", ".product-thesis__preview", ".product-case", ".product-skill", ".product-pack", ".product-install__detail"];
+      const groups = ["[data-method-table]", ".product-thesis__step", ".product-thesis__preview", ".product-case", ".product-skill", ".product-pack", ".product-install__detail"];
       groups.forEach((selector) => {
         root.querySelectorAll<HTMLElement>(selector).forEach((element, index) => {
           gsap.from(element, {

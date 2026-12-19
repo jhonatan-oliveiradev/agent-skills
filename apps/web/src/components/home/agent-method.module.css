@@ -1,0 +1,196 @@
+.productSurface:global(.product-demo) {
+  color: #191a20;
+  background: #fff;
+  padding-block: clamp(4rem, 9vw, 9rem);
+}
+:global(html:not(.dark) .product-home) .productSurface:global(.product-demo) {
+  color: #191a20;
+  background: #fff;
+}
+.productSurface .composition {
+  display: grid;
+  grid-template-columns: minmax(0, .72fr) minmax(0, 1.28fr);
+  gap: clamp(1.5rem, 6vw, 7rem);
+  align-items: start;
+}
+.heading h2 {
+  text-wrap: balance;
+}
+:global(.product-home) .productSurface .heading > p {
+  margin-top: 1rem;
+  max-width: 25ch;
+  color: #53545d;
+  line-height: 1.6;
+}
+.engine {
+  --method-ink: #191a20;
+  --method-accent: #3326bc;
+  --method-rule: #d5d4dc;
+  --method-ease: cubic-bezier(.22, 1, .36, 1);
+  min-width: 0;
+}
+.tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-block: 1px solid var(--method-rule);
+  margin-bottom: .75rem;
+}
+.tabs button {
+  appearance: none;
+  border: 0;
+  background: none;
+  color: #53545d;
+  position: relative;
+  display: flex;
+  align-items: baseline;
+  gap: clamp(.25rem, 1vw, .7rem);
+  min-height: 48px;
+  padding: .85rem .125rem;
+  font-size: clamp(.78rem, 1.4vw, 1.08rem);
+  text-align: start;
+  cursor: pointer;
+  transition: color 320ms ease-in-out;
+}
+.tabs button > span {
+  font-size: .68em;
+  font-variant-numeric: tabular-nums;
+}
+.tabs button::after {
+  content: "";
+  height: 2px;
+  position: absolute;
+  inset: auto .45rem -1px 0;
+  background: var(--method-accent);
+  transform: scaleX(.2);
+  transform-origin: left;
+  opacity: 0;
+  transition: opacity 280ms ease-in-out, transform 480ms var(--method-ease);
+}
+.tabs button[aria-selected="true"], .tabs button:hover { color: var(--method-accent); }
+.tabs button[aria-selected="true"]::after { opacity: 1; transform: none; }
+.productSurface .engine :is(button, a, [role="tabpanel"]):focus-visible {
+  outline: 2px solid var(--method-accent);
+  outline-offset: 3px;
+}
+.table {
+  position: relative;
+  isolation: isolate;
+  min-height: clamp(14rem, 23vw, 21rem);
+  border: 1px solid var(--method-rule);
+  display: grid;
+  align-items: stretch;
+  background: #f9f8fb;
+}
+.table::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #342c63;
+  mask: linear-gradient(118deg, transparent 46%, #000 100%);
+  opacity: .055;
+  pointer-events: none;
+}
+.table::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("/agent-thesis/receding-cells.svg") center / 690px auto;
+  mask: linear-gradient(105deg, transparent 40%, #000 100%);
+  opacity: .055;
+  pointer-events: none;
+}
+.motionLayer { display: grid; z-index: 1; mix-blend-mode: multiply; }
+.artifact { display: grid; grid-template-columns: 1.12fr .88fr; min-width: 0; }
+.artifactCopy {
+  align-self: center;
+  padding: 1.25rem .25rem 1.25rem clamp(.95rem, 4vw, 3.5rem);
+}
+.artifactTitle {
+  display: block;
+  font-size: clamp(1.52rem, 4.3vw, 4.25rem);
+  line-height: .98;
+  font-weight: 580;
+  letter-spacing: -.04em;
+}
+.actions {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: .35rem .55rem;
+  margin-top: .95rem;
+  min-height: 3.15rem;
+}
+.sample, .secondary, .liveControl button {
+  padding: .5rem .6rem;
+  color: var(--method-ink);
+  font-size: clamp(.68rem, 1.05vw, .86rem);
+  line-height: 1.2;
+}
+.sample, .secondary { border: 1px solid #686775; }
+.table:not([data-stage="0"]) .sample, .liveControl button {
+  background: var(--method-ink);
+  color: white;
+  border: 1px solid transparent;
+}
+.table:not([data-stage="0"]) .secondary {
+  border-color: transparent;
+  text-decoration: underline;
+  text-underline-offset: .18rem;
+}
+.engraving { position: relative; margin: .4rem; }
+.engraving img, .plate img {
+  object-fit: contain;
+  filter: grayscale(1) invert(1) contrast(1.18) brightness(1.09);
+  mask-image: radial-gradient(ellipse 72% 59%, #000 62%, transparent 100%);
+}
+.result {
+  display: grid;
+  align-items: center;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  padding: .4rem .75rem 3.65rem;
+  gap: .35rem;
+}
+.artifact[hidden], .result[hidden] { display: none; }
+.plate img { display: block; width: 100%; height: auto; }
+.liveControl {
+  position: absolute;
+  z-index: 2;
+  inset: calc(50% + clamp(1.36rem, 2.9vw, 2.65rem)) auto auto clamp(.95rem, 4vw, 3.5rem);
+}
+.liveControl[data-opened="true"] { inset-block: auto 1rem; }
+.liveControl button { cursor: pointer; min-height: 44px; transition: background-color 360ms ease-in-out; }
+.liveControl button:hover { background-color: var(--method-accent); }
+.engine .note {
+  margin: .9rem 0 .2rem;
+  min-height: 3.25em;
+  max-width: 50ch;
+  font-size: .93rem;
+  color: #53545d;
+  line-height: 1.55;
+}
+.link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--method-ink);
+  font-size: .88rem;
+  text-decoration: underline;
+  text-underline-offset: .25em;
+  transition: color 320ms ease-in-out;
+}
+.link:hover { color: var(--method-accent); }
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media (max-width: 800px) {
+  .productSurface .composition { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .engine *, .engine *::after { transition: none; }
+}
