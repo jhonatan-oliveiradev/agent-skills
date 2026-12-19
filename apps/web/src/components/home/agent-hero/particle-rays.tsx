@@ -12,8 +12,6 @@ export interface ParticleRaysProps {
   length?: number;
   originX?: number;
   angle?: number;
-  /** Optional angular sway in degrees; stationary in reduced motion. */
-  sway?: number;
   rayCount?: number;
   particleCount?: number;
   particleSize?: number;
@@ -56,16 +54,17 @@ float hash(float n) {
 // Project through a moving aperture. Each slit has a fine core and a diffuse shoulder.
 float aperture(vec2 p) {
   float x = p.x * rays / (.52 * max(.45, 1. + 2.15 * p.y));
-  x += .19 * sin(1.72 * x + 3.8) + .08 * sin(3.1 * x + .24 * time) - .16;
+  // Fixed aperture: motion comes from dust crossing the light, not moving slits.
+  x += .19 * sin(1.72 * x + 3.8) + .08 * sin(3.1 * x) - .16;
   float slit = floor(x + .5);
   float seed = hash(slit + 24.);
-  float shift = .09 * sin(slit * 4.1 + time * .24) + .065 * sin(time * .51 + seed * 31.);
+  float shift = .09 * sin(slit * 4.1) + .065 * sin(seed * 31.);
   float d = x - slit - shift;
   float shaft = bell(d / (.14 + .2 * seed)) + .29 * bell((d - .14) * 7.);
-  float flutter = .7 + .30 * sin(time * .46 + seed * 47.);
+  float brightness = .7 + .30 * sin(seed * 47.);
   float edge = 1. - smoothstep(.3, .50, abs(x) / rays);
   float fringes = 1. - smoothstep(.31, .49, abs(x - slit));
-  return shaft * flutter * (.58 + seed) * edge * fringes;
+  return shaft * brightness * (.58 + seed) * edge * fringes;
 }
 
 float illumination(vec2 p, float shafts) {
@@ -154,7 +153,8 @@ void main() {
   float phase = hash(id + 50231.) * 6.2831853;
   float depth = hash(id + 981.) * 2. - 1.;
   float z = depth * depth;
-  float y = fract(hash(id * 1.21) + time * (.0019 + .0013 * depth)) * 1.24 - .12;
+  float fall = mix(.0014, .0058, hash(id + 329.)) * (.46 + .54 * z);
+  float y = fract(hash(id * 1.21) + time * fall) * 1.24 - .12;
   float radius = sqrt(-2. * log(max(.00001, hash(id + 7777.))));
   float x = radius * cos(phase) * (.155 + .01 * y + .11 * z);
   x *= 1. - .37 * bell((y - .40) * 5.) * (1. - z);
@@ -165,7 +165,7 @@ void main() {
   p += (.01 + .018 * z) * drift;
   vec2 point = source + rotation * (p * scale);
   float seed = hash(id + 2488.);
-  float twinkle = .5 + .5 * sin(time * (1.2 + 2.1 * seed) + phase * 7.);
+  float twinkle = .5 + .5 * sin(time * (.62 + .76 * seed) + phase * 7.);
   vec2 offset = point - pointer.xy;
   float hover = .68 * pointer.w * (1. - smoothstep(.0, pointer.z, length(offset)));
   float flicker = .5 + .5 * sin(clock * (14. + seed * 22.) + phase);
@@ -304,7 +304,6 @@ export default function ParticleRays({
   length = 1,
   originX = 0.5,
   angle = 0,
-  sway = 0,
   rayCount = 12,
   particleCount = 16500,
   particleSize = 1,
@@ -330,7 +329,6 @@ export default function ParticleRays({
     length,
     originX,
     angle: (angle * Math.PI) / 180,
-    sway: (sway * Math.PI) / 180,
     rayCount,
     particleCount,
     particleSize,
@@ -402,9 +400,8 @@ export default function ParticleRays({
       const aspect = canvas.width / canvas.height;
       const width = Math.max(0.01, s.spread) * Math.min(1, Math.max(0.46, aspect));
       const height = Math.max(0.01, s.length);
-      const angleNow = s.angle + (motion.matches ? 0 : Math.sin(time * 1.25) * s.sway);
-      const sn = Math.sin(angleNow);
-      const cs = Math.cos(angleNow);
+      const sn = Math.sin(s.angle);
+      const cs = Math.cos(s.angle);
       rotation[0] = rotation[3] = cs;
       rotation[1] = -sn;
       rotation[2] = sn;
