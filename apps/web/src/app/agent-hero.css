@@ -31,8 +31,8 @@ body:has(.agent-hero) { --agent-hero-header-height: 73px; }
 }
 .agent-hero__sculpture {
   position: absolute;
-  inset: auto auto 0 50%;
-  width: min(42vw, 58svh, 43rem);
+  inset: auto auto calc(-1 * clamp(1.6rem, 4.65svh, 3.75rem)) 50%;
+  width: min(45vw, 65svh, 47rem);
   aspect-ratio: 1000 / 1475;
   translate: -50% 0;
   margin:0; padding:0; border:0; background:transparent; cursor:pointer;
@@ -62,7 +62,7 @@ body:has(.agent-hero) { --agent-hero-header-height: 73px; }
   max-inline-size: 36vw;
   pointer-events:none;
 }
-.agent-hero h1 span:first-child { top: clamp(8rem, 24%, 14rem); left:var(--hero-edge); }
+.agent-hero h1 span:first-child { top: clamp(8rem, 24%, 14rem); left:var(--hero-edge); font-size:.92em; }
 .agent-hero h1 span:last-child { bottom: 13%; right:var(--hero-edge); max-inline-size: 32vw; }
 .agent-hero__marker, .agent-hero__index {
   position:absolute;
@@ -99,12 +99,12 @@ body:has(.agent-hero) { --agent-hero-header-height: 73px; }
   #main-content .product-home .agent-hero h1 { position:relative; inset:auto; grid-row:2 / 5; grid-column:1; display:grid; grid-template-rows:subgrid; font-size:clamp(2.2rem,10vw,3.8rem); }
   .agent-hero h1 span, .agent-hero__marker, .agent-hero__intro { position:relative; inset:auto; }
   .agent-hero__marker { grid-row:1; margin-bottom:.9rem; }
-  .agent-hero h1 span:first-child { grid-row:1; inset:auto; max-inline-size:none; }
+  .agent-hero h1 span:first-child { grid-row:1; inset:auto; max-inline-size:none; font-size:inherit; }
   .agent-hero h1 span:last-child { grid-row:3; inset:auto; max-inline-size:none; white-space:normal; }
-  .agent-hero__scene { position:relative; grid-row:3; grid-column:1; margin-inline:calc(-1 * var(--hero-edge)); min-height:clamp(16rem,75vw,27rem); }
-  .agent-hero__sculpture {width:auto;height:calc(100% + 1rem);}
+  .agent-hero__scene { position:relative; grid-row:3; grid-column:1; margin-inline:calc(-1 * var(--hero-edge)); min-height:clamp(16rem,75vw,27rem); overflow:clip; }
+  .agent-hero__sculpture { --sculpture-crop: clamp(1.55rem, 7.5vw, 3rem); width:auto; height:calc(110% + 1rem); bottom:calc(-1 * var(--sculpture-crop)); }
   /* Fade the alpha of the sculpture itself; never cover the shared rays with a blue strip. */
-  .agent-hero__sculpture :is(img,canvas) { mask-image:linear-gradient(to bottom, #000 77%, transparent 99%); }
+  .agent-hero__sculpture :is(img,canvas) { mask-image:linear-gradient(to bottom, #000 74%, transparent calc(100% - var(--sculpture-crop))); }
   .agent-hero__index { display:none; }
   .agent-hero__intro { grid-row:5; max-width:35ch; margin:1rem auto 0; }
   .agent-hero__intro p { text-wrap:balance; }
