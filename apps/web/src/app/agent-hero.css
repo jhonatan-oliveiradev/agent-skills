@@ -1,8 +1,9 @@
 /* Home chrome and hero share the same origin; the light is never tied to the artwork grid. */
 body:has(.agent-hero) { --agent-hero-header-height: 73px; }
+.product-home { --agent-signature-blue: #372cf8; }
 
 #main-content .product-home .agent-hero {
-  --hero-blue: #372cf8;
+  --hero-blue: var(--agent-signature-blue);
   --hero-edge: clamp(1.5rem, 3.4vw, 3.75rem);
   position: relative;
   isolation: isolate;

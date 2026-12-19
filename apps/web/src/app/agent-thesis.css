@@ -24,9 +24,10 @@
 }
 #main-content .product-home .agent-gallery-index .product-section-heading h2 {
   max-width: 18ch;
+  color: var(--agent-signature-blue);
 }
 #main-content .product-home .agent-gallery-index .product-inline-link {
-  color: #17191c;
+  color: var(--agent-signature-blue);
 }
 .agent-gallery-pattern {
   position: absolute;
@@ -58,6 +59,7 @@
 }
 #main-content .product-home .agent-thesis h2 {
   margin: 0;
+  color: var(--agent-signature-blue);
   font-family: var(--font-instrument), sans-serif;
   font-size: clamp(2.85rem, 5.1vw, 5.9rem);
   font-weight: 550;
@@ -66,7 +68,6 @@
   text-wrap: balance;
 }
 .agent-thesis h2 > span { display: block; }
-.agent-thesis h2 > span:last-child { color: #51535a; }
 .product-home .agent-thesis__observation {
   max-width: 39ch;
   margin: 1.25rem 0 clamp(1.65rem, 4vw, 3rem);
@@ -91,13 +92,14 @@
   align-items: center;
   margin-top: 1rem;
   min-height: 44px;
-  color: var(--thesis-stone);
+  color: var(--agent-signature-blue);
+  transition: color .32s ease-in-out;
   font-size: .94rem;
   font-weight: 600;
   text-underline-offset: .3em;
 }
-#main-content .agent-thesis .agent-thesis__next:hover { color: #323545; }
-#main-content .agent-thesis .agent-thesis__next:focus-visible { outline: 2px solid #323545; outline-offset: 4px; }
+#main-content .agent-thesis .agent-thesis__next:hover { color: #231ab6; }
+#main-content .agent-thesis .agent-thesis__next:focus-visible { outline: 2px solid var(--agent-signature-blue); outline-offset: 4px; }
 .agent-thesis__art {
   position: relative;
   margin: 0;

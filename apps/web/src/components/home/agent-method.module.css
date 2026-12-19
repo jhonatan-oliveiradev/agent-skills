@@ -13,7 +13,8 @@
   gap: clamp(1.5rem, 6vw, 7rem);
   align-items: start;
 }
-.heading h2 {
+.productSurface .heading h2 {
+  color: var(--agent-signature-blue);
   text-wrap: balance;
 }
 :global(.product-home) .productSurface .heading > p {
@@ -24,7 +25,7 @@
 }
 .engine {
   --method-ink: #191a20;
-  --method-accent: #3326bc;
+  --method-accent: var(--agent-signature-blue);
   --method-rule: #d5d4dc;
   --method-ease: cubic-bezier(.22, 1, .36, 1);
   min-width: 0;
@@ -172,13 +173,13 @@
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  color: var(--method-ink);
+  color: var(--method-accent);
   font-size: .88rem;
   text-decoration: underline;
   text-underline-offset: .25em;
   transition: color 320ms ease-in-out;
 }
-.link:hover { color: var(--method-accent); }
+.link:hover { color: #231ab6; }
 .visuallyHidden {
   position: absolute;
   width: 1px;
