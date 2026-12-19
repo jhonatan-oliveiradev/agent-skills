@@ -9,6 +9,15 @@ describe("ocean relief", () => {
     expect(d).toMatch(/L1400 400L0 400Z$/);
     expect(d).not.toMatch(/NaN|Infinity/);
   });
+  it.each([480, 1240, 4300])("draws an unclipped first crest on stage width %s", (width) => {
+    for (const t of [0, 1, 9, 31]) {
+      const d = oceanPath(0, t, width);
+      expect(d).toMatch(new RegExp(`L${width} 400L0 400Z$`));
+      const samples = Array.from({ length: 24 }, (_, i) => waveHeight(0, width * i / 23, t, width));
+      expect(Math.min(...samples)).toBeGreaterThan(12);
+      expect(Math.max(...samples) - Math.min(...samples)).toBeGreaterThan(30);
+    }
+  });
   it("evolves in time without layers crossing or leaving the stage", () => {
     for (let t = 0; t <= 60; t += .5) {
       for (let x = 0; x <= 1400; x += 20) {

@@ -2,7 +2,7 @@
 
 import { useEffect, useId, useRef } from "react";
 import gsap from "gsap";
-import { oceanBands, oceanPath } from "./ocean-waves";
+import { oceanBands, oceanPath, OCEAN_DEFAULT_WIDTH, OCEAN_HEIGHT } from "./ocean-waves";
 
 const initialContours = oceanBands.map((_, i) => oceanPath(i, 0));
 
@@ -19,13 +19,30 @@ export function OceanRelief() {
     let running = false;
     let time = 0;
     let elapsed = 0;
+    let width = OCEAN_DEFAULT_WIDTH;
+
+    function draw(t: number) {
+      paths.current.forEach((path, i) => path?.setAttribute("d", oceanPath(i, t, width)));
+    }
+
+    function fit() {
+      const rect = node!.getBoundingClientRect();
+      if (!rect.width || !rect.height) return;
+      // Adapt the SVG geometry to the rendered ratio. Uniform scaling keeps
+      // the halftone dots round without slicing the first wave off the top.
+      const nextWidth = Math.max(1, Math.round(rect.width * OCEAN_HEIGHT / rect.height));
+      if (nextWidth === width) return;
+      width = nextWidth;
+      node!.setAttribute("viewBox", `0 0 ${width} ${OCEAN_HEIGHT}`);
+      draw(motion.matches ? 0 : time);
+    }
 
     function tick(_time: number, deltaMs: number) {
       elapsed += Math.min(deltaMs, 50);
       if (elapsed < 32) return;
       time += elapsed / 1000;
       elapsed = 0;
-      paths.current.forEach((path, i) => path?.setAttribute("d", oceanPath(i, time)));
+      draw(time);
     }
 
     function sync() {
@@ -37,7 +54,7 @@ export function OceanRelief() {
     }
 
     function preference() {
-      if (motion.matches) paths.current.forEach((path, i) => path?.setAttribute("d", initialContours[i]));
+      if (motion.matches) draw(0);
       sync();
     }
 
@@ -46,10 +63,14 @@ export function OceanRelief() {
       sync();
     });
     io.observe(node);
+    const size = new ResizeObserver(fit);
+    fit();
+    size.observe(node);
     motion.addEventListener("change", preference);
     document.addEventListener("visibilitychange", sync);
     return () => {
       io.disconnect();
+      size.disconnect();
       gsap.ticker.remove(tick);
       motion.removeEventListener("change", preference);
       document.removeEventListener("visibilitychange", sync);
@@ -57,7 +78,7 @@ export function OceanRelief() {
   }, []);
 
   return (
-    <svg viewBox="0 0 1400 400" className="ocean-footer__water" ref={svg} preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+    <svg viewBox={`0 0 ${OCEAN_DEFAULT_WIDTH} ${OCEAN_HEIGHT}`} className="ocean-footer__water" ref={svg} preserveAspectRatio="none" aria-hidden="true" focusable="false">
       <defs>
         {oceanBands.map((band, i) => (
           <pattern key={i} id={`${scope}-halftone-${i}`} width={band.pitch} height={band.pitch} patternUnits="userSpaceOnUse" patternTransform={`translate(${i * 1.1} ${i * .8}) rotate(43)`}>

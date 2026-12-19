@@ -81,17 +81,37 @@ footer.site-footer[data-footer-mode="ocean"] {
   font-size:.9rem;
 }
 .ocean-footer__bottom p {margin:0;}
-.ocean-footer__water { width:100%;height:clamp(15rem,34vw,33rem);display:block;pointer-events:none; }
-body:has(.site-header[data-product-tone="ink"]):has(.ocean-footer) .product-scroll-track { visibility:hidden; }
+.ocean-footer__water { width:100%;height:clamp(9.5rem,24svh,16rem);display:block;pointer-events:none; }
+/* The home shoreline can fill the viewport without borrowing the preceding panel. */
+body:has(.product-home) footer.site-footer[data-footer-mode="ocean"] {
+  min-block-size: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+body:has(.product-home) .ocean-footer__sheet { padding-top: clamp(5.5rem, 14svh, 10.5rem); }
+body:has(.product-home) .site-header[data-site-chrome="publication-bar"][data-product-tone="ocean"]:not(:has(.navigation-trigger[aria-expanded="true"])) {
+  color: #fcfdff;
+  --text: #fcfdff;
+  --text-muted: #e2ebff;
+  --brand: #c5d9ff;
+  --border: transparent;
+  background: transparent;
+  backdrop-filter: none;
+  border-bottom-color: transparent;
+  box-shadow: none;
+}
+body:has(.site-header[data-product-tone="ocean"]):has(.ocean-footer) .product-scroll-track { visibility:hidden; }
 @media(max-width: 940px) {
   .ocean-footer__body {grid-template-columns:1fr;gap:2.25rem;}
   .ocean-footer__directory {padding-top:.35rem;}
 }
 @media(max-width: 600px) {
-  .ocean-footer__directory {grid-template-columns:repeat(2,minmax(0,1fr));gap:1.65rem 1.1rem;}
+  .ocean-footer__body {gap:1.55rem;padding-bottom:1.55rem;}
+  .ocean-footer__directory {grid-template-columns:repeat(2,minmax(0,1fr));gap:1.15rem 1.1rem;}
   .ocean-footer__directory a {padding-block:.28rem;}
-  .ocean-footer__bottom {padding-bottom:1.55rem;}
-  .ocean-footer__water {height:clamp(12.25rem,57vw,17rem);}
+  .ocean-footer__bottom {padding-top:1.25rem;padding-bottom:1.15rem;}
+  .ocean-footer__water {height:clamp(7.5rem,32vw,11rem);}
 }
 @media(prefers-reduced-motion:reduce) {
   .ocean-footer a {transition:none;}

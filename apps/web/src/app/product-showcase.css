@@ -299,3 +299,33 @@ html:not(.dark) body:has(.product-home) .site-header[data-site-chrome="publicati
 @media (prefers-reduced-motion: reduce) {
   .product-home .product-proof__contact-motion { opacity: 1 !important; }
 }
+
+/* Hatch Cells from Book of Shapes, used as part of the installation scene. */
+.product-home .product-install {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+}
+.product-home .product-install::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 86% 60%, #235a4628, transparent 66%);
+  mask-image: url("/agent-thesis/hatch-cells.svg"), linear-gradient(90deg, transparent 56%, black 83%);
+  mask-size: clamp(30rem, 68vw, 61rem) auto, 100% 100%;
+  mask-position: right -4rem center, center;
+  mask-repeat: no-repeat;
+  mask-composite: intersect;
+}
+.dark .product-home .product-install::before {
+  background: radial-gradient(ellipse at 86% 60%, #acf2bf36, transparent 64%);
+}
+@media (max-width: 700px) {
+  .product-home .product-install::before {
+    mask-image: url("/agent-thesis/hatch-cells.svg"), radial-gradient(ellipse at 94% 78%, black, transparent 62%);
+    mask-position: right -12rem bottom -8rem, center;
+    opacity: .77;
+  }
+}

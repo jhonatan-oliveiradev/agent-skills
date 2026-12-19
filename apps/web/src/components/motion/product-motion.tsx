@@ -23,7 +23,7 @@ export function ProductMotion() {
       [".product-install", "green"],
       [".product-packs", "packs"],
       [".product-close", "blue"],
-      [".site-footer", "ink"],
+      [".ocean-footer", "ocean"],
     ] as const;
     const sections = surfaces.flatMap(([selector, tone]) => {
       const element = document.querySelector<HTMLElement>(selector);
