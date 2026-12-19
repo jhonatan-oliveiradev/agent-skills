@@ -1,4 +1,5 @@
 import type { Metadata, Route } from "next";
+import { AgentSkillIndex } from "@/components/home/agent-skill-index";
 import Image from "next/image";
 import Link from "next/link";
 import { resolveLocale } from "@/components/foundation-route";
@@ -9,6 +10,8 @@ import { MethodEngine } from "@/components/motion/method-engine";
 import { ProductMotion } from "@/components/motion/product-motion";
 import { getBuiltWithSkillsCases } from "@/lib/built-with-skills";
 import { getCatalog, getLocalizedPacks, getLocalizedSkills } from "@/lib/catalog";
+import { editorialMethodsCopy } from "@/lib/editorial-methods-copy";
+import { messages } from "@/lib/messages";
 import { homeManifesto } from "@/lib/home-content";
 import { HeroButton } from "@/registry/cojeev/ui/hero-button";
 import { StatueScene } from "@/components/home/agent-hero/statue-scene";
@@ -39,7 +42,6 @@ const content = {
     skillsLabel: "START SOMEWHERE",
     skillsTitle: "Pick the capability your next project needs.",
     skillsText: "One skill for a focused job. Each has its own scope, guidance and installation path.",
-    skillAction: "Explore skill",
     allSkills: "Browse all skills",
     installLabel: "FROM INTEREST TO PRACTICE",
     installTitle: <>A method you can <em>actually use.</em></>,
@@ -80,7 +82,6 @@ const content = {
     skillsLabel: "COMECE POR AQUI",
     skillsTitle: "Escolha o recurso que seu próximo projeto precisa.",
     skillsText: "Uma skill para uma tarefa específica. Cada uma tem escopo, instruções e seu próprio caminho de instalação.",
-    skillAction: "Conhecer a skill",
     allSkills: "Ver todas as skills",
     installLabel: "DA DESCOBERTA À PRÁTICA",
     installTitle: <>Um método para <em>usar de verdade.</em></>,
@@ -118,6 +119,10 @@ export async function generateMetadata({ params }: HomePageProps): Promise<Metad
 export default async function HomePage({ params }: HomePageProps) {
   const locale = await resolveLocale(params);
   const copy = content[locale];
+  const categoryNames: Readonly<Record<string, string>> = {
+    ...messages[locale].skillsCatalog.categories,
+    ...editorialMethodsCopy[locale].categoryLabels,
+  };
   const catalog = getCatalog();
   const skills = getLocalizedSkills(locale);
   const packs = getLocalizedPacks(locale).filter((pack) => pack.status === "active");
@@ -192,8 +197,17 @@ export default async function HomePage({ params }: HomePageProps) {
       <section className="product-skills" aria-labelledby="skills-title">
         <div className="product-shell">
           <header className="product-section-heading"><div><p className="product-eyebrow">{copy.skillsLabel}</p><h2 id="skills-title">{copy.skillsTitle}</h2></div><p>{copy.skillsText}</p></header>
-          <div className="product-skills__list">{featured.map((skill, index) => <Link className="product-skill" href={href(`/skills/${skill.slug}`)} key={skill.slug}><span className="product-skill__number">0{index + 1}</span><div><span className="product-skill__category">{skill.category}</span><h3>{skill.displayName}</h3><p>{skill.primaryBenefit}</p></div><span className="product-skill__arrow" aria-label={copy.skillAction}>↗</span></Link>)}</div>
-          <Link className="product-inline-link" href={href("/skills")}>{copy.allSkills}<span aria-hidden="true">↗</span></Link>
+          <AgentSkillIndex
+            locale={locale}
+            skills={featured.map((skill) => ({
+              slug: skill.slug,
+              displayName: skill.displayName,
+              category: categoryNames[skill.category] ?? skill.category.replaceAll("-", " "),
+              primaryBenefit: skill.primaryBenefit,
+              href: href(`/skills/${skill.slug}`),
+            }))}
+          />
+          <Link className="product-inline-link" href={href("/skills")}>{copy.allSkills}<ProofArrow /></Link>
         </div>
       </section>
 
