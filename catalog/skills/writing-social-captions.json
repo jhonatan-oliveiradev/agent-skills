@@ -1,0 +1,72 @@
+{
+  "$schema": "../schemas/skill.schema.json",
+  "slug": "writing-social-captions",
+  "category": "social-content-studio",
+  "packs": [
+    "social-content-studio"
+  ],
+  "maturity": "beta",
+  "difficulty": "intermediate",
+  "featured": false,
+  "compatibility": {
+    "surfaces": [
+      "chatgpt",
+      "codex"
+    ],
+    "operatingSystems": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "installModes": [
+      "plugin",
+      "filesystem"
+    ]
+  },
+  "tags": [
+    "copywriting",
+    "captions",
+    "accessibility",
+    "social-media",
+    "community"
+  ],
+  "dependencies": [],
+  "relatedSkills": [
+    "writing-social-narratives",
+    "writing-brand-voice-and-messaging",
+    "editing-for-clarity-and-tone",
+    "writing-conversion-copy"
+  ],
+  "version": "1.1.0",
+  "updatedAt": "2026-12-31",
+  "locales": {
+    "en": {
+      "displayName": "Writing Social Captions",
+      "summary": "Creates specific, voice-aware social captions and meaningful alternative text that complement an asset.",
+      "primaryBenefit": "Adds context and useful actions without restating every slide or inventing authority.",
+      "whenToUse": "Use when captioning an existing concept, carousel, Story, image or short video for a social channel.",
+      "whenNotToUse": "Do not use to create the entire narrative, define brand strategy, write sales offers, transcribe video or publish.",
+      "useCases": [
+        "Write a concise caption that extends an educational carousel",
+        "Adapt one social caption to two channels and prepare alt text"
+      ],
+      "examplePrompts": [
+        "Write the caption and proposed alternative text for this approved educational carousel; flag unsupported claims and avoid repeating slides."
+      ]
+    },
+    "pt-BR": {
+      "displayName": "Redação de Legendas para Redes Sociais",
+      "summary": "Cria legendas específicas, fiéis à voz e com texto alternativo significativo que complementa a peça.",
+      "primaryBenefit": "Acrescenta contexto e ações úteis sem repetir todos os slides ou inventar autoridade.",
+      "whenToUse": "Use ao legendar um conceito, carrossel, Story, imagem ou vídeo curto já definido.",
+      "whenNotToUse": "Não use para criar toda a narrativa, definir estratégia de marca, escrever ofertas de venda, transcrever vídeo ou publicar.",
+      "useCases": [
+        "Escrever uma legenda breve que amplie um carrossel educativo",
+        "Adaptar a legenda para dois canais e preparar texto alternativo"
+      ],
+      "examplePrompts": [
+        "Escreva a legenda e o texto alternativo proposto para este carrossel educativo aprovado; sinalize afirmações sem fonte e evite repetir os slides."
+      ]
+    }
+  }
+}

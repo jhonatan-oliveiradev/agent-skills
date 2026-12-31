@@ -1,0 +1,72 @@
+{
+  "$schema": "../schemas/skill.schema.json",
+  "slug": "planning-social-content-series",
+  "category": "social-content-studio",
+  "packs": [
+    "social-content-studio"
+  ],
+  "maturity": "beta",
+  "difficulty": "intermediate",
+  "featured": false,
+  "compatibility": {
+    "surfaces": [
+      "chatgpt",
+      "codex"
+    ],
+    "operatingSystems": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "installModes": [
+      "plugin",
+      "filesystem"
+    ]
+  },
+  "tags": [
+    "content-strategy",
+    "editorial",
+    "social-media",
+    "series",
+    "calendar"
+  ],
+  "dependencies": [],
+  "relatedSkills": [
+    "writing-social-narratives",
+    "directing-social-visuals",
+    "preparing-social-publication",
+    "defining-brand-strategy"
+  ],
+  "version": "1.1.0",
+  "updatedAt": "2026-12-31",
+  "locales": {
+    "en": {
+      "displayName": "Planning Social Content Series",
+      "summary": "Turns a shared editorial theme into distinct audience-relevant episodes, formats and a realistic production calendar.",
+      "primaryBenefit": "Creates a recognizable series without repetitive arguments or invented evidence.",
+      "whenToUse": "Use when planning a content series, editorial pillars, multiple social posts or a campaign calendar.",
+      "whenNotToUse": "Do not use to write final captions, design a brand system, render videos or publish posts.",
+      "useCases": [
+        "Map a theme from culture or science to distinct professional insights",
+        "Build a reviewable content calendar with meaningful format variation"
+      ],
+      "examplePrompts": [
+        "Plan eight educational posts around uncertainty and engineering decisions, with distinct learning goals, proof status, formats and approval checkpoints."
+      ]
+    },
+    "pt-BR": {
+      "displayName": "Planejamento de Séries para Redes Sociais",
+      "summary": "Transforma um tema editorial em episódios distintos, formatos adequados e um calendário realista de produção.",
+      "primaryBenefit": "Cria séries reconhecíveis sem argumentos repetitivos ou evidências inventadas.",
+      "whenToUse": "Use ao planejar uma série, pilares editoriais, várias publicações ou um calendário de campanha.",
+      "whenNotToUse": "Não use para redigir legendas finais, definir uma identidade de marca, renderizar vídeos ou publicar.",
+      "useCases": [
+        "Relacionar um tema cultural ou científico a aprendizados profissionais distintos",
+        "Construir um calendário revisável com variação relevante de formato"
+      ],
+      "examplePrompts": [
+        "Planeje oito posts educativos sobre incerteza e decisões de engenharia, com objetivos de aprendizado distintos, situação das evidências, formatos e etapas de aprovação."
+      ]
+    }
+  }
+}

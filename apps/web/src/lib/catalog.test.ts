@@ -16,10 +16,23 @@ describe("catalog adapter", () => {
     );
 
     expect(catalog.sourceDigest).toBe(source.sourceDigest);
-    expect(catalog.skills).toHaveLength(66);
-    expect(catalog.packs).toHaveLength(13);
+    expect(catalog.skills).toHaveLength(78);
+    expect(catalog.packs).toHaveLength(15);
     expect(getCatalogCounts()).toEqual(source.counts);
     expect(getSupportedLocales()).toEqual(["en", "pt-BR"]);
+  });
+
+  it("exposes both creative packs with independent localized methods and install commands", () => {
+    for (const locale of ["en", "pt-BR"] as const) {
+      for (const slug of ["social-content-studio", "cinematic-video-studio"]) {
+        const pack = catalogAdapter.getLocalizedPackBySlug(locale, slug);
+        expect(pack?.status).toBe("active");
+        expect(pack?.skills).toHaveLength(6);
+        expect(pack?.name).toBeTruthy();
+        expect(catalogAdapter.getPackInstallCommands(slug, "active")).toEqual({ bash: "./install.sh --pack " + slug, powershell: "./install.ps1 --pack " + slug });
+        expect(pack?.skills.every(skill => skill.category === slug)).toBe(true);
+      }
+    }
   });
 
   it("returns one frozen catalog instance", () => {
@@ -83,7 +96,7 @@ describe("catalog adapter", () => {
 
     expect(adapter.getLocalizedPacks).toBeTypeOf("function");
     const packs = adapter.getLocalizedPacks?.("pt-BR") ?? [];
-    expect(packs).toHaveLength(13);
+    expect(packs).toHaveLength(15);
     expect(packs.every((pack) => pack.status === "active")).toBe(true);
     expect(packs.find((pack) => pack.slug === "frontend-product")).toMatchObject({
       name: "Frontend e Produto",

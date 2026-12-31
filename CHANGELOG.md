@@ -4,6 +4,12 @@ All notable changes to this skill library are documented here.
 
 ## [Unreleased]
 
+### Social Content Studio & Cinematic Video Studio
+
+- Added two original six-method packs for social editorial creation and cinematic video production, bringing the catalog to 78 canonical skills and 15 active packs.
+- Added reusable, tool-neutral workflows for series strategy, evidence-based copy, visual direction, platform-native formats, storyboard and teaser approval, media provenance, frame-based motion, sound design and export QA.
+- Kept all original production assets and private client information outside the public catalog; skills do not imply access to renderers, rights or publication approval.
+
 ### Studio home
 
 - Rebuilt the Studio home as a continuous scroll narrative, "from stone to glass": the statue turns to glass, the camera passes through the blindfold into the brief, and the method, cases, skills, and installation follow as distinct scenes. Small screens, short windows, and reduced motion get a complete page without held scenes.
@@ -13,7 +19,7 @@ All notable changes to this skill library are documented here.
 
 ### Art direction for web interfaces
 
-- Added an independently written, framework-agnostic art-direction method to Frontend & Product, inspired by Taste Skill by Leon Lin. It diagnoses interchangeable visual patterns, chooses a product-specific direction, and critiques rendered screens. The current development catalog has 66 skills across 13 active packs.
+- Added an independently written, framework-agnostic art-direction method to Frontend & Product, inspired by Taste Skill by Leon Lin. It diagnoses interchangeable visual patterns, chooses a product-specific direction, and critiques rendered screens. At that stage, the development catalog had 66 skills across 13 active packs.
 
 ### Project showcase and launch
 

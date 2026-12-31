@@ -1,0 +1,73 @@
+{
+  "$schema": "../schemas/skill.schema.json",
+  "slug": "scripting-cinematic-videos",
+  "category": "cinematic-video-studio",
+  "packs": [
+    "cinematic-video-studio"
+  ],
+  "maturity": "beta",
+  "difficulty": "intermediate",
+  "featured": false,
+  "compatibility": {
+    "surfaces": [
+      "chatgpt",
+      "codex"
+    ],
+    "operatingSystems": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "installModes": [
+      "plugin",
+      "filesystem"
+    ]
+  },
+  "tags": [
+    "video",
+    "script",
+    "storytelling",
+    "voiceover",
+    "timing"
+  ],
+  "dependencies": [],
+  "relatedSkills": [
+    "storyboarding-cinematic-videos",
+    "planning-written-communication",
+    "writing-brand-voice-and-messaging",
+    "writing-social-narratives",
+    "preparing-project-launch"
+  ],
+  "version": "1.1.0",
+  "updatedAt": "2026-12-31",
+  "locales": {
+    "en": {
+      "displayName": "Scripting Cinematic Videos",
+      "summary": "Translate a message into an evidence-aware cinematic script with timed beats.",
+      "primaryBenefit": "A script that communicates one idea within its actual runtime without making unsupported claims.",
+      "whenToUse": "Use when turning a creative brief, verified product evidence, educational idea, or fictional concept into a timed video script with narrative beats, voiceover, on-screen copy, and a feasible duration.",
+      "whenNotToUse": "Do not use for final image generation, shot design, animation implementation, mixing, or publishing.",
+      "useCases": [
+        "Plan a short explainer from verified technical evidence.",
+        "Adapt a fictional educational story into a 45-second narration."
+      ],
+      "examplePrompts": [
+        "Write a 30-second script about a queue that retries failed jobs. Separate verified behavior from illustration, and reserve time for narration and reading."
+      ]
+    },
+    "pt-BR": {
+      "displayName": "Roteiros de Vídeos Cinematográficos",
+      "summary": "Transforme uma mensagem em roteiro cinematográfico com evidências e blocos cronometrados.",
+      "primaryBenefit": "Um roteiro que comunica uma ideia no tempo disponível sem promessas sem fundamento.",
+      "whenToUse": "Use ao converter um briefing, evidência de produto, ideia educativa ou conceito ficcional em roteiro cronometrado.",
+      "whenNotToUse": "Não use para gerar imagens finais, desenhar planos, implementar animação, mixar ou publicar.",
+      "useCases": [
+        "Planejar um explicativo curto com evidências técnicas verificadas.",
+        "Adaptar uma história educativa ficcional à narração de 45 segundos."
+      ],
+      "examplePrompts": [
+        "Crie um roteiro de 30 segundos sobre uma fila que repete tarefas com falha. Separe comportamento verificado de ilustração e reserve tempo de narração e leitura."
+      ]
+    }
+  }
+}

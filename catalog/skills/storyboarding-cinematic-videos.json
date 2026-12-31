@@ -1,0 +1,72 @@
+{
+  "$schema": "../schemas/skill.schema.json",
+  "slug": "storyboarding-cinematic-videos",
+  "category": "cinematic-video-studio",
+  "packs": [
+    "cinematic-video-studio"
+  ],
+  "maturity": "beta",
+  "difficulty": "intermediate",
+  "featured": false,
+  "compatibility": {
+    "surfaces": [
+      "chatgpt",
+      "codex"
+    ],
+    "operatingSystems": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "installModes": [
+      "plugin",
+      "filesystem"
+    ]
+  },
+  "tags": [
+    "storyboard",
+    "style-frames",
+    "animation",
+    "previsualization",
+    "video"
+  ],
+  "dependencies": [],
+  "relatedSkills": [
+    "scripting-cinematic-videos",
+    "producing-video-assets",
+    "implementing-programmatic-video",
+    "directing-social-visuals"
+  ],
+  "version": "1.1.0",
+  "updatedAt": "2026-12-31",
+  "locales": {
+    "en": {
+      "displayName": "Storyboarding Cinematic Videos",
+      "summary": "Convert timed narrative beats into distinct, readable shots and a low-cost approval teaser.",
+      "primaryBenefit": "Validate visual direction and pacing before investing in the full master.",
+      "whenToUse": "Use when a timed video script needs shot design, a visual language, style frames, animatic, storyboard, or a short approval teaser before producing a complete video.",
+      "whenNotToUse": "Do not use to write the primary script, generate final media, implement a renderer, or bless an unreviewed master.",
+      "useCases": [
+        "Design an approval teaser for an educational motion comic.",
+        "Resolve a product demo’s portrait composition without cropping its key UI."
+      ],
+      "examplePrompts": [
+        "Develop a shot board, two style frames and a proposed eight-second teaser for this approved script; stop before the master."
+      ]
+    },
+    "pt-BR": {
+      "displayName": "Storyboard de Vídeos Cinematográficos",
+      "summary": "Converta blocos narrativos em planos legíveis e uma prévia curta para aprovação.",
+      "primaryBenefit": "Valide direção visual e ritmo antes de investir no vídeo completo.",
+      "whenToUse": "Use quando um roteiro cronometrado precisar de storyboard, direção de planos, style frames, animatic ou teaser.",
+      "whenNotToUse": "Não use para redigir o roteiro principal, gerar mídia final, implementar renderizador ou aprovar um master sem revisão.",
+      "useCases": [
+        "Desenhar um teaser para aprovação de uma HQ educativa animada.",
+        "Resolver a composição vertical de uma demo sem cortar a interface principal."
+      ],
+      "examplePrompts": [
+        "Desenvolva storyboard, dois style frames e uma proposta de teaser de oito segundos para este roteiro aprovado; pare antes do master."
+      ]
+    }
+  }
+}

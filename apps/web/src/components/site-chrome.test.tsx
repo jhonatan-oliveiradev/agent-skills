@@ -68,8 +68,8 @@ describe("editorial site chrome", () => {
       expect(dialog).toHaveAttribute("data-navigation-mode", "studio-index");
       expect(dialog).toHaveAttribute("data-viewport-contract", "desktop-100dvh");
       expect(container.querySelector('[data-navigation-transition="header-reveal"]')).toBeInTheDocument();
-      expect(within(dialog).getByText("66 SKILLS")).toBeInTheDocument();
-      expect(within(dialog).getByText("13 PACKS")).toBeInTheDocument();
+      expect(within(dialog).getByText("78 SKILLS")).toBeInTheDocument();
+      expect(within(dialog).getByText("15 PACKS")).toBeInTheDocument();
       expect(within(dialog).getByText("1.1.0")).toBeInTheDocument();
       expect(dialog.querySelectorAll(".primary-navigation__mobile-context")).toHaveLength(7);
       expect(dialog.querySelector(".primary-navigation__eyebrow")).toHaveTextContent("INDEX / 01—07");
@@ -128,8 +128,8 @@ describe("editorial site chrome", () => {
     const collection = footer.querySelector<HTMLElement>(".shore__collection");
     expect(collection).toBeInTheDocument();
     expect(within(collection!).getByText(methodsLabel)).toBeInTheDocument();
-    expect(within(collection!).getByText("66")).toBeInTheDocument();
-    expect(within(collection!).getByText("13")).toBeInTheDocument();
+    expect(within(collection!).getByText("78")).toBeInTheDocument();
+    expect(within(collection!).getByText("15")).toBeInTheDocument();
     expect(footer).toHaveTextContent(/© \d{4} Agent Skills Studio/);
     const art = container.querySelector(".shoreline");
     expect(art).toHaveAttribute("aria-hidden", "true");

@@ -1,0 +1,72 @@
+{
+  "$schema": "../schemas/skill.schema.json",
+  "slug": "designing-social-formats",
+  "category": "social-content-studio",
+  "packs": [
+    "social-content-studio"
+  ],
+  "maturity": "beta",
+  "difficulty": "intermediate",
+  "featured": false,
+  "compatibility": {
+    "surfaces": [
+      "chatgpt",
+      "codex"
+    ],
+    "operatingSystems": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "installModes": [
+      "plugin",
+      "filesystem"
+    ]
+  },
+  "tags": [
+    "carousels",
+    "stories",
+    "reels",
+    "layout",
+    "responsive-design"
+  ],
+  "dependencies": [],
+  "relatedSkills": [
+    "writing-social-narratives",
+    "directing-social-visuals",
+    "storyboarding-cinematic-videos",
+    "preparing-social-publication"
+  ],
+  "version": "1.1.0",
+  "updatedAt": "2026-12-31",
+  "locales": {
+    "en": {
+      "displayName": "Designing Social Formats",
+      "summary": "Adapts carousels, Stories, static posts and Reel plans to their native reading behaviors.",
+      "primaryBenefit": "Avoids crop-only reuse and preserves legibility, distinct composition and honest delivery status.",
+      "whenToUse": "Use for multi-slide layouts, Stories, short-video visual handoffs, single-image posts and cross-format adaptations.",
+      "whenNotToUse": "Do not use to render a complete film, schedule posts or redesign the brand.",
+      "useCases": [
+        "Convert an educational carousel into a distinct Story sequence",
+        "Design a vertical Reel storyboard handoff using a recurring visual identity"
+      ],
+      "examplePrompts": [
+        "Adapt this carousel to Stories and a Reel plan with different native structures, mobile safe zones, editable layouts or a clearly labeled handoff."
+      ]
+    },
+    "pt-BR": {
+      "displayName": "Design de Formatos para Redes Sociais",
+      "summary": "Adapta carrosséis, Stories, posts estáticos e planos de Reels aos seus modos naturais de leitura.",
+      "primaryBenefit": "Evita reaproveitamento por simples recorte, preservando legibilidade, composição distinta e situação real da entrega.",
+      "whenToUse": "Use para layouts de vários slides, Stories, handoffs visuais de vídeo, posts de imagem única e adaptações entre formatos.",
+      "whenNotToUse": "Não use para renderizar um filme completo, agendar publicações ou redesenhar a marca.",
+      "useCases": [
+        "Converter um carrossel educativo em sequência própria de Stories",
+        "Preparar storyboard vertical para Reel mantendo a identidade visual recorrente"
+      ],
+      "examplePrompts": [
+        "Adapte este carrossel para Stories e um plano de Reel com estruturas próprias de cada formato, áreas seguras no celular e layouts editáveis ou handoff claramente identificado."
+      ]
+    }
+  }
+}

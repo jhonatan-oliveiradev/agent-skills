@@ -1,0 +1,73 @@
+{
+  "$schema": "../schemas/skill.schema.json",
+  "slug": "reviewing-video-deliverables",
+  "category": "cinematic-video-studio",
+  "packs": [
+    "cinematic-video-studio"
+  ],
+  "maturity": "beta",
+  "difficulty": "intermediate",
+  "featured": false,
+  "compatibility": {
+    "surfaces": [
+      "chatgpt",
+      "codex"
+    ],
+    "operatingSystems": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "installModes": [
+      "plugin",
+      "filesystem"
+    ]
+  },
+  "tags": [
+    "video",
+    "qa",
+    "export",
+    "accessibility",
+    "delivery"
+  ],
+  "dependencies": [],
+  "relatedSkills": [
+    "implementing-programmatic-video",
+    "designing-video-sound",
+    "preparing-social-publication",
+    "testing-web-applications-end-to-end",
+    "preparing-project-launch"
+  ],
+  "version": "1.1.0",
+  "updatedAt": "2026-12-31",
+  "locales": {
+    "en": {
+      "displayName": "Reviewing Video Deliverables",
+      "summary": "Review actual rendered artifacts at intended delivery size and distinguish verified outputs from incomplete work.",
+      "primaryBenefit": "Catch unreadable frames, wrong variants, sync or rights defects before an explicitly authorized release.",
+      "whenToUse": "Use when a rendered video, teaser, variant, or master needs visual, technical, editorial, accessibility, audio, rights, privacy, export, or delivery acceptance checks against a brief.",
+      "whenNotToUse": "Do not use to substitute source-code inspection for video playback or to publish merely because a review passed.",
+      "useCases": [
+        "Inspect a vertical social video for clipped captions, claim evidence and audio sync.",
+        "Compare two exports and identify the exact version ready for human approval."
+      ],
+      "examplePrompts": [
+        "Review this rendered master against the approved brief and asset manifest. Inspect the actual file and timestamps, report what was checked, and do not publish it."
+      ]
+    },
+    "pt-BR": {
+      "displayName": "Revisão e Entrega de Vídeos",
+      "summary": "Revise arquivos renderizados no tamanho de entrega e diferencie saídas verificadas de trabalho incompleto.",
+      "primaryBenefit": "Detecte frames ilegíveis, variantes erradas, falhas de sincronização ou direitos antes de uma publicação autorizada.",
+      "whenToUse": "Use quando um teaser, variante ou master renderizado precisar de revisão visual, técnica, editorial, de direitos ou exportação.",
+      "whenNotToUse": "Não use para substituir a reprodução por inspeção do código-fonte ou publicar só porque uma revisão passou.",
+      "useCases": [
+        "Inspecionar vídeo social vertical quanto a legendas, evidências e sincronização.",
+        "Comparar duas exportações e identificar a versão exata pronta para revisão humana."
+      ],
+      "examplePrompts": [
+        "Revise este master renderizado segundo o briefing aprovado e o manifesto. Inspecione o arquivo real e timestamps, informe o que foi verificado e não publique."
+      ]
+    }
+  }
+}
