@@ -174,10 +174,10 @@ describe("product home", () => {
     expect(screen.getByRole("heading", { level: 1, name: (name) => name.replace(/\s+/g, " ").trim() === title })).toBeInTheDocument();
     expect(screen.getByRole("heading", { name: proof })).toBeInTheDocument();
     expect(screen.getByRole("region", { name: locale === "en" ? "Anatomy of a skill" : "Anatomia de uma skill" })).toBeInTheDocument();
-    expect(container.querySelectorAll(".product-case")).toHaveLength(3);
+    expect(container.querySelectorAll("[data-case]")).toHaveLength(3);
     expect(screen.getByRole("region", { name: locale === "en" ? "Skill index" : "Índice de skills" }).querySelectorAll("ol button")).toHaveLength(3);
-    expect(container.querySelectorAll(".product-pack")).toHaveLength(3);
-    expect(container.querySelector(".agent-hero__sculpture canvas")).toHaveAttribute("aria-hidden", "true");
+    expect(container.querySelectorAll("[data-pack]")).toHaveLength(3);
+    expect(container.querySelector(".sg-statue canvas")).toHaveAttribute("aria-hidden", "true");
     expect(screen.getByRole("link", { name: locale === "en" ? /See the installation guide/ : /Ver guia de instalação/ })).toHaveAttribute("href", `/${locale}/getting-started`);
   });
 

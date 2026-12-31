@@ -1,136 +1,10 @@
-/* Packs are rows on one catalogue surface, not three competing cards. */
-#main-content .product-home .product-packs {
-  --plate-paper: #f6f6f4;
-  --plate-ink: #191a20;
-  --plate-muted: #53555d;
-  --plate-rule: #d3d5da;
-  --plate-inset: #e9eaec;
-  --plate-link: #3024c9;
-  color: var(--plate-ink);
-  background: var(--plate-paper);
-}
-.dark #main-content .product-home .product-packs {
-  --plate-paper: #10151c;
-  --plate-ink: #f0f4f3;
-  --plate-muted: #b2bac6;
-  --plate-rule: #414b59;
-  --plate-inset: #1e252f;
-  --plate-link: #b9b4ff;
-}
-#main-content .product-home .product-packs .product-section-heading {
-  display: block;
-}
-#main-content .product-home .product-packs__grid {
-  display: block;
-  border-block-start: 1px solid var(--plate-rule);
-}
-#main-content .product-home article.product-pack {
-  --plate-accent: var(--plate-link);
-  display: grid;
-  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
-  align-items: center;
-  gap: clamp(1.5rem, 5vw, 6rem);
-  min-height: 0;
-  color: var(--plate-ink);
-  background: none;
-  position: relative;
-  padding: clamp(2.3rem, 5.1vw, 5rem) 0;
-  border: 0;
-  border-block-end: 1px solid var(--plate-rule);
-  box-shadow: none;
-  transform: none;
-}
-.dark #main-content .product-home article[data-pack-discipline="motion"] { --plate-accent: #c19cf6; }
-.dark #main-content .product-home article[data-pack-discipline="application-security"] { --plate-accent: #9ee7ae; }
-#main-content .product-home article.product-pack::before { content: none; }
-#main-content .product-home article.product-pack::after {
-  content: "";
-  position: absolute;
-  height: 2px;
-  inset: auto auto -1px 0;
-  width: clamp(2.5rem, 6vw, 6rem);
-  background: var(--plate-accent);
-  opacity: 0;
-  transform: scaleX(.25);
-  transform-origin: left;
-  transition: transform .5s cubic-bezier(.22,1,.36,1), opacity .35s ease-in-out;
-  pointer-events: none;
-}
-#main-content .product-home article.product-pack:is(:hover,:focus-within)::after { opacity: 1; transform: none; }
-#main-content .product-home .product-pack__copy {
-  min-width: 0;
-  display: block;
-  position: relative;
-}
-#main-content .product-home .product-pack__meta {
-  display: flex;
-  justify-content: flex-start;
-  align-items: center;
-  gap: .75rem;
-  color: var(--plate-muted);
-  padding: 0;
-  margin: 0 0 .8rem;
-  border: 0;
-  letter-spacing: .025em;
-  font-size: .76rem;
-  font-variant-numeric: tabular-nums;
-}
-#main-content .product-home .product-pack__meta span + span { color: var(--plate-accent); }
-#main-content .product-home article.product-pack h3 {
-  color: var(--plate-ink);
-  font: 550 clamp(2rem,4vw,4.2rem)/1.02 var(--font-instrument), sans-serif;
-  letter-spacing: -.04em;
-  text-wrap: balance;
-  margin: 0;
-}
-#main-content .product-home .product-pack__copy > p {
-  color: var(--plate-muted);
-  font-size: clamp(.93rem,1.18vw,1.08rem);
-  margin: .85rem 0 .65rem;
-  max-width: 39ch;
-  line-height: 1.58;
-}
-#main-content .product-home .product-pack__action {
-  display: inline-flex;
-  align-items: center;
-  gap: .58rem;
-  min-height: 44px;
-  min-width: 0;
-  padding: 0;
-  margin: 0;
-  border: 0;
-  color: var(--plate-ink);
-  text-decoration: underline;
-  text-decoration-color: color-mix(in srgb, currentColor 44%, transparent);
-  text-underline-offset: .26em;
-  font-size: .9rem;
-  transition: color .32s ease-in-out, text-decoration-color .32s ease-in-out;
-}
-#main-content .product-home .product-pack__action:hover { color: var(--plate-accent); text-decoration-color: currentColor; }
-#main-content .product-home .product-pack__methods {
-  display: flex;
-  gap: 0 .75rem;
-  flex-wrap: wrap;
-  list-style: none;
-  margin: .15rem 0 0;
-  padding: 0;
-  color: var(--plate-muted);
-  font: .78rem/1.45 var(--font-instrument), sans-serif;
-}
-.product-pack__methods li + li::before { content: "·"; margin-inline-end: .75rem; }
-#main-content .product-home .product-packs .product-inline-link { color: var(--plate-link); }
+/* Interactive pack specimens. The host sets the --plate-* tokens. */
 .pack-workshop {
   margin: 0;
   min-width: 0;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, .64fr);
-  align-items: center;
-  gap: clamp(.65rem, 2vw, 2rem);
 }
 .pack-workshop__specimen {
   min-width: 0;
-  border-block-start: 1px solid var(--plate-rule);
-  padding-block: .9rem;
 }
 .pack-workshop figcaption {
   color: var(--plate-ink);
@@ -146,13 +20,13 @@
   gap: .25rem .75rem;
   border-block-end: 1px solid var(--plate-rule);
   padding-block: .44rem;
-  font-size: .82rem;
+  font-size: .95rem;
   line-height: 1.4;
 }
 .pack-workshop__path dt { color: var(--plate-muted); }
 .pack-workshop__path dd { margin: 0; color: var(--plate-ink); }
 .pack-workshop__choices { display: flex; flex-wrap: wrap; gap: 0 .65rem; }
-.pack-workshop :is(button,input):focus-visible, #main-content .product-home .product-pack__action:focus-visible {
+.pack-workshop :is(button,input):focus-visible {
   outline: 2px solid var(--plate-accent);
   outline-offset: 3px;
 }
@@ -164,7 +38,7 @@
   color: var(--plate-muted);
   min-height: 44px;
   padding: .2rem .1rem;
-  font-size: .8rem;
+  font-size: .95rem;
   white-space: normal;
   text-align: start;
   transition: color .3s ease-in-out;
@@ -186,7 +60,7 @@
   min-height: 2rem;
   min-width: 6.8rem;
   margin-top: .24rem;
-  font-size: .78rem;
+  font-size: .92rem;
   transition: background-color .28s ease, color .28s ease;
 }
 .pack-workshop__button-sample[data-specimen-state="1"] {
@@ -212,55 +86,9 @@
 .pack-workshop__point { fill: var(--plate-accent); }
 .pack-workshop__scrub { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: .5rem; }
 .pack-workshop__scrub input { width: 100%; min-width: 0; accent-color: var(--plate-accent); }
-.pack-workshop__access, .pack-workshop__note { margin: .2rem 0 0; font-size: .82rem; line-height: 1.5; color: var(--plate-muted); }
+.pack-workshop__access, .pack-workshop__note { margin: .2rem 0 0; font-size: .95rem; line-height: 1.5; color: var(--plate-muted); }
 .pack-workshop__access { color: var(--plate-ink); }
-.pack-workshop__art {
-  position: relative;
-  aspect-ratio: .83;
-  min-width: 0;
-  max-height: 15rem;
-  pointer-events: none;
-  isolation: isolate;
-  background: var(--plate-paper);
-  opacity: .67;
-  transition: transform .72s cubic-bezier(.22,1,.36,1), opacity .45s ease-in-out;
-}
-.pack-workshop__art img {
-  object-fit: contain;
-  mix-blend-mode: multiply;
-  filter: grayscale(1) invert(1) contrast(1.17);
-  mask-image: radial-gradient(ellipse 75% 65%, black 53%, transparent 100%);
-}
-.dark .pack-workshop__art img { mix-blend-mode: screen; filter: saturate(.72) contrast(1.04); }
-@media (hover:hover) and (pointer:fine) {
-  .product-pack:hover .pack-workshop__art { transform: translateY(-5px); opacity: .86; }
-}
-.product-pack:focus-within .pack-workshop__art { transform: translateY(-5px); opacity: .86; }
-body:has(.product-home) .site-header[data-site-chrome="publication-bar"][data-product-tone="packs"]:not(:has(.navigation-trigger[aria-expanded="true"])) {
-  --text: #191a20;
-  --brand: #3024c9;
-  --border: #d3d5da;
-  background: #f6f6f4;
-}
-.dark body:has(.product-home) .site-header[data-site-chrome="publication-bar"][data-product-tone="packs"]:not(:has(.navigation-trigger[aria-expanded="true"])) {
-  --text: #f0f4f3;
-  --brand: #b9b4ff;
-  --border: #414b59;
-  background: #10151c;
-}
-@media (max-width: 800px) {
-  #main-content .product-home article.product-pack { grid-template-columns: minmax(0,1fr); }
-}
-@media (max-width: 450px) {
-  .pack-workshop { grid-template-columns: minmax(0,1fr) minmax(0, .35fr); gap: .4rem; }
-  .pack-workshop__path div { grid-template-columns: minmax(0,1fr); gap: .14rem; }
-}
 @media (prefers-reduced-motion: reduce) {
-  #main-content .product-home article.product-pack::after,
-  .pack-workshop *, .product-pack:focus-within .pack-workshop__art,
-  .product-pack:hover .pack-workshop__art { transition: none; transform: none; }
+  .pack-workshop * { transition: none; }
   .pack-workshop__button-sample i { animation: none; }
 }
-
-/* The hand already has transparency; retain its marble and cobalt material. */
-.product-pack[data-pack-discipline="frontend-product"] .pack-workshop__art img { mix-blend-mode: normal; filter: saturate(.82); }

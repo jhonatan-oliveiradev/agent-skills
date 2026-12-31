@@ -1,32 +1,7 @@
-.productSurface:global(.product-demo) {
-  color: #191a20;
-  background: #fff;
-  padding-block: clamp(4rem, 9vw, 9rem);
-}
-:global(html:not(.dark) .product-home) .productSurface:global(.product-demo) {
-  color: #191a20;
-  background: #fff;
-}
-.productSurface .composition {
-  display: grid;
-  grid-template-columns: minmax(0, .72fr) minmax(0, 1.28fr);
-  gap: clamp(1.5rem, 6vw, 7rem);
-  align-items: start;
-}
-.productSurface .heading h2 {
-  color: var(--agent-signature-blue);
-  text-wrap: balance;
-}
-:global(.product-home) .productSurface .heading > p {
-  margin-top: 1rem;
-  max-width: 25ch;
-  color: #53545d;
-  line-height: 1.6;
-}
 .engine {
   --method-ink: #191a20;
-  --method-accent: var(--agent-signature-blue);
-  --method-rule: #d5d4dc;
+  --method-accent: var(--sg-blue);
+  --method-rule: #ffffff4d;
   --method-ease: cubic-bezier(.22, 1, .36, 1);
   min-width: 0;
 }
@@ -40,14 +15,15 @@
   appearance: none;
   border: 0;
   background: none;
-  color: #53545d;
+  color: #dcdaff;
   position: relative;
   display: flex;
   align-items: baseline;
   gap: clamp(.25rem, 1vw, .7rem);
   min-height: 48px;
   padding: .85rem .125rem;
-  font-size: clamp(.78rem, 1.4vw, 1.08rem);
+  font-size: clamp(1rem, 1.7vw, 1.7rem);
+  letter-spacing: -.02em;
   text-align: start;
   cursor: pointer;
   transition: color 320ms ease-in-out;
@@ -61,23 +37,23 @@
   height: 2px;
   position: absolute;
   inset: auto .45rem -1px 0;
-  background: var(--method-accent);
+  background: #fff;
   transform: scaleX(.2);
   transform-origin: left;
   opacity: 0;
   transition: opacity 280ms ease-in-out, transform 480ms var(--method-ease);
 }
-.tabs button[aria-selected="true"], .tabs button:hover { color: var(--method-accent); }
+.tabs button[aria-selected="true"], .tabs button:hover { color: #fff; }
 .tabs button[aria-selected="true"]::after { opacity: 1; transform: none; }
-.productSurface .engine :is(button, a, [role="tabpanel"]):focus-visible {
-  outline: 2px solid var(--method-accent);
+.engine :is(button, a, [role="tabpanel"]):focus-visible {
+  outline: 2px solid #fff;
   outline-offset: 3px;
 }
 .table {
   position: relative;
   isolation: isolate;
-  min-height: clamp(14rem, 23vw, 21rem);
-  border: 1px solid var(--method-rule);
+  min-height: clamp(14rem, min(31vw, 50svh), 34rem);
+  color: var(--method-ink);
   display: grid;
   align-items: stretch;
   background: #f9f8fb;
@@ -159,27 +135,28 @@
   inset: calc(50% + clamp(1.36rem, 2.9vw, 2.65rem)) auto auto clamp(.95rem, 4vw, 3.5rem);
 }
 .liveControl[data-opened="true"] { inset-block: auto 1rem; }
+.liveControl button:focus-visible { outline-color: var(--method-accent); }
 .liveControl button { cursor: pointer; min-height: 44px; transition: background-color 360ms ease-in-out; }
 .liveControl button:hover { background-color: var(--method-accent); }
 .engine .note {
   margin: .9rem 0 .2rem;
   min-height: 3.25em;
   max-width: 50ch;
-  font-size: .93rem;
-  color: #53545d;
-  line-height: 1.55;
+  font-size: clamp(1rem, 1.3vw, 1.3rem);
+  color: #fff;
+  line-height: 1.45;
 }
 .link {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  color: var(--method-accent);
-  font-size: .88rem;
+  color: #fff;
+  font-size: 1rem;
   text-decoration: underline;
   text-underline-offset: .25em;
   transition: color 320ms ease-in-out;
 }
-.link:hover { color: #231ab6; }
+.link:hover { color: #b1ffbe; }
 .visuallyHidden {
   position: absolute;
   width: 1px;
@@ -188,9 +165,6 @@
   overflow: hidden;
   clip-path: inset(50%);
   white-space: nowrap;
-}
-@media (max-width: 800px) {
-  .productSurface .composition { grid-template-columns: minmax(0, 1fr); }
 }
 @media (prefers-reduced-motion: reduce) {
   .engine *, .engine *::after { transition: none; }

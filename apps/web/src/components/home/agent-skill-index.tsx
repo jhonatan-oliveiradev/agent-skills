@@ -3,7 +3,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { Route } from "next";
-import { useState } from "react";
+import { useRef, useState } from "react";
+import { useScrollSteps } from "./cinema/use-scroll-steps";
 import styles from "./agent-skill-index.module.css";
 
 type Locale = "en" | "pt-BR";
@@ -28,13 +29,15 @@ const plate = (index: number) => String(index + 1).padStart(2, "0");
 
 export function AgentSkillIndex({ skills, locale }: Readonly<{ skills: Skill[]; locale: Locale }>) {
   const [selected, setSelected] = useState(0);
+  const scope = useRef<HTMLDivElement>(null);
+  const goTo = useScrollSteps(scope, skills.length, setSelected);
   const labels = copy[locale];
   const active = skills[selected];
 
   if (!active) return null;
 
   return (
-    <div className={styles.index}>
+    <div className={styles.index} ref={scope}>
       <ol className={styles.rows}>
         {skills.map((skill, index) => (
           <li key={skill.slug} className={styles.row} data-active={selected === index} onPointerEnter={(event) => {
@@ -46,7 +49,7 @@ export function AgentSkillIndex({ skills, locale }: Readonly<{ skills: Skill[]; 
               aria-label={`${labels.preview}: ${skill.displayName}`}
               aria-pressed={selected === index}
               aria-controls="skill-art-stage"
-              onClick={() => setSelected(index)}
+              onClick={() => { setSelected(index); goTo(index); }}
             >
               <span className={styles.number}>{plate(index)}</span>
               <span className={styles.title}>{skill.displayName}</span>
@@ -55,7 +58,7 @@ export function AgentSkillIndex({ skills, locale }: Readonly<{ skills: Skill[]; 
         ))}
       </ol>
       <figure className={styles.stage} id="skill-art-stage">
-        <div className={styles.view} data-gallery-stage-art aria-hidden="true">
+        <div className={styles.view} aria-hidden="true">
           {skills.map((skill, index) => {
             const piece = pieceFor(skill.slug);
             if (!piece) return null;
@@ -67,7 +70,7 @@ export function AgentSkillIndex({ skills, locale }: Readonly<{ skills: Skill[]; 
                 data-active={selected === index}
                 src={`/images/agent-skill-index/${piece}.webp`}
                 fill
-                sizes="(max-width: 760px) 260px, 330px"
+                sizes="(max-width: 999px) 80vw, 50vw"
                 alt=""
                 unoptimized
               />

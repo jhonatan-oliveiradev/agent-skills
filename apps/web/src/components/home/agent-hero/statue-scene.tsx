@@ -97,7 +97,8 @@ export function StatueScene({ materialLabel }: { materialLabel: string }) {
     const move = (event: PointerEvent) => {
       if (!hover.matches || event.pointerType === "touch") return;
       const r = art.getBoundingClientRect();
-      inside = event.clientX >= r.left && event.clientX <= r.right && event.clientY >= r.top && event.clientY <= r.bottom;
+      // Past the first frame the scroll owns the material.
+      inside = window.scrollY < 24 && event.clientX >= r.left && event.clientX <= r.right && event.clientY >= r.top && event.clientY <= r.bottom;
       if (inside) latest = { x: event.clientX, y: event.clientY };
       if (inside || radius > 0) schedule();
     };
@@ -105,7 +106,7 @@ export function StatueScene({ materialLabel }: { materialLabel: string }) {
     const events = new AbortController();
     const opts = { passive: true, signal: events.signal };
     solid.src = "/agent-hero/stone.webp";
-    transparent.src = "/agent-hero/glass.webp";
+    transparent.src = "/agent-hero/glass-cloth.webp";
     void Promise.all([solid.decode(), transparent.decode()]).then(() => {
       if (events.signal.aborted) return;
       assetsReady = true;
@@ -121,13 +122,19 @@ export function StatueScene({ materialLabel }: { materialLabel: string }) {
 
   return (
     <>
-      <div className="agent-hero__light" aria-hidden="true">
-        <ParticleRays className="agent-hero__rays" color="#86e69a" particleColor="#a1caff" intensity={.9} spread={1.77} length={1.34} particleCount={6200} particleSize={1.13} rippleStrength={0} sparkle={0} speed={0.92} />
+      <div className="sg-hero__light" aria-hidden="true">
+        <ParticleRays className="sg-hero__rays" color="#86e69a" particleColor="#a1caff" intensity={.9} spread={1.77} length={1.34} particleCount={6200} particleSize={1.13} rippleStrength={0} sparkle={0} speed={0.92} />
       </div>
-      <div className="agent-hero__scene" ref={scene}>
-        <button type="button" className="agent-hero__sculpture" ref={sculpture} aria-label={materialLabel} aria-pressed={glass} onClick={() => setGlass((value) => !value)}>
-          <Image src={glass ? "/agent-hero/glass.webp" : "/agent-hero/stone.webp"} width={1000} height={1475} alt="" priority unoptimized />
+      <div className="sg-hero__scene" ref={scene}>
+        <button type="button" className="sg-statue" ref={sculpture} aria-label={materialLabel} aria-pressed={glass} onClick={() => setGlass((value) => !value)}>
+          <span className="sg-statue__stone">
+            <Image src="/agent-hero/stone.webp" width={1000} height={1475} alt="" priority unoptimized />
+          </span>
           <canvas ref={canvas} aria-hidden="true" />
+          <span className="sg-statue__glass">
+            <Image src="/agent-hero/glass-cloth.webp" width={1000} height={1475} alt="" priority unoptimized />
+          </span>
+          <span className="sg-statue__scan" aria-hidden="true"><i /></span>
         </button>
       </div>
     </>
