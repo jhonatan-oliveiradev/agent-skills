@@ -318,6 +318,9 @@ describe("foundation navigation targets", () => {
     expect(container.querySelectorAll('[data-pack-dossier][data-status="planned"]')).toHaveLength(0);
     expect(container.querySelector(`[data-pack-dossier] a[href="${packHref}"]`)).toBeInTheDocument();
     expect(container.querySelector(".pack-card")).not.toBeInTheDocument();
+    expect(container.querySelectorAll("[data-pack-art]")).toHaveLength(2);
+    expect(container.querySelector('[data-pack-art="social-content-studio"]')).toBeInTheDocument();
+    expect(container.querySelector('[data-pack-art="cinematic-video-studio"]')).toBeInTheDocument();
   });
 
   it.each([
