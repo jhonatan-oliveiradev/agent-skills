@@ -35,7 +35,7 @@
   grid-template-columns: clamp(4rem, 7vw, 7rem) minmax(0, 1fr) minmax(17rem, 0.72fr);
   grid-template-rows: 1fr auto;
   gap: clamp(1.25rem, 2.5vw, 3rem);
-  overflow: clip;
+  overflow: visible;
   box-sizing: border-box;
   padding: clamp(2rem, 4vw, 4.5rem) 0 clamp(1.5rem, 3vw, 2.75rem);
   color: inherit;
@@ -53,9 +53,11 @@
 
 .pack-dossier__link::before {
   inset: 0;
-  background:
-    radial-gradient(circle at 18% 35%, color-mix(in srgb, var(--brand) 10%, transparent), transparent 38%),
-    linear-gradient(90deg, color-mix(in srgb, var(--brand) 4%, transparent), transparent 58%);
+  /* Finite ellipse: the glow reaches zero before every edge of the padded row. */
+  background: radial-gradient(ellipse closest-side at 35% 48%,
+    color-mix(in srgb, var(--brand) 12%, transparent) 0%,
+    color-mix(in srgb, var(--brand) 7%, transparent) 42%,
+    transparent 100%);
   opacity: 0;
   transition: opacity 360ms var(--ease-editorial);
 }
@@ -222,7 +224,7 @@
 .pack-dossier__link:hover .pack-dossier__ordinal,
 .pack-dossier__link:focus-visible .pack-dossier__ordinal {
   color: var(--text);
-  transform: translate(-0.14rem, -0.16rem);
+  transform: translateY(-0.16rem);
 }
 
 .pack-dossier__link:hover .pack-dossier__identity h2,
@@ -250,9 +252,9 @@
 }
 
 .pack-dossier[data-status="planned"] .pack-dossier__link::before {
-  background:
-    linear-gradient(135deg, color-mix(in srgb, var(--brand) 5%, transparent), transparent 52%),
-    repeating-linear-gradient(90deg, transparent 0 3rem, color-mix(in srgb, var(--border) 20%, transparent) 3rem calc(3rem + 1px));
+  background: radial-gradient(ellipse closest-side at 35% 48%,
+    color-mix(in srgb, var(--brand) 6%, transparent),
+    transparent 100%);
 }
 
 .pack-dossier[data-status="planned"] .pack-dossier__ordinal {
