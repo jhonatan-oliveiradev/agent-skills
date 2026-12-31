@@ -1,7 +1,24 @@
 import Image from "next/image";
 import "./pack-engraving.css";
 
-const illustratedPacks = new Set(["social-content-studio", "cinematic-video-studio"]);
+export const illustratedPackSlugs = [
+  "application-security",
+  "architecture-engineering",
+  "backend-data",
+  "cinematic-video-studio",
+  "codebase-intelligence",
+  "design-brand",
+  "developer-career",
+  "engineering-workflow",
+  "frontend-product",
+  "game-development",
+  "motion",
+  "project-showcase-launch",
+  "quality-testing",
+  "social-content-studio",
+  "writing-communication",
+] as const;
+const illustratedPacks: ReadonlySet<string> = new Set(illustratedPackSlugs);
 const plates = ["back", "mid", "front"] as const;
 
 export function hasPackEngraving(slug: string): boolean {

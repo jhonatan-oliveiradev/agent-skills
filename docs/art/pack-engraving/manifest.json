@@ -1,12 +1,77 @@
 {
+  "application-security": {
+    "back.png": "3ffab73c6e604dcf095bc19c2b9888bd21f52c1441392001148dfcdc2edefcc5",
+    "mid.png": "96d7e8e717959653db97ba893f98f8e95028221866d32b8af4930b84dcf5c0e4",
+    "front.png": "722ca9082d481b8a0d87208f6b5a3f8c75fc0f3199c1c1cb40aa3f58e2d1a0d3"
+  },
+  "architecture-engineering": {
+    "back.png": "a5433d4948f45cbcc83f9e01d5cc01f6f3b712d32f3ff3ef254f1459917a9d4f",
+    "mid.png": "e85bba606150cbfadc3f3a937439a61e3eeff7446cf42ec2a4255ed638bb8b14",
+    "front.png": "7ec6beb90c2c933de9b477dcf6e0b99ec6ed33bb23e59a1b496b874ea0dac6a8"
+  },
+  "backend-data": {
+    "back.png": "cdcbed3f9df72aeebd3acce7868137a14bdf12e3275ef4ee554b2a62e4a1b329",
+    "mid.png": "e2d5900ad9d1dc6823d15c2bfc5cdaf22606d50fbc32f65858b5d767047be084",
+    "front.png": "28b2f7e1e60c83381dd20d024f3d3d62ceb36bd2663b696d7efd701a1e72b8d0"
+  },
   "cinematic-video-studio": {
     "back.png": "8c2c29e24942ce3c2fff99346e1f18c6f8f8d7bbbd6e8e8e64359212330a3c89",
     "mid.png": "44e0187bda054a3e36736406a5d5ea31858b6e8a8da9d3a11d1cd53c42b46eca",
     "front.png": "7667d68e3ebb50cc5d3ad9e104fbb1ba362f67164451001bacf21479180161fb"
   },
+  "codebase-intelligence": {
+    "back.png": "db2bd7ead1540dc104a7cec3643ea3ed768f5498b46e065d9a829f4f345db4fc",
+    "mid.png": "43a8a96ba3737db099f9b513a11ef5c94f09dbf3b6776c664ff21f028ed0c896",
+    "front.png": "3b6c8614a701ccfb4fd57b9628c9415c9dedad8e5ea00ea62ec013a79f699c8d"
+  },
+  "design-brand": {
+    "back.png": "19587b761dd42b842af404ca6e3fe8a7110aec010ed33a16c2044c62534c6ef7",
+    "mid.png": "83f91ae2ba171d7ff59c776e203abcec962b919ebc1de4ccac142f41783e6e1c",
+    "front.png": "784b56acfc2e546a321e283b259dbfa8f802adb3f5f389bea8fa5e01da1678f2"
+  },
+  "developer-career": {
+    "back.png": "a58f22fdd2c9a7aeb77169e89d818a321693089d8ad7592955b3ee8becfa1578",
+    "mid.png": "b88f7b3cb56c88b4f3dd184b6b0c9c059a779a7ab7f15dac8c118a2e693e4221",
+    "front.png": "61b6276e3a224ccfdc2d290cd5704827516ce1e4ead3e02f851dc9e76b663303"
+  },
+  "engineering-workflow": {
+    "back.png": "baa407e313ee90852102af27c6c8f52c9ba82ca044ac262059dd326363ba39db",
+    "mid.png": "4c44c9340711f84703e50f9a1a3f9af132f953171d378c1d7e7a7520937e02e1",
+    "front.png": "6931a9bdc10c8b587ffb2f2587279ec9e4bc4bc6b341a8cf88e3f18565326afb"
+  },
+  "frontend-product": {
+    "back.png": "79b78852a736596dc204be48c01d8ba7214c06b5cf0e828b3e9c90136a8ce9d1",
+    "mid.png": "f09e9a75aa0a1b521ec9a8ddf1e410489bb073a6191e5b8b66b66c6f61dd12e4",
+    "front.png": "048ef82c0ef94b28e2efb80982cf5366545f6b9ea2d8aebe917acce103c7d334"
+  },
+  "game-development": {
+    "back.png": "3e1398fba1ce2bb03aacad65e3643b77410f6a8292e587f94c6c98237fad08e9",
+    "mid.png": "6b0f047dd388aea8e9817981fd089c98a987efe265b49eb64344fbc6e489e3ad",
+    "front.png": "aa3dfeca4ff6d4441e1b4c74933c560e3c8e030e89611657c5730804a201889b"
+  },
+  "motion": {
+    "back.png": "e92801e1f8d0cff41009af7c2d4ee76eb62b37e70b46eba19170550b3d77da35",
+    "mid.png": "83567d9529c0f2797e859c5ec0b22d492c451aaee4f3d8b27bcc735bae9b0648",
+    "front.png": "f44be3dcf58502e4e03c7fd4fda7b88081e9fea1f57ae87619c82d277138ed2c"
+  },
+  "project-showcase-launch": {
+    "back.png": "710250e50ad054a082c1fa73c374e6ad0707b0e479b6aa98289c0923d1e0fb3e",
+    "mid.png": "458a9591072c6b95c89d5095648c00b290cc6b1a684dabac8ccd96f989e3ce27",
+    "front.png": "be79ca1f78424841a4658e1c166f295c0442b6d7d08fdf7b8416f94e2f01807d"
+  },
+  "quality-testing": {
+    "back.png": "ab4016e78b061092fa3ac7dc8d2d173c0cc02d264e2d96f936e0944a0932bd86",
+    "mid.png": "77a9f0e5cdec0817b3cd6b48cf80a6101c4abc2a39431bd203eced058d9847e9",
+    "front.png": "5bbd5986aca9009bf4ab1382c2d058516b09299d98ab9b40be3866cc42730d0d"
+  },
   "social-content-studio": {
     "back.png": "0f8412190674a8cb9c77bf84f699b8489b3a945c16dfa53d444912b582b9027e",
     "mid.png": "30d2b46c61b944871d44678a99ce2629bc316f2095929781bcb8fd77d3d5160b",
     "front.png": "ae337708d81d59a56e8f779ac54ab522f7b0dd0726a71bd98fa565720999040d"
+  },
+  "writing-communication": {
+    "back.png": "e44c054a3fb2694110764d5d1105c0d8bb2d9047576d74d7a432a12928223ffc",
+    "mid.png": "3e5bbec9b9687c440c9f21823260e5b7829e44ef0e56c16a5c74e9f19982d2a6",
+    "front.png": "234c96a4f94644085fe7077d922da8cb15a06dbd1e4626f11c5fe378e7d6f7cc"
   }
 }

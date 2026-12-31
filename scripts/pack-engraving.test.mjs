@@ -16,7 +16,7 @@ const layers = ["back", "mid", "front"];
 test("procedural 3D pack engravings have complete sources and compact paletted depth plates", () => {
   const manifest = JSON.parse(readFileSync(join(source, "manifest.json"), "utf8"));
   assert.deepEqual(Object.keys(manifest).sort(), packs.sort());
-  assert.ok(packs.length >= 2);
+  assert.equal(packs.length, 15);
   for (const pack of packs) {
     assert.ok(registry.includes(`"${pack}"`), `${pack} is not registered`);
     execFileSync(process.execPath, ["--check", join(source, pack + ".mjs")]);

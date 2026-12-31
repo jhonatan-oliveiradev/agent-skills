@@ -1,15 +1,17 @@
 import { render } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
-import { hasPackEngraving, PackEngraving } from "./pack-engraving";
+import { hasPackEngraving, illustratedPackSlugs, PackEngraving } from "./pack-engraving";
 
 describe("Procedural pack engravings", () => {
-  it("only registers the two approved pilot packs", () => {
+  it("registers the illustrated catalog without accepting arbitrary input", () => {
     expect(hasPackEngraving("social-content-studio")).toBe(true);
     expect(hasPackEngraving("cinematic-video-studio")).toBe(true);
-    expect(hasPackEngraving("frontend-product")).toBe(false);
+    expect(illustratedPackSlugs).toHaveLength(15);
+    expect(hasPackEngraving("frontend-product")).toBe(true);
+    expect(hasPackEngraving("unknown-pack")).toBe(false);
     expect(hasPackEngraving("toString")).toBe(false);
   });
-  it.each(["social-content-studio", "cinematic-video-studio"])("renders distinct decorative depth plates for %s", (slug) => {
+  it.each(illustratedPackSlugs)("renders distinct decorative depth plates for %s", (slug) => {
     const { container } = render(<PackEngraving slug={slug} placement="catalog" />);
     const artwork = container.querySelector("[data-pack-art]");
     expect(artwork).toHaveAttribute("aria-hidden", "true");
@@ -28,7 +30,7 @@ describe("Procedural pack engravings", () => {
     expect(container.querySelector(".pack-engraving--hero")).toBeInTheDocument();
   });
   it("returns no art for non-pilot packs", () => {
-    const { container } = render(<PackEngraving slug="backend-data" placement="catalog" />);
+    const { container } = render(<PackEngraving slug="unknown-pack" placement="catalog" />);
     expect(container.firstChild).toBeNull();
   });
 });
