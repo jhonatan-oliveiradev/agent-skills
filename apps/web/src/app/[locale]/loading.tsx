@@ -13,33 +13,21 @@ export default function Loading() {
     <section
       aria-busy="true"
       aria-live="polite"
-      className="shell global-state global-state--loading global-preloader"
+      className="global-preloader"
       data-global-state="loading"
       role="status"
     >
-      <div className="global-preloader__frame" aria-hidden="true">
-        <span>AGENT SKILLS STUDIO</span>
-        <span>{locale === "pt-BR" ? "RESOLVENDO MÉTODO" : "RESOLVING METHOD"}</span>
-      </div>
-
-      <div className="global-preloader__mark" aria-hidden="true">
-        <Image
-          alt=""
-          height={112}
-          priority
-          src="/brand/agent-skills-monogram.svg"
-          width={112}
-        />
+      <div className="global-preloader__statue" aria-hidden="true">
+        <Image alt="" height={1475} priority src="/agent-hero/stone.webp" unoptimized width={1000} />
+        <Image alt="" className="global-preloader__glass" height={1475} priority src="/agent-hero/glass.webp" unoptimized width={1000} />
         <span className="global-preloader__scan" />
       </div>
-
-      <div className="global-state__body global-preloader__body">
-        <p className="global-state__status">{copy.status}</p>
+      <div className="global-preloader__mark" aria-hidden="true">
+        <span>Agent Skills</span>
+      </div>
+      <div className="global-preloader__body">
         <h1>{copy.title}</h1>
-        <p className="global-state__summary">{copy.summary}</p>
-        <div className="global-preloader__progress" aria-hidden="true">
-          <span />
-        </div>
+        <p>{copy.summary}</p>
       </div>
     </section>
   );

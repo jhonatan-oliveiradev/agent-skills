@@ -142,4 +142,12 @@ export function playInFlow(root: HTMLElement) {
       scrollTrigger: { trigger: element, start: "top 88%", once: true },
     });
   });
+
+  const eclipse = root.querySelector<HTMLElement>("[data-eclipse]");
+  if (!eclipse) return;
+  gsap.fromTo(eclipse, { "--p": 0 }, {
+    "--p": 1, ease: "none",
+    scrollTrigger: { trigger: eclipse.closest("[data-case]") ?? eclipse, start: "top 62%", end: "top -4%", scrub: 0.6 },
+  });
+  ScrollTrigger.create({ trigger: eclipse, toggleClass: { targets: eclipse, className: "is-live" } });
 }

@@ -1,3 +1,4 @@
+import { RouteArt } from "@/components/editorial/route-art";
 import type { Metadata, Route } from "next";
 import Link from "next/link";
 import {
@@ -27,6 +28,7 @@ export default async function RoadmapPage({ params }: PageProps) {
   return (
     <article className="shell roadmap-page living-program" data-living-program>
       <header className="living-program__hero">
+        <RouteArt figure="sphere" ground="black" />
         <div className="living-program__publication">
           <span>{program.publicationLabel}</span>
           <span>{copy.roadmap.eyebrow}</span>

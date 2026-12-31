@@ -1,5 +1,4 @@
 import type { Route } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { getCatalog } from "@/lib/catalog";
 import { localizePath } from "@/lib/i18n";
@@ -8,25 +7,28 @@ import { messages } from "@/lib/messages";
 import { siteChromeCopy, type SiteChromeContextKey } from "@/lib/site-chrome-copy";
 import { LocaleSwitcher } from "./locale-switcher";
 import { ThemeTransitionToggle } from "./theme-switcher";
+import type { RouteFigure } from "./editorial/route-art";
 import { EditorialNavigation } from "./editorial-navigation";
 
 export function SiteHeader({ locale }: Readonly<{ locale: Locale }>) {
   const copy = messages[locale];
   const chrome = siteChromeCopy[locale].header;
   const catalog = getCatalog();
-  const links = [
-    ["/skills", copy.navigation.skills, "skills"],
-    ["/packs", copy.navigation.packs, "packs"],
-    ["/getting-started", copy.navigation.gettingStarted, "gettingStarted"],
-    ["/built-with-skills", copy.navigation.builtWithSkills, "builtWithSkills"],
-    ["/roadmap", copy.navigation.roadmap, "roadmap"],
-    ["/career-lab", copy.navigation.careerLab, "careerLab"],
-    ["/about", copy.navigation.about, "about"],
-  ].map(([path, label, contextKey]) => {
-    const key = contextKey as SiteChromeContextKey;
+  const links = ([
+    ["/skills", copy.navigation.skills, "skills", "glass", "blue"],
+    ["/packs", copy.navigation.packs, "packs", "stone", "cloth"],
+    ["/getting-started", copy.navigation.gettingStarted, "gettingStarted", "hand", "stone"],
+    ["/built-with-skills", copy.navigation.builtWithSkills, "builtWithSkills", "knight", "black"],
+    ["/roadmap", copy.navigation.roadmap, "roadmap", "sphere", "black"],
+    ["/career-lab", copy.navigation.careerLab, "careerLab", "veil", "blue"],
+    ["/about", copy.navigation.about, "about", "stone", "stone"],
+  ] as const).map(([path, label, contextKey, figure, ground]) => {
+    const key: SiteChromeContextKey = contextKey;
     return {
       href: localizePath(path, locale) as Route,
       label,
+      figure: figure as RouteFigure,
+      ground,
       ...chrome.contexts[key],
     } as const;
   });
@@ -38,27 +40,12 @@ export function SiteHeader({ locale }: Readonly<{ locale: Locale }>) {
 
   return (
     <header className="site-header" data-site-chrome="publication-bar">
-      <div className="shell site-header__inner">
-        <div className="site-identity">
-          <Link className="brand-link" aria-label={copy.brandLabel} href={`/${locale}` as Route}>
-            <Image
-              className="brand-logo"
-              height={290}
-              priority
-              src="/brand/agent-skills-logo-horizontal.svg"
-              width={745}
-              alt=""
-            />
-            <span className="site-identity__hero-wordmark" aria-hidden="true">Agent Skills</span>
+      <div className="site-header__inner">
+        <div className="site-header__identity">
+          <Link className="site-header__home" aria-label={copy.brandLabel} href={`/${locale}` as Route}>
+            <span className="site-header__wordmark" aria-hidden="true">Agent Skills</span>
             <span className="sr-only">{copy.brandLabel}</span>
           </Link>
-        </div>
-        <div className="site-publication-context" aria-hidden="true">
-          <span>{copy.navigation.descriptor}</span>
-          <span>VOL. 01</span>
-        </div>
-        <div className="site-controls">
-          {utilities}
         </div>
         <EditorialNavigation
           closeLabel={copy.navigation.close}

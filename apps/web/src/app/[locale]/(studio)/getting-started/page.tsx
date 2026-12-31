@@ -1,3 +1,4 @@
+import { RouteArt } from "@/components/editorial/route-art";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CopyCommand } from "@/components/copy-command";
@@ -46,6 +47,7 @@ export default async function GettingStartedPage({ params }: PageProps) {
   return (
     <article className="shell getting-started-page field-manual" data-field-manual>
       <header className="getting-started__hero field-manual__hero">
+        <RouteArt figure="hand" ground="stone" />
         <div className="field-manual__publication" aria-label={manual.publicationLabel}>
           <span>{manual.publicationLabel}</span>
           <span>{manual.editionLabel}</span>

@@ -11,7 +11,7 @@ import { SiteHeader } from "./site-header";
 import { ThemeProvider } from "./theme-provider";
 
 describe("Agent Skills Studio brand assets", () => {
-  it("uses the supplied horizontal logo in the shared header", () => {
+  it("sets the wordmark in the shared header", () => {
     render(
       <ThemeProvider attribute="class">
         <SiteHeader locale="en" />
@@ -20,10 +20,7 @@ describe("Agent Skills Studio brand assets", () => {
 
     const brandLink = screen.getByRole("link", { name: "Agent Skills Studio" });
     expect(brandLink).toHaveAttribute("href", "/en");
-    expect(brandLink.querySelector("img")).toHaveAttribute(
-      "src",
-      "/brand/agent-skills-logo-horizontal.svg",
-    );
+    expect(brandLink.querySelector(".site-header__wordmark")).toHaveTextContent("Agent Skills");
   });
 
   it("publishes the supplied favicon set and web manifest", () => {

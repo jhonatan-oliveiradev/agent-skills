@@ -9,10 +9,10 @@
   margin: clamp(1.5rem, 4vw, 2.75rem) 0 -1.5rem;
   color: var(--career-copper-dark);
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.7rem;
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .career-assessment-runner__option:disabled,
@@ -42,10 +42,10 @@
   margin: 0;
   padding: 1rem 0;
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.72rem;
+  font-size: 0.84rem;
   font-weight: 800;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .career-assessment-learning__feedback[data-feedback="correct"] {
@@ -97,10 +97,10 @@
   color: var(--career-ink);
   cursor: pointer;
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.68rem;
+  font-size: 0.84rem;
   font-weight: 800;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
   transition:
     background-color var(--career-motion-fast, 160ms) var(--career-ease, ease),
     color var(--career-motion-fast, 160ms) var(--career-ease, ease),
@@ -129,9 +129,9 @@
 .career-assessment-learning__answer h2,
 .career-assessment-learning__answer h3 {
   margin: 1.75rem 0 0.7rem;
-  font-size: 0.78rem;
+  font-size: 0.84rem;
   font-weight: 800;
-  letter-spacing: 0.04em;
+  letter-spacing: 0;
 }
 
 .career-assessment-learning__answer > p:not(.career-assessment-learning__key) {
@@ -160,8 +160,8 @@
   top: 0.75rem;
   left: 1.25rem;
   color: var(--career-muted);
-  font-size: 0.62rem;
-  letter-spacing: 0.08em;
+  font-size: 0.84rem;
+  letter-spacing: 0;
   text-transform: lowercase;
 }
 
@@ -221,9 +221,9 @@
   margin: 0;
   color: var(--career-copper-dark);
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.68rem;
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.09em;
+  letter-spacing: 0;
 }
 
 .career-assessment-review__challenge h2 {
@@ -241,10 +241,10 @@
   padding: 0.4rem 0.55rem;
   border: 1px solid currentColor;
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.64rem;
+  font-size: 0.84rem;
   font-weight: 800;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .career-assessment-review__status[data-correct="true"] {
@@ -267,10 +267,10 @@
   margin: 0 0 0.65rem;
   color: var(--career-copper-dark);
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.68rem;
+  font-size: 0.84rem;
   font-weight: 800;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .career-assessment-review__response ol,
@@ -310,10 +310,10 @@
   color: var(--career-paper);
   cursor: pointer;
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.66rem;
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .career-assessment-review__actions button:hover,

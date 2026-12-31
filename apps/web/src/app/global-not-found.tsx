@@ -1,9 +1,9 @@
 "use client";
 
 import type { Route } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { RouteArt } from "@/components/editorial/route-art";
 import { ThemeProvider } from "@/components/theme-provider";
 import { globalStateCopy } from "@/lib/global-state-copy";
 import { localeFromPathname } from "@/lib/locale-from-pathname";
@@ -17,7 +17,7 @@ export default function GlobalNotFound() {
 
   return (
     <html lang={locale} suppressHydrationWarning>
-      <body className="bg-canvas text-foreground antialiased">
+      <body className="bg-canvas font-display text-foreground antialiased">
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
           <main className="global-document-state" id="main-content">
             <section
@@ -25,19 +25,8 @@ export default function GlobalNotFound() {
               data-code="404"
               data-global-state="not-found"
             >
-              <div className="global-state__rail" aria-hidden="true">
-                <span>404</span>
-              </div>
+              <RouteArt figure="stone" ground="blue" />
               <div className="global-state__body">
-                <div className="global-state__brand" aria-hidden="true">
-                  <Image
-                    alt=""
-                    height={36}
-                    src="/brand/agent-skills-monogram.svg"
-                    width={36}
-                  />
-                  <span>AGENT SKILLS STUDIO</span>
-                </div>
                 <p className="global-state__status">{copy.status}</p>
                 <h1>{copy.title}</h1>
                 <p className="global-state__summary">{copy.summary}</p>

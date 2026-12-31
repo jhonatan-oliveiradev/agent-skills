@@ -23,10 +23,10 @@
   margin: 0;
   color: var(--career-muted);
   font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace);
-  font-size: 0.66rem;
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .career-overview__capability-ledger ul {
@@ -65,13 +65,13 @@
   overflow-wrap: anywhere;
   color: var(--career-muted);
   font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace);
-  font-size: 0.62rem;
+  font-size: 0.84rem;
   letter-spacing: 0.025em;
 }
 
 .career-overview__capability-state {
   color: var(--career-muted);
-  font-size: 0.78rem;
+  font-size: 0.84rem;
   line-height: 1.45;
 }
 
@@ -79,11 +79,11 @@
   justify-self: end;
   color: var(--career-copper-dark);
   font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace);
-  font-size: 0.62rem;
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.075em;
+  letter-spacing: 0;
   text-align: right;
-  text-transform: uppercase;
+  text-transform: none;
 }
 
 .career-overview__capability-ledger li[data-gap="clear"] .career-overview__capability-gap {

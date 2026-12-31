@@ -1,0 +1,24 @@
+/* Grounds shared by page heroes, route states and the menu. */
+[data-ground="blue"] { --ground: #372cf8; }
+[data-ground="cloth"] { --ground: #256b47; }
+[data-ground="black"] { --ground: #000; }
+[data-ground="stone"] { --ground: #e3e1dc; }
+
+.route-art { position: absolute; z-index: -1; inset: -40rem auto 0 50%; width: 100vw; margin-left: -50vw; overflow: clip; background: var(--ground); pointer-events: none; }
+.route-art img { position: absolute; right: clamp(0rem, 4vw, 7rem); bottom: 0; width: auto; height: min(calc(100% - 41rem), 54rem); max-width: none; }
+.route-art[data-figure="hand"] img { right: 8vw; height: min(calc(100% - 45rem), 46rem); }
+:has(> .route-art) {
+  --text: #fff;
+  --text-muted: #ffffffd6;
+  --brand: #fff;
+  --border: #ffffff47;
+  --focus: #fff;
+  --hero-action: #111216;
+  --hero-action-ground: #fff;
+  position: relative;
+  isolation: isolate;
+  color: var(--text);
+}
+@media (max-width: 60rem) {
+  .route-art img, .route-art[data-figure="hand"] img { top: 41.5rem; right: -8vw; bottom: auto; height: 20rem; }
+}

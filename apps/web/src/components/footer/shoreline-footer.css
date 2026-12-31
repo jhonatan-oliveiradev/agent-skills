@@ -1,0 +1,143 @@
+footer.site-footer.shore {
+  --shore-paper: #f1efe9;
+  --shore-ink: #2f26de;
+  --shore-text: #111216;
+  --shore-muted: #4b4c54;
+  --shore-rule: #11121629;
+  --shore-ripple: #2f26de;
+  --shore-edge: clamp(1.5rem, 3.4vw, 3.75rem);
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: var(--shore-text);
+  background: var(--shore-paper);
+  font-family: var(--font-instrument);
+}
+.shore__sheet { padding: clamp(4.5rem, 8vw, 8rem) var(--shore-edge) 0; }
+.shore__line {
+  max-width: 21ch;
+  margin: 0;
+  font-size: clamp(2rem, 4.1vw, 4.4rem);
+  font-weight: 450;
+  line-height: 1.04;
+  letter-spacing: -.05em;
+  text-wrap: balance;
+}
+.shore__directory { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: clamp(3rem, 6vw, 6rem); }
+.shore__directory > div { padding-right: 1.5rem; }
+.shore__directory > div + div { padding-left: clamp(1rem, 2.4vw, 2.6rem); border-left: 1px solid var(--shore-rule); }
+.shore__directory h2 { margin: 0 0 1.1rem; font-size: 1rem; font-weight: 600; letter-spacing: -.015em; }
+.shore__directory ul { list-style: none; margin: 0; padding: 0; }
+.shore a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.35rem;
+  color: var(--shore-muted);
+  font-size: 1.05rem;
+  letter-spacing: -.015em;
+  text-decoration: underline 1px transparent;
+  text-underline-offset: .3em;
+  transition: color .22s ease, text-decoration-color .22s ease;
+}
+.shore a:hover { color: var(--shore-ink); text-decoration-color: currentColor; }
+.shore a:focus-visible { outline: 2px solid var(--shore-ink); outline-offset: 3px; }
+.shore__collection { margin: 0; color: var(--shore-muted); font-size: 1.05rem; letter-spacing: -.015em; }
+.shore__collection div { display: flex; align-items: center; gap: .5rem; min-height: 2.35rem; }
+.shore__collection dd { margin: 0; color: var(--shore-text); font-variant-numeric: tabular-nums; }
+.shore__base {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem 2rem;
+  margin-top: clamp(2.5rem, 4vw, 4rem);
+  padding-top: 1.4rem;
+  border-top: 1px solid var(--shore-rule);
+}
+.shore a.shore__brand { margin-right: auto; color: var(--shore-text); font-size: clamp(1.5rem, 2vw, 1.95rem); font-weight: 600; letter-spacing: -.065em; text-decoration: none; }
+.shore__base p { margin: 0; color: var(--shore-muted); font-size: .95rem; }
+.shore__base a:not(.shore__brand) { font-size: .95rem; }
+
+/* One art pixel is one CSS pixel: the dots stay even at any width. */
+.shoreline { position: relative; height: 560px; margin-top: -40px; overflow: clip; }
+.shoreline i { position: absolute; bottom: 0; display: block; background-repeat: no-repeat; image-rendering: pixelated; }
+.shoreline [data-plate="hills"] { inset: auto 0 221px; height: 223px; background-image: url("/shoreline/hills.png"); background-position: center bottom; background-repeat: repeat-x; }
+.shoreline [data-plate="sea"] { inset: auto 0 0; height: 222px; background-image: url("/shoreline/sea.png"); background-repeat: repeat-x; animation: shoreline-sea 2.4s steps(4) infinite; }
+.shoreline [data-plate="acropolis"] { left: 0; width: 1241px; height: 482px; background-image: url("/shoreline/acropolis.png"); }
+.shoreline [data-plate="cape"] { right: 44px; width: 644px; height: 352px; background-image: url("/shoreline/cape.png"); }
+.shoreline [data-plate="trireme"] { left: 60%; bottom: 4px; width: 193px; height: 198px; background-image: url("/shoreline/trireme.png"); animation: shoreline-sail 90s steps(140) infinite alternate; }
+.shoreline [data-plate="branch"] { right: 0; bottom: 223px; width: 395px; height: 297px; background-image: url("/shoreline/branch.png"); }
+.shoreline [data-plate="grass-left"] { left: 0; width: 760px; height: 250px; background-image: url("/shoreline/grass-left.png"); }
+.shoreline [data-plate="grass-right"] { right: 0; width: 560px; height: 200px; background-image: url("/shoreline/grass-right.png"); }
+/* Overscan hides the plate edges when the pointer shifts them. */
+.shoreline :is([data-plate="acropolis"], [data-plate="grass-left"]) { margin-left: -24px; }
+.shoreline :is([data-plate="branch"], [data-plate="grass-right"]) { margin-right: -24px; }
+.shoreline canvas { position: absolute; left: 0; bottom: 0; height: 222px; pointer-events: none; }
+.shoreline [data-plate^="grass"], .shoreline [data-plate="branch"] { z-index: 1; }
+.shoreline__flock { position: absolute; top: 74px; left: 0; width: 90px; height: 60px; animation: shoreline-flock 64s linear infinite; }
+.shoreline__flock b { position: absolute; width: 15px; height: 9px; background: url("/shoreline/birds.png") 0 0 / 60px 9px; image-rendering: pixelated; animation: shoreline-wings .8s steps(4) infinite; }
+.shoreline__flock b:nth-child(2) { left: 22px; top: 11px; animation-delay: -.3s; }
+.shoreline__flock b:nth-child(3) { left: 41px; top: 5px; animation-delay: -.55s; }
+.shoreline__flock b:nth-child(4) { left: 46px; top: 25px; animation-delay: -.15s; }
+.shoreline__flock b:nth-child(5) { left: 74px; top: 15px; animation-delay: -.7s; }
+/* Uneven device ratios would turn hard pixels into bands. */
+@media not ((resolution: 1dppx) or (resolution: 2dppx) or (resolution: 3dppx)) { .shoreline i { image-rendering: auto; } }
+@keyframes shoreline-sea { to { background-position-y: -888px; } }
+@keyframes shoreline-wings { to { background-position-x: -60px; } }
+@keyframes shoreline-flock { from { transform: translate(108vw, 34px); } to { transform: translate(-120px, -30px); } }
+@keyframes shoreline-sail { from { margin-left: 0; } to { margin-left: -140px; } }
+
+@media (max-width: 1800px) {
+  .shoreline [data-plate="acropolis"] { left: -190px; }
+  .shoreline [data-plate="grass-left"] { left: -150px; }
+}
+@media (max-width: 1240px) {
+  .shoreline [data-plate="cape"] { display: none; }
+  .shoreline [data-plate="trireme"] { left: 74%; }
+}
+@media (max-width: 820px) {
+  .shore__directory { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.25rem 0; }
+  .shore__directory > div:nth-child(odd) { padding-left: 0; border-left: 0; }
+  .shore a, .shore__collection div { min-height: 2.75rem; }
+  .shore a.shore__brand { width: 100%; }
+  .shoreline { height: 520px; margin-top: 0; }
+  .shoreline [data-plate="acropolis"] { left: -372px; }
+  .shoreline [data-plate="grass-left"] { left: -330px; }
+  .shoreline [data-plate="grass-right"] { right: -300px; }
+  .shoreline :is([data-plate="branch"], [data-plate="trireme"]) { display: none; }
+}
+
+/* Night: the same plates, printed light on dark. */
+.dark footer.site-footer.shore { --shore-paper: #0b0b10; --shore-ink: #bcb7ff; --shore-text: #f5f5f3; --shore-muted: #b4b5bd; --shore-rule: #ffffff2b; --shore-ripple: #685fff; }
+.dark .shoreline [data-plate="hills"] { background-image: url("/shoreline/hills-night.png"); }
+.dark .shoreline [data-plate="sea"] { background-image: url("/shoreline/sea-night.png"); }
+.dark .shoreline [data-plate="acropolis"] { background-image: url("/shoreline/acropolis-night.png"); }
+.dark .shoreline [data-plate="cape"] { background-image: url("/shoreline/cape-night.png"); }
+.dark .shoreline [data-plate="trireme"] { background-image: url("/shoreline/trireme-night.png"); }
+.dark .shoreline [data-plate="branch"] { background-image: url("/shoreline/branch-night.png"); }
+.dark .shoreline [data-plate="grass-left"] { background-image: url("/shoreline/grass-left-night.png"); }
+.dark .shoreline [data-plate="grass-right"] { background-image: url("/shoreline/grass-right-night.png"); }
+.dark .shoreline__flock b { background-image: url("/shoreline/birds-night.png"); }
+
+/* Nearer plates travel further. Whole-pixel steps keep the engraving from shimmering. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .shoreline { view-timeline: --shore block; }
+    .shoreline :is([data-plate="hills"], [data-plate="acropolis"], [data-plate="cape"], [data-plate="branch"], [data-plate^="grass"]) {
+      animation: shoreline-rise steps(var(--rise-steps)) both; animation-timeline: --shore; animation-range: entry 0% entry 100%;
+    }
+    .shoreline [data-plate="hills"] { --rise: -30px; --rise-steps: 30; }
+    .shoreline :is([data-plate="acropolis"], [data-plate="cape"]) { --rise: 0px; --rise-steps: 1; }
+    .shoreline [data-plate="branch"] { --rise: -70px; --rise-steps: 70; }
+    .shoreline [data-plate^="grass"] { --rise: 90px; --rise-steps: 90; }
+  }
+}
+@keyframes shoreline-rise { from { transform: translateY(var(--rise)); } to { transform: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .shoreline :is(i, b) { animation: none; }
+  .shoreline__flock { left: 52%; animation: none; }
+  .shore a { transition: none; }
+}

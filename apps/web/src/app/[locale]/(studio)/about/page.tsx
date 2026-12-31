@@ -1,3 +1,4 @@
+import { RouteArt } from "@/components/editorial/route-art";
 import type { Metadata } from "next";
 import { resolveLocale } from "@/components/foundation-route";
 import { homeManifesto } from "@/lib/home-content";
@@ -17,6 +18,7 @@ export default async function AboutPage({ params }: PageProps) {
   return (
     <article className="shell editorial-colophon" data-editorial-colophon>
       <header className="editorial-colophon__hero">
+        <RouteArt figure="stone" ground="stone" />
         <div className="editorial-colophon__publication">
           <span>{copy.eyebrow}</span>
           <span>Agent Skills Studio</span>

@@ -54,18 +54,18 @@
 .editorial-page__metadata dt,
 .editorial-reader-nav__label {
   color: var(--text-muted);
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .editorial-page__metadata dd {
   margin: 0;
   color: var(--text);
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 700;
 }
 
@@ -132,9 +132,9 @@
 
 .editorial-reader-nav a > span:first-child {
   color: color-mix(in srgb, var(--brand) 72%, var(--text-muted));
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  letter-spacing: 0.06em;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
+  letter-spacing: 0;
 }
 
 .editorial-reader-nav a:hover,

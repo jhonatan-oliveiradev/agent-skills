@@ -51,7 +51,7 @@
   z-index: 1;
   padding-top: clamp(2rem, 4vw, 3.5rem);
   color: color-mix(in srgb, var(--brand) 78%, var(--text-muted));
-  font-family: var(--font-mono);
+  font-family: var(--font-instrument);
   font-size: clamp(2rem, 5vw, 4.8rem);
   font-weight: 500;
   letter-spacing: -0.06em;
@@ -78,11 +78,11 @@
   gap: 0.7rem clamp(1rem, 3vw, 2.5rem);
   align-items: center;
   color: var(--text-muted);
-  font-family: var(--font-mono);
-  font-size: 0.65rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.065em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .evidence-feature__meta span:first-child,
@@ -153,11 +153,11 @@
   align-self: end;
   padding-bottom: 0.3rem;
   color: var(--brand);
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.055em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
   white-space: nowrap;
   transition: color 220ms var(--ease-editorial), transform 300ms var(--ease-editorial);
 }
@@ -186,10 +186,10 @@
 .evidence-feature__methods > p {
   margin: 0;
   color: var(--text-muted);
-  font-family: var(--font-mono);
-  font-size: 0.64rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.06em;
+  letter-spacing: 0;
 }
 
 .evidence-feature__methods ol {
@@ -211,8 +211,8 @@
 
 .evidence-feature__methods li span:first-child {
   color: var(--brand);
-  font-family: var(--font-mono);
-  font-size: 0.62rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
 }
 
 .evidence-feature__source {
@@ -229,11 +229,11 @@
 
 .evidence-feature__source > span:first-child {
   color: var(--text-muted);
-  font-family: var(--font-mono);
-  font-size: 0.64rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .evidence-feature__source strong {

@@ -145,10 +145,10 @@
 .career-market-ingestion__field > span {
   color: var(--career-copper-dark);
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.7rem;
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .career-market-ingestion input:not([type="file"]),
@@ -190,10 +190,10 @@
   color: var(--career-paper);
   padding: 0.75rem 1rem;
   font: inherit;
-  font-size: 0.72rem;
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
   cursor: pointer;
 }
 
@@ -240,9 +240,9 @@
 .career-market-analysis__health dt {
   color: var(--career-muted);
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.65rem;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
+  font-size: 0.84rem;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .career-market-analysis__health dd {
@@ -287,14 +287,14 @@
 
 .career-market-analysis code {
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.75rem;
+  font-size: 0.84rem;
 }
 
 .career-market-analysis__demand small {
   color: var(--career-copper-dark);
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.65rem;
-  text-transform: uppercase;
+  font-size: 0.84rem;
+  text-transform: none;
 }
 
 .career-market-analysis__gaps {
@@ -320,7 +320,7 @@
 .career-market-analysis__fits li > div:last-child {
   justify-items: end;
   color: var(--career-muted);
-  font-size: 0.78rem;
+  font-size: 0.84rem;
 }
 
 .career-market-workspace__saved,

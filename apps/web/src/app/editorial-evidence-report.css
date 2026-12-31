@@ -8,12 +8,12 @@
   gap: 0.65rem;
   margin-top: clamp(1.5rem, 3vw, 2.5rem);
   color: var(--text-muted);
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.055em;
+  letter-spacing: 0;
   text-decoration: none;
-  text-transform: uppercase;
+  text-transform: none;
   transition: color 220ms var(--ease-editorial), transform 260ms var(--ease-editorial);
 }
 
@@ -86,10 +86,10 @@
 
 .evidence-report__intent span {
   color: var(--brand);
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.07em;
+  letter-spacing: 0;
 }
 
 .evidence-report__intent p {
@@ -196,8 +196,8 @@
   position: relative;
   z-index: 1;
   color: var(--text-muted);
-  font-family: var(--font-mono);
-  font-size: 0.64rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 700;
   text-align: right;
 }
@@ -266,8 +266,8 @@
 .evidence-report__outcomes li > span {
   padding-top: 0.2rem;
   color: var(--brand);
-  font-family: var(--font-mono);
-  font-size: 0.66rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 700;
 }
 
@@ -322,17 +322,17 @@
 
 .evidence-report__evidence-state span {
   color: var(--text-muted);
-  font-family: var(--font-mono);
-  font-size: 0.64rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.06em;
+  letter-spacing: 0;
 }
 
 .evidence-report__evidence-state strong {
   color: color-mix(in srgb, var(--brand) 78%, var(--text));
-  font-family: var(--font-mono);
+  font-family: var(--font-instrument);
   font-size: clamp(0.9rem, 1.4vw, 1.05rem);
-  letter-spacing: 0.05em;
+  letter-spacing: 0;
 }
 
 .evidence-report__records {
@@ -360,11 +360,11 @@
 .evidence-report__records a > span:first-child,
 .evidence-report__records a > span:nth-last-child(2) {
   color: var(--text-muted);
-  font-family: var(--font-mono);
-  font-size: 0.64rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.055em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .evidence-report__records strong {

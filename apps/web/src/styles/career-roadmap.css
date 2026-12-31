@@ -21,10 +21,10 @@
   margin: 0;
   color: var(--career-copper-dark);
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.7rem;
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .career-roadmap-section-heading > strong {
@@ -56,8 +56,8 @@
   margin: 0 0 1.5rem;
   color: var(--career-muted);
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.68rem;
-  letter-spacing: 0.1em;
+  font-size: 0.84rem;
+  letter-spacing: 0;
 }
 
 .career-roadmap-now h1,
@@ -114,9 +114,9 @@
 .career-roadmap-now__rationale dt {
   color: var(--career-muted);
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.67rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.84rem;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .career-roadmap-now__rationale dd {
@@ -133,10 +133,10 @@
   border: 1px solid currentColor;
   color: var(--career-copper-dark);
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.63rem;
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .career-roadmap-next {
@@ -166,7 +166,7 @@
   gap: 1rem;
   color: var(--career-muted);
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.65rem;
+  font-size: 0.84rem;
 }
 
 .career-roadmap-card h3 {
@@ -188,10 +188,10 @@
   color: var(--career-copper-dark);
   cursor: pointer;
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.67rem;
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .career-roadmap-details > p {
@@ -217,14 +217,14 @@
 .career-roadmap-details dt {
   color: var(--career-muted);
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.6rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font-size: 0.84rem;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .career-roadmap-details dd {
   margin: 0;
-  font-size: 0.76rem;
+  font-size: 0.84rem;
   line-height: 1.45;
   text-align: right;
   overflow-wrap: anywhere;
@@ -257,7 +257,7 @@
   padding-top: 0.25rem;
   color: var(--career-muted);
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.68rem;
+  font-size: 0.84rem;
 }
 
 .career-roadmap-map__body {
@@ -284,14 +284,14 @@
 .career-roadmap-map__state strong {
   color: var(--career-copper-dark);
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.68rem;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
+  font-size: 0.84rem;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .career-roadmap-map__state span {
   color: var(--career-muted);
-  font-size: 0.75rem;
+  font-size: 0.84rem;
 }
 
 .career-roadmap-map__milestone[data-status="in-progress"] {

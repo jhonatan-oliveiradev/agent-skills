@@ -31,9 +31,9 @@ describe("editorial design foundation", () => {
   it("shares the studio palette between light and dark themes", async () => {
     const css = await read("app/globals.css");
 
-    expect(css).toContain("--studio-blue-hero: #4239e8;");
-    expect(css).toContain("--studio-blue: #3159dc;");
-    expect(css).toContain("--studio-blue-soft: #a1caff;");
+    expect(css).toContain("--studio-blue-hero: #372cf8;");
+    expect(css).toContain("--studio-blue: #372cf8;");
+    expect(css).toContain("--studio-blue-soft: #b9b4ff;");
     expect(css).toContain("--studio-green: #86e69a;");
     expect(css).toContain("--studio-purple: #9e78f2;");
     expect(css).toMatch(/:root\s*\{[\s\S]*?--editorial-accent:\s*var\(--studio-blue\);/);

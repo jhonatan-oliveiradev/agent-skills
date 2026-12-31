@@ -69,9 +69,9 @@
   padding: 0.3rem 0.55rem;
   border: 1px solid var(--career-line);
   color: var(--career-muted);
-  font-size: 0.75rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.84rem;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .career-learning-meta {
@@ -123,8 +123,8 @@
 .career-learning-domain > h3 {
   color: var(--career-muted);
   font-size: 0.82rem;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .career-learning-note {
@@ -218,9 +218,9 @@
 .career-learning-module__header p {
   margin-bottom: 0.35rem;
   color: var(--career-muted);
-  font-size: 0.75rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.84rem;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .career-learning-module__block {
@@ -231,8 +231,8 @@
 .career-learning-module__block h3 {
   margin: 0;
   font-size: 0.8rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .career-learning-module__block > p,

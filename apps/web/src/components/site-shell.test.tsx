@@ -81,6 +81,7 @@ describe("SiteHeader", () => {
       navigation.pathname = `/${locale}/skills/example`;
       const { container } = renderHeader(locale);
 
+      fireEvent.click(screen.getByRole("button", { name: locale === "en" ? "Open navigation" : "Abrir navegação" }));
       expect(screen.getByRole("button", { name: themeLabel })).toBeInTheDocument();
       const localeLink = screen.getByRole("link", { name: switchLabel });
       expect(localeLink).toHaveTextContent(storedLocale === "en" ? "EN" : "PT-BR");
@@ -101,7 +102,6 @@ describe("SiteHeader", () => {
     const trigger = screen.getByRole("button", { name: "Open navigation" });
     expect(trigger).toHaveAttribute("aria-expanded", "false");
     expect(screen.queryByRole("dialog", { name: "Primary navigation" })).not.toBeInTheDocument();
-    expect(screen.getByText("OPEN SKILLS · DESIGN · ENGINEERING")).toBeInTheDocument();
 
     fireEvent.click(trigger);
     expect(screen.getByRole("button", { name: "Close navigation" })).toHaveAttribute(
@@ -112,7 +112,6 @@ describe("SiteHeader", () => {
     const skillLinks = within(dialog).getAllByRole("link", { name: "Explore skills" });
     expect(skillLinks).toHaveLength(2);
     skillLinks.forEach((link) => expect(link).toHaveAttribute("href", "/en/skills"));
-    expect(within(dialog).getByText("01")).toBeInTheDocument();
 
     fireEvent.keyDown(document, { key: "Escape" });
     expect(screen.getByRole("button", { name: "Open navigation" })).toHaveAttribute(

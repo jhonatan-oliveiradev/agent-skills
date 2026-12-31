@@ -1,3 +1,4 @@
+import { RouteArt } from "@/components/editorial/route-art";
 import type { Route } from "next";
 import Link from "next/link";
 import { CopyCommand } from "@/components/copy-command";
@@ -106,6 +107,7 @@ export function PackBlueprint(props: Readonly<PackBlueprintProps>) {
       </Link>
 
       <header className="pack-blueprint__hero" data-pack-blueprint="hero">
+        <RouteArt figure="column" ground="black" />
         <div className="pack-blueprint__hero-copy">
           <p className="eyebrow">{systemLabel} / {status}</p>
           <h1>{pack.name}</h1>

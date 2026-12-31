@@ -7,6 +7,9 @@ All notable changes to this skill library are documented here.
 ### Studio home
 
 - Rebuilt the Studio home as a continuous scroll narrative, "from stone to glass": the statue turns to glass, the camera passes through the blindfold into the brief, and the method, cases, skills, and installation follow as distinct scenes. Small screens, short windows, and reduced motion get a complete page without held scenes.
+- Redrew the Tsukihara case as a moon in gold-edged shards that scrolling reassembles, and the pack illustrations as an exploded component, a motion exposure study, and a temple security plan.
+- Extended the art direction to the internal pages, menu, preloader, and recovery pages. Language and theme controls now live in the menu.
+- Replaced the footer with a dithered Athenian shoreline that follows the scroll and pointer, with day and night versions and a still version for reduced motion.
 
 ### Art direction for web interfaces
 

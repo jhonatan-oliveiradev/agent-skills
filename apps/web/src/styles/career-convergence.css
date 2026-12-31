@@ -1,12 +1,12 @@
 .career-lab-rail__pack-link {
   color: var(--career-copper-dark);
   font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace);
-  font-size: 0.62rem;
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.06em;
+  letter-spacing: 0;
   line-height: 1.35;
   text-decoration: none;
-  text-transform: uppercase;
+  text-transform: none;
 }
 
 .career-lab-rail__pack-link:hover {
@@ -73,11 +73,11 @@
   background: var(--career-ink);
   color: var(--career-paper);
   font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace);
-  font-size: 0.69rem;
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   text-decoration: none;
-  text-transform: uppercase;
+  text-transform: none;
 }
 
 .career-lab-entry__primary:hover {
@@ -98,10 +98,10 @@
 .career-lab-entry__dimensions dt {
   color: var(--career-copper-dark);
   font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace);
-  font-size: 0.67rem;
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .career-lab-entry__dimensions dd {
@@ -197,14 +197,14 @@
 .career-lab-entry__stage-status {
   font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace);
   font-weight: 700;
-  text-transform: uppercase;
+  text-transform: none;
 }
 
 .career-lab-entry__stage-index {
   padding-left: 1rem;
   color: var(--career-copper-dark);
-  font-size: 0.67rem;
-  letter-spacing: 0.08em;
+  font-size: 0.84rem;
+  letter-spacing: 0;
 }
 
 .career-lab-entry__stage-copy {
@@ -230,8 +230,8 @@
 .career-lab-entry__stage-status {
   max-width: 14rem;
   color: var(--career-muted);
-  font-size: 0.6rem;
-  letter-spacing: 0.065em;
+  font-size: 0.84rem;
+  letter-spacing: 0;
   line-height: 1.4;
   text-align: right;
 }
@@ -252,7 +252,7 @@
   max-width: 34rem;
   margin: 0;
   color: var(--career-muted);
-  font-size: 0.78rem;
+  font-size: 0.84rem;
   line-height: 1.5;
 }
 
@@ -262,11 +262,11 @@
   gap: 0.6rem;
   color: var(--career-ink);
   font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace);
-  font-size: 0.67rem;
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.07em;
+  letter-spacing: 0;
   text-decoration: none;
-  text-transform: uppercase;
+  text-transform: none;
 }
 
 .career-lab-entry__pack a:hover {
@@ -336,7 +336,7 @@
 
   .career-lab-rail__pack-link {
     flex-basis: 100%;
-    font-size: 0.58rem;
+    font-size: 0.84rem;
   }
 
   .career-lab-empty__actions {

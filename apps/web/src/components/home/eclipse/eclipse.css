@@ -1,0 +1,39 @@
+/* Kintsugi moon for the Tsukihara case. --p runs 0 (broken) to 1 (whole); scenes.ts scrubs it. */
+.eclipse {
+  --p: 1;
+  --size: min(33vw, 43svh);
+  position: relative;
+  display: grid;
+  grid-template: 100% / 100%;
+  place-items: center;
+  height: calc(var(--size) * 1.2);
+  pointer-events: none;
+}
+.eclipse > * { grid-area: 1 / 1; }
+.eclipse__corona { width: calc(var(--size) * 1.94); height: auto; max-width: none; opacity: calc(.12 + .88 * var(--p) * var(--p)); }
+.eclipse.is-live .eclipse__corona { animation: eclipse-breathe 9s ease-in-out infinite alternate; }
+.eclipse__orbit { width: calc(var(--size) * 1.3); aspect-ratio: 1; border: 1px solid #ff8f8a3d; border-radius: 50%; }
+.eclipse__orbit::after { content: ""; position: absolute; top: 50%; left: -3px; width: 5px; aspect-ratio: 1; border-radius: 50%; background: #ff5a52; }
+.eclipse__orbit { position: relative; rotate: calc(-140deg + var(--p) * 170deg); }
+.eclipse__orbit--outer { width: calc(var(--size) * 1.62); border-color: #ff8f8a24; rotate: calc(120deg - var(--p) * 210deg); }
+.eclipse__body { position: relative; width: var(--size); aspect-ratio: 1; }
+.eclipse__body img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; }
+.eclipse__shard {
+  --q: clamp(0, calc(var(--p) * 1.6 - var(--d) * .6), 1);
+  --u: calc((1 - var(--q)) * (1 - var(--q)));
+  transform: translate(calc(var(--u) * var(--x) * 42%), calc(var(--u) * var(--y) * 42%)) rotate(calc(var(--u) * var(--r)));
+}
+/* Closes the hairline seams between clipped pieces once they meet. */
+.eclipse__whole { opacity: clamp(0, calc((var(--p) - .94) * 17), 1); }
+
+.eclipse-phases { position: relative; background: linear-gradient(#0000, var(--case-ground) 30%); }
+.eclipse-phases img { display: block; width: 100%; height: auto; border-block: 1px solid #ffffff38; }
+.eclipse-phases__strip { position: relative; }
+.eclipse-phases__strip::after { content: ""; position: absolute; inset: 0 0 0 80%; border-left: 1px solid #ffffff38; }
+.eclipse-phases__labels { display: grid; grid-template-columns: 1fr auto; padding-top: .7rem; font-size: .75em; line-height: 1.3; }
+
+@keyframes eclipse-breathe { to { transform: rotate(7deg) scale(1.045); } }
+
+@media (max-width: 999px) {
+  .eclipse { --size: min(64vw, 26rem); }
+}

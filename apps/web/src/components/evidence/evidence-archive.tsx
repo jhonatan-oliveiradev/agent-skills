@@ -23,6 +23,7 @@ export function EvidenceArchive({
     <article className="shell evidence-archive" data-evidence-archive>
       <EditorialPageHero
         className="evidence-archive__hero"
+        art={{ figure: "knight", ground: "black" }}
         eyebrow={copy.archiveLabel}
         title={copy.archiveTitle}
         summary={copy.archiveSummary}

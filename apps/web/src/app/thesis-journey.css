@@ -94,7 +94,7 @@
   border: 1px solid #54708b;
   border-radius: .5rem;
   background: radial-gradient(circle at 92% 8%, #426be328, transparent 39%), #12283a;
-  box-shadow: 1rem 1rem 0 #3159dc25;
+  box-shadow: 1rem 1rem 0 #372cf825;
   color: #f5f8fc;
 }
 .product-home .product-thesis__preview::before {
@@ -171,7 +171,7 @@
   .product-home .product-thesis__step button { min-height: 0; padding: 1rem 1.2rem; }
   .product-home .product-thesis__step-description { max-width: 43ch; }
   .product-home .product-thesis__step button:is(:hover, :focus-visible) { transform: none; }
-  .product-home .product-thesis__preview { box-shadow: .5rem .5rem 0 #3159dc25; }
+  .product-home .product-thesis__preview { box-shadow: .5rem .5rem 0 #372cf825; }
 }
 @media (max-width: 390px) {
   .product-home .product-thesis__preview-top, .product-home .product-thesis__preview-file { font-size: .53rem; }

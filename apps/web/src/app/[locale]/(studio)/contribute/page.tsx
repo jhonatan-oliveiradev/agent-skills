@@ -1,3 +1,4 @@
+import { RouteArt } from "@/components/editorial/route-art";
 import type { Metadata } from "next";
 import { resolveLocale } from "@/components/foundation-route";
 import { createProjectPageMetadata, getProjectPages } from "@/lib/project-pages";
@@ -14,6 +15,7 @@ export default async function ContributePage({ params }: PageProps) {
   return (
     <article className="shell institutional-page institutional-page--contribute" data-institutional-contribute>
       <header className="institutional-page__hero">
+        <RouteArt figure="hand" ground="cloth" />
         <div className="institutional-page__publication">
           <span>{copy.eyebrow}</span>
           <span>{copy.pathsLabel}</span>
