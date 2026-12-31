@@ -41,11 +41,11 @@ describe("Living Research Archive Home", () => {
 
   it.each(["en", "pt-BR"] as const)("replaces the editorial archive with a product narrative for %s", async (locale) => {
     const { container } = render(await HomePage({ params: Promise.resolve({ locale }) }));
-    expect(container.querySelectorAll(".product-case")).toHaveLength(3);
-    expect(container.querySelectorAll(".product-pack")).toHaveLength(3);
+    expect(container.querySelectorAll("[data-case]")).toHaveLength(3);
+    expect(container.querySelectorAll("[data-pack]")).toHaveLength(3);
     expect(container.querySelectorAll("[data-home-act]")).toHaveLength(0);
     expect(container.querySelectorAll("[data-pack-stage]")).toHaveLength(0);
-    expect(container.querySelector(".product-demo [data-method-table]")).toBeInTheDocument();
+    expect(container.querySelector("#product-demo [data-method-table]")).toBeInTheDocument();
   });
 
   it("renders Case 001 as one scrubbed four-checkpoint scene with a reading dwell", () => {

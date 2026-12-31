@@ -13,10 +13,6 @@ const labels = {
   },
 } as const;
 
-export function ProofArrow() {
-  return <span aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 12 12 4M6 4h6v6" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg></span>;
-}
-
 function EclipseContactSheet() {
   return (
     <svg className="product-proof__contact-sheet" viewBox="0 0 600 176" fill="none" aria-hidden="true">

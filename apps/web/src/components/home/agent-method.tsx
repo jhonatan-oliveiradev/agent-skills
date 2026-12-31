@@ -10,6 +10,7 @@ import type { Locale } from "@/lib/locales";
 import styles from "./agent-method.module.css";
 
 import { methodCopy } from "./agent-method-copy";
+import { useScrollSteps } from "./cinema/use-scroll-steps";
 
 const assets = ["sphere", "column", "knight"] as const;
 
@@ -30,9 +31,16 @@ export function AgentMethod({ locale }: Readonly<{ locale: Locale }>) {
     });
   }, { scope, dependencies: [step, opened], revertOnUpdate: true });
 
-  function select(index: number) {
+  function show(index: number) {
     setStep(index);
     setOpened(false);
+  }
+
+  const goTo = useScrollSteps(scope, 3, show);
+
+  function select(index: number) {
+    show(index);
+    goTo(index);
   }
 
   function onTabKey(event: KeyboardEvent<HTMLButtonElement>, index: number) {

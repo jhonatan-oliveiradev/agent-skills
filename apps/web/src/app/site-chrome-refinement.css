@@ -200,3 +200,6 @@
     transition: none;
   }
 }
+
+/* Marks used only by the home header. */
+.site-identity__hero-wordmark, .navigation-trigger__hero-mark, .primary-navigation__hero-utilities { display: none; }

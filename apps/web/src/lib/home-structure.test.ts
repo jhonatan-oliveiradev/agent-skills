@@ -13,9 +13,9 @@ describe("Product home composition", () => {
   it("moves from promise to method, evidence, skills, packs and installation", async () => {
     const source = await readHome();
     const sections = [
-      'id="product-title"', "<AgentThesis ", 'id="product-demo"', 'className="product-work"',
-      'aria-labelledby="skills-title"', 'aria-labelledby="install-title"',
-      'className="product-packs"', 'className="product-close"',
+      'id="product-title"', "<AgentThesis ", 'id="product-demo"', 'aria-labelledby="work-title"',
+      'aria-labelledby="skills-title"', 'aria-labelledby="packs-title"',
+      'aria-labelledby="install-title"', 'aria-labelledby="close-title"',
     ];
     const locations = sections.map((marker) => source.indexOf(marker));
     expect(locations.every((index) => index >= 0)).toBe(true);
@@ -39,11 +39,13 @@ describe("Product home composition", () => {
     }
   });
 
-  it("uses a non-pinned card grid and a mobile reset", async () => {
-    const css = await readFile(resolve(appRoot, "app/studio-premium.css"), "utf8");
-    expect(css).toContain(".product-work__grid");
-    expect(css).toContain(".product-packs__grid");
-    expect(css).toContain("@media(max-width:700px)");
-    expect(css).not.toContain("position:sticky");
+  it("holds scenes only when the motion layer turns them on", async () => {
+    const css = await readFile(resolve(appRoot, "components/home/cinema/cinema.css"), "utf8");
+    const held = css.split("\n").filter((line) => /position: sticky|opacity: 0; pointer-events: none; \}$/.test(line) && !line.includes("__cloth"));
+    expect(held.length).toBeGreaterThan(0);
+    for (const line of held) expect(line).toContain('[data-cinema="on"]');
+
+    const scroller = await readFile(resolve(appRoot, "components/home/cinema/scroller.ts"), "utf8");
+    expect(scroller).toMatch(/CINEMA_QUERY = .*prefers-reduced-motion: no-preference/);
   });
 });

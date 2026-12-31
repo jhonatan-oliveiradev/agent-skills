@@ -28,23 +28,22 @@ export function AgentThesis({ locale }: Readonly<{ locale: Locale }>) {
   const copy = thesisCopy[locale];
 
   return (
-    <section className="product-thesis agent-thesis" aria-labelledby="thesis-title">
-      <span className="agent-gallery-pattern agent-gallery-pattern--thesis" data-gallery-pattern aria-hidden="true" />
-      <div className="product-shell agent-thesis__inner">
-        <div className="agent-thesis__copy">
-          <h2 id="thesis-title"><span>{copy.headingA}</span>{" "}<span>{copy.headingB}</span></h2>
-          <p className="agent-thesis__observation">{copy.observation}</p>
-          <dl className="agent-thesis__folio">
+    <section className="sg-request" data-tone="dark" data-stage aria-labelledby="thesis-title">
+      <div className="sg-request__stage">
+        <div className="sg-request__copy">
+          <h2 id="thesis-title"><span className="sg-request__a">{copy.headingA}</span>{" "}<span className="sg-request__b">{copy.headingB}</span></h2>
+          <dl className="sg-request__folio">
             <div><dt>{copy.briefLabel}</dt><dd>{copy.brief}</dd></div>
             <div><dt>{copy.methodLabel}</dt><dd>{copy.method}</dd></div>
           </dl>
-          <a className="agent-thesis__next" href="#product-demo">
-            {copy.next}
-            <svg aria-hidden="true" width="13" height="13" viewBox="0 0 13 13" fill="none" stroke="currentColor"><path d="M6.5 1.5v9m-4-4 4 4 4-4" /></svg>
-          </a>
+          <div className="sg-request__note">
+            <p>{copy.observation}</p>
+            <a className="sg-link" href="#product-demo">{copy.next}</a>
+          </div>
         </div>
-        <div className="agent-thesis__art" aria-hidden="true">
-          <Image src="/agent-thesis/hand-cobalt.webp" fill sizes="(max-width: 760px) 80vw, (max-width: 1240px) 40vw, 490px" alt="" />
+        <div className="sg-request__hand" aria-hidden="true">
+          <Image src="/agent-thesis/hand-cobalt.webp" fill sizes="(max-width: 999px) 80vw, 60vw" alt="" />
+          <span className="sg-request__cube" />
         </div>
       </div>
     </section>

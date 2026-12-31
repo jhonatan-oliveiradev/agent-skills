@@ -3,19 +3,16 @@ import { AgentSkillIndex } from "@/components/home/agent-skill-index";
 import Image from "next/image";
 import Link from "next/link";
 import { resolveLocale } from "@/components/foundation-route";
-import { CaseProofArt, ProofArrow } from "@/components/home/product-proof-art";
+import { CaseProofArt } from "@/components/home/product-proof-art";
 import { PackWorkshop } from "@/components/home/pack-workshop";
 import { AgentThesis } from "@/components/home/agent-thesis";
+import { CinemaMotion } from "@/components/home/cinema/cinema-motion";
+import "@/components/home/cinema/cinema.css";
 import { AgentMethod } from "@/components/home/agent-method";
 import { methodCopy } from "@/components/home/agent-method-copy";
-import methodStyles from "@/components/home/agent-method.module.css";
-import { ProductMotion } from "@/components/motion/product-motion";
 import { getBuiltWithSkillsCases } from "@/lib/built-with-skills";
 import { getLocalizedPacks, getLocalizedSkills } from "@/lib/catalog";
-import { HeroButton } from "@/registry/cojeev/ui/hero-button";
 import { StatueScene } from "@/components/home/agent-hero/statue-scene";
-import { LivingLink } from "@/registry/cojeev/ui/living-link";
-import { ShapeArtwork } from "@/registry/cojeev/ui/shape-artwork";
 
 type HomePageProps = Readonly<{ params: Promise<{ locale: string }> }>;
 
@@ -24,12 +21,10 @@ const content = {
     marker: "AN OPEN LIBRARY FOR AI AGENTS",
     headline: ["Your agent has\ntools.", "Give it\na method."],
     intro: "Give your agent a process to investigate, build and verify.",
-    plates: ["01 / THE METHOD", "02 / INSTRUCTIONS", "03 / VERIFICATION"],
     surface: "Glass sculpture",
     discover: "Explore the skills",
     seeHow: "See how it works",
-    workLabel: "BUILT WITH SKILLS",
-    workTitle: <>Real work.<br /><em>Traceable decisions.</em></>,
+    workTitle: <>Real work.<br />Traceable decisions.</>,
     workText: "See where these methods were used in actual projects. Each case documents the problem, the decisions and the evidence.",
     workResults: ["The credential issuer verifies active Space membership.", "The obsolete SDK is removed; historical migration stays.", "The eclipse stays cinematic; reduced motion renders on demand."],
     resultLabel: "VERIFIED RESULT",
@@ -37,8 +32,7 @@ const content = {
     allCases: "Explore all cases",
     skillsTitle: "Skill index",
     allSkills: "Browse all skills",
-    installLabel: "FROM INTEREST TO PRACTICE",
-    installTitle: <>A method you can <em>actually use.</em></>,
+    installTitle: <>A method you can actually use.</>,
     installText: "Look inside the skill, install it in your project, and put it to work on your next real request.",
     installSteps: ["Choose a skill", "Install the method", "Start with a real brief"],
     installCommand: "From the repository root · example: Motion Direction",
@@ -46,8 +40,7 @@ const content = {
     packsTitle: "Skill packs",
     packAction: "Explore pack",
     allPacks: "See all packs",
-    closingLabel: "YOUR NEXT PROJECT STARTS HERE",
-    closingTitle: <>Give the work<br /><em>a better process.</em></>,
+    closingTitle: <>Give the work<br />a better process.</>,
     closingText: "Explore a skill, inspect its source, and bring it into your workflow.",
     install: "How to install",
     source: "View the source",
@@ -57,12 +50,10 @@ const content = {
     marker: "BIBLIOTECA ABERTA PARA AGENTES DE IA",
     headline: ["Seu agente\ntem ferramentas.", "Dê a ele\num método."],
     intro: "Skills para o seu agente investigar, executar e conferir a entrega.",
-    plates: ["01 / O MÉTODO", "02 / INSTRUÇÕES", "03 / VERIFICAÇÃO"],
     surface: "Escultura de vidro",
     discover: "Explorar as skills",
     seeHow: "Veja como funciona",
-    workLabel: "FEITO COM SKILLS",
-    workTitle: <>Trabalho real.<br /><em>Decisões rastreáveis.</em></>,
+    workTitle: <>Trabalho real.<br />Decisões rastreáveis.</>,
     workText: "Veja onde estes métodos foram usados em projetos reais. Cada caso documenta o problema, as decisões e as evidências.",
     workResults: ["A emissão da credencial verifica a participação ativa no Space.", "O SDK obsoleto sai; a migração histórica continua.", "O eclipse mantém a direção; o modo reduzido renderiza sob demanda."],
     resultLabel: "RESULTADO VERIFICADO",
@@ -70,8 +61,7 @@ const content = {
     allCases: "Explorar todos os cases",
     skillsTitle: "Índice de skills",
     allSkills: "Ver todas as skills",
-    installLabel: "DA DESCOBERTA À PRÁTICA",
-    installTitle: <>Um método para <em>usar de verdade.</em></>,
+    installTitle: <>Um método para usar de verdade.</>,
     installText: "Veja as instruções da skill, instale no seu projeto e coloque o método em ação no próximo pedido real.",
     installSteps: ["Escolha uma skill", "Instale o método", "Comece com um pedido real"],
     installCommand: "Na raiz do repositório · exemplo: Direção de Motion",
@@ -79,8 +69,7 @@ const content = {
     packsTitle: "Packs de skills",
     packAction: "Conhecer o pack",
     allPacks: "Ver todos os packs",
-    closingLabel: "SEU PRÓXIMO PROJETO COMEÇA AQUI",
-    closingTitle: <>Dê ao trabalho<br /><em>um processo melhor.</em></>,
+    closingTitle: <>Dê ao trabalho<br />um processo melhor.</>,
     closingText: "Explore uma skill, inspecione sua origem e leve o método para o seu workflow.",
     install: "Como instalar",
     source: "Ver código-fonte",
@@ -113,36 +102,39 @@ export default async function HomePage({ params }: HomePageProps) {
   const href = (path: string) => `/${locale}${path}` as Route;
 
   return (
-    <div className="product-home">
+    <div className="product-home sg">
+      <CinemaMotion />
       <div className="product-intro" aria-hidden="true">
         <div className="product-intro__center">
           <Image src="/brand/agent-skills-logo-horizontal.svg" alt="" width={745} height={290} priority />
           <span className="product-intro__caption">{locale === "pt-BR" ? "MÉTODOS PARA CRIAR MELHOR" : "BETTER WAYS TO BUILD"}</span>
           <span className="product-intro__bar"><span /></span>
         </div>
-        <span className="product-intro__index">AS / 001</span>
       </div>
-      <div className="product-scroll-track" aria-hidden="true"><span /></div>
-      <ProductMotion />
-      <section className="product-hero agent-hero" aria-labelledby="product-title">
-        <StatueScene materialLabel={copy.surface} />
-        {copy.plates.map((plate, index) => <p key={plate} className={`agent-hero__index agent-hero__index--${index + 1}`} aria-hidden="true"><span /> {plate}</p>)}
-        <p className="agent-hero__marker">{copy.marker}</p>
-        <h1 id="product-title"><span>{copy.headline[0]}</span>{" "}<span>{copy.headline[1]}</span></h1>
-        <div className="agent-hero__intro">
-          <p>{copy.intro}</p>
-          <div className="agent-hero__actions">
-            <Link href={href("/skills")}>{copy.discover}<svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8" /></svg></Link>
-            <a href="#product-demo">{copy.seeHow}<span aria-hidden="true">↓</span></a>
+
+      <section className="sg-hero" data-tone="dark" data-stage aria-labelledby="product-title">
+        <div className="sg-hero__stage">
+          <StatueScene materialLabel={copy.surface} />
+          <p className="sg-hero__marker">{copy.marker}</p>
+          <h1 id="product-title"><span className="sg-hero__a"><span>{copy.headline[0]}</span></span>{" "}<span className="sg-hero__b"><span>{copy.headline[1]}</span></span></h1>
+          <span className="sg-hero__shade" aria-hidden="true" />
+          <p className="sg-hero__method" aria-hidden="true"><span>{copy.headline[1].replace("\n", " ")}</span></p>
+          <div className="sg-hero__intro">
+            <p>{copy.intro}</p>
+            <div className="sg-hero__actions">
+              <Link className="sg-button" href={href("/skills")}>{copy.discover}</Link>
+              <a className="sg-link" href="#product-demo">{copy.seeHow}</a>
+            </div>
           </div>
+          <span className="sg-hero__cloth" aria-hidden="true" />
         </div>
       </section>
 
       <AgentThesis locale={locale} />
 
-      <section className={`product-demo ${methodStyles.productSurface}`} id="product-demo" aria-labelledby="demo-title">
-        <div className={`product-shell ${methodStyles.composition}`}>
-          <div className={`product-demo__copy ${methodStyles.heading}`}>
+      <section className="sg-method" id="product-demo" data-tone="dark" data-stage data-steps aria-labelledby="demo-title">
+        <div className="sg-method__stage">
+          <div className="sg-method__heading">
             <h2 id="demo-title">{methodCopy[locale].title}</h2>
             <p>{methodCopy[locale].example}</p>
           </div>
@@ -150,32 +142,33 @@ export default async function HomePage({ params }: HomePageProps) {
         </div>
       </section>
 
-      <section className="product-work" aria-labelledby="work-title">
-        <div className="product-shell">
-          <header className="product-section-heading"><div><p className="product-eyebrow">{copy.workLabel}</p><h2 id="work-title" aria-label={locale === "pt-BR" ? "Trabalho real. Decisões rastreáveis." : "Real work. Traceable decisions."}>{copy.workTitle}</h2></div><p>{copy.workText}</p></header>
-          <div className="product-work__grid">
-            {featuredCases.map((item, index) => (
-              <Link className={`product-case product-case--${index + 1}`} key={item.slug} href={href(`/built-with-skills/${item.slug}`)} aria-labelledby={`case-${item.slug}`}>
-                <div className="product-case__top"><span>{item.project.name}</span><ProofArrow /></div>
-                <div className="product-case__art"><CaseProofArt slug={item.slug} locale={locale} /></div>
-                <div className="product-case__content">
-                  <span>{item.skills.slice(0, 2).map((slug) => slug.replaceAll("-", " ")).join(" / ")}</span>
-                  <h3 id={`case-${item.slug}`}>{item.title}</h3>
-                  <p>{item.summary || copy.caseFallback}</p>
-                  <span className="product-case__result"><small>{copy.resultLabel}</small>{copy.workResults[index]}</span>
-                  <strong>{copy.viewCase} <ProofArrow /></strong>
-                </div>
-              </Link>
-            ))}
+      <section className="sg-cases" data-tone="light" aria-labelledby="work-title">
+        <header className="sg-cases__intro">
+          <h2 id="work-title" aria-label={locale === "pt-BR" ? "Trabalho real. Decisões rastreáveis." : "Real work. Traceable decisions."}>{copy.workTitle}</h2>
+          <div>
+            <p>{copy.workText}</p>
+            <Link className="sg-link" href={href("/built-with-skills")}>{copy.allCases}</Link>
           </div>
-          <Link className="product-inline-link" href={href("/built-with-skills")}>{copy.allCases}<span aria-hidden="true">↗</span></Link>
-        </div>
+        </header>
+        {featuredCases.map((item, index) => (
+          <article className={`sg-case sg-case--${index + 1}`} key={item.slug} data-case data-stage data-tone={index === 0 ? "light" : "dark"} aria-labelledby={`case-${item.slug}`}>
+            <div className="sg-case__inner">
+              <div className="sg-case__art"><CaseProofArt slug={item.slug} locale={locale} /></div>
+              <div className="sg-case__content">
+                <span className="sg-case__project">{item.project.name}</span>
+                <h3 id={`case-${item.slug}`}>{item.title}</h3>
+                <p>{item.summary || copy.caseFallback}</p>
+                <p className="sg-case__result"><small>{copy.resultLabel}</small>{copy.workResults[index]}</p>
+                <Link className="sg-link" href={href(`/built-with-skills/${item.slug}`)} aria-describedby={`case-${item.slug}`}>{copy.viewCase}</Link>
+              </div>
+            </div>
+          </article>
+        ))}
       </section>
 
-      <section className="product-skills agent-gallery-index" aria-labelledby="skills-title">
-        <span className="agent-gallery-pattern agent-gallery-pattern--index" data-gallery-pattern aria-hidden="true" />
-        <div className="product-shell">
-          <header className="product-section-heading"><h2 id="skills-title">{copy.skillsTitle}</h2></header>
+      <section className="sg-index" data-tone="dark" data-stage data-steps aria-labelledby="skills-title">
+        <div className="sg-index__stage">
+          <h2 id="skills-title">{copy.skillsTitle}</h2>
           <AgentSkillIndex
             locale={locale}
             skills={featured.map((skill) => ({
@@ -184,59 +177,58 @@ export default async function HomePage({ params }: HomePageProps) {
               href: href(`/skills/${skill.slug}`),
             }))}
           />
-          <Link className="product-inline-link" href={href("/skills")}>{copy.allSkills}</Link>
+          <Link className="sg-link sg-index__all" href={href("/skills")}>{copy.allSkills}</Link>
         </div>
       </section>
 
-      <section className="product-install" aria-labelledby="install-title">
-        <div className="product-shell product-install__grid">
-          <div className="product-install__intro">
-            <p className="product-eyebrow">{copy.installLabel}</p>
+      <section className="sg-packs" data-tone="dark" aria-labelledby="packs-title">
+        <header>
+          <h2 id="packs-title">{copy.packsTitle}</h2>
+          <Link className="sg-link" href={href("/packs")}>{copy.allPacks}</Link>
+        </header>
+        {featuredPacks.map((pack) => (
+          <article className="sg-pack" data-pack={pack.slug} key={pack.slug} aria-labelledby={`pack-${pack.slug}`}>
+            <h3 id={`pack-${pack.slug}`}>{pack.name}</h3>
+            <div className="sg-pack__copy">
+              <p>{pack.summary}</p>
+              <p className="sg-pack__count">{pack.skills.length} skills</p>
+              <Link className="sg-link" href={href(`/packs/${pack.slug}`)} aria-describedby={`pack-${pack.slug}`}>{copy.packAction}</Link>
+            </div>
+            <PackWorkshop slug={pack.slug} locale={locale} />
+          </article>
+        ))}
+      </section>
+
+      <div className="sg-finale" data-tone="dark" data-stage>
+        <div className="sg-finale__rail" aria-hidden="true"><div className="sg-finale__backdrop">
+          <div className="sg-finale__statue"><Image src="/agent-hero/glass-cloth.webp" width={1000} height={1475} alt="" unoptimized /></div>
+        </div></div>
+        <section className="sg-install" aria-labelledby="install-title">
+          <div className="sg-install__intro">
             <h2 id="install-title">{copy.installTitle}</h2>
             <p>{copy.installText}</p>
-            <Link className="product-inline-link" href={href("/getting-started")}>{copy.installAction}<span aria-hidden="true">↗</span></Link>
+            <Link className="sg-link" href={href("/getting-started")}>{copy.installAction}</Link>
           </div>
-          <div className="product-install__detail">
-            <ol>{copy.installSteps.map((step, index) => <li key={step}><span>0{index + 1}</span><strong>{step}</strong><span aria-hidden="true">↗</span></li>)}</ol>
-            <div className="product-install__terminal">
-              <span className="product-install__terminal-top"><span>●&nbsp; ●&nbsp; ●</span><span>INSTALL / SKILL</span></span>
+          <div className="sg-install__detail">
+            <ol>{copy.installSteps.map((step) => <li key={step}>{step}</li>)}</ol>
+            <div className="sg-install__terminal">
               <p>{copy.installCommand}</p>
               <code><span aria-hidden="true">$ </span>./install.sh --skill craft-premium-motion</code>
-              <span className="product-install__terminal-done">✓&nbsp; craft-premium-motion</span>
             </div>
           </div>
-        </div>
-      </section>
-
-      <section className="product-packs" aria-labelledby="packs-title">
-        <div className="product-shell">
-          <header className="product-section-heading"><h2 id="packs-title">{copy.packsTitle}</h2></header>
-          <div className="product-packs__grid">
-            {featuredPacks.map((pack, index) => (
-              <article className="product-pack" data-pack-discipline={pack.slug} key={pack.slug} aria-labelledby={`pack-${pack.slug}`}>
-                <div className="product-pack__copy">
-                  <span className="product-pack__meta"><span aria-hidden="true">0{index + 1}</span><span>{pack.skills.length} skills</span></span>
-                  <h3 id={`pack-${pack.slug}`}>{pack.name}</h3>
-                  <p>{pack.summary}</p>
-                  <Link className="product-pack__action" href={href(`/packs/${pack.slug}`)} aria-describedby={`pack-${pack.slug}`}>
-                    {copy.packAction}<ProofArrow />
-                  </Link>
-                  <ul className="product-pack__methods" aria-label={locale === "pt-BR" ? "Skills do pack" : "Skills in this pack"}>
-                    {pack.skills.slice(0, 2).map((skill) => <li key={skill.slug}>{skill.displayName}</li>)}
-                  </ul>
-                </div>
-                <PackWorkshop slug={pack.slug} locale={locale} />
-              </article>
-            ))}
+        </section>
+        <section className="sg-close" aria-labelledby="close-title">
+          <h2 id="close-title">{copy.closingTitle}</h2>
+          <div className="sg-close__next">
+            <p>{copy.closingText}</p>
+            <div className="sg-close__actions">
+              <Link className="sg-button" href={href("/skills")}>{copy.discover}</Link>
+              <Link className="sg-link" href={href("/getting-started")}>{copy.install}</Link>
+              <a className="sg-link" href="https://github.com/jhonatan-oliveiradev/agent-skills" target="_blank" rel="noopener noreferrer">{copy.source}</a>
+            </div>
           </div>
-          <Link className="product-inline-link" href={href("/packs")}>{copy.allPacks}</Link>
-        </div>
-      </section>
-
-      <section className="product-close" aria-labelledby="close-title">
-        <ShapeArtwork className="studio-artwork studio-artwork--close" name="ribbon-soft" tone="olive" rotation={-16} shadow echo />
-        <div className="product-shell product-close__inner"><p className="product-eyebrow">{copy.closingLabel}</p><h2 id="close-title">{copy.closingTitle}</h2><p>{copy.closingText}</p><div className="product-actions"><HeroButton asChild shape="capsule" appearance="ink-sweep" className="studio-hero-button"><Link href={href("/skills")}>{copy.discover}</Link></HeroButton><Link className="product-text-link" href={href("/getting-started")}>{copy.install}<span aria-hidden="true">↗</span></Link><LivingLink className="studio-living-link" href="https://github.com/jhonatan-oliveiradev/agent-skills" target="_blank" rel="noopener noreferrer" treatment="underline-start" tone="olive">{copy.source}</LivingLink></div></div>
-      </section>
+        </section>
+      </div>
     </div>
   );
 }

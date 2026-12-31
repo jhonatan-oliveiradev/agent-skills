@@ -4,6 +4,10 @@ All notable changes to this skill library are documented here.
 
 ## [Unreleased]
 
+### Studio home
+
+- Rebuilt the Studio home as a continuous scroll narrative, "from stone to glass": the statue turns to glass, the camera passes through the blindfold into the brief, and the method, cases, skills, and installation follow as distinct scenes. Small screens, short windows, and reduced motion get a complete page without held scenes.
+
 ### Art direction for web interfaces
 
 - Added an independently written, framework-agnostic art-direction method to Frontend & Product, inspired by Taste Skill by Leon Lin. It diagnoses interchangeable visual patterns, chooses a product-specific direction, and critiques rendered screens. The current development catalog has 66 skills across 13 active packs.

@@ -1,7 +1,6 @@
 "use client";
 
 import gsap from "gsap";
-import Image from "next/image";
 import { useEffect, useId, useRef, useState } from "react";
 import type { Locale } from "@/lib/locales";
 
@@ -152,18 +151,12 @@ function AccessSpecimen({ copy }: { copy: PackCopy["security"] }) {
 
 export function PackWorkshop({ slug, locale }: Readonly<{ slug: string; locale: Locale }>) {
   const copy = workshop[locale];
-  const piece = slug === "frontend-product" ? "/agent-thesis/hand-cobalt.webp"
-    : slug === "motion" ? "/images/agent-skill-index/sphere.webp"
-    : "/images/agent-skill-index/column.webp";
   return (
     <figure className="pack-workshop">
       <div className="pack-workshop__specimen">
         {slug === "frontend-product" ? <FrontendSpecimen copy={copy.frontend} />
           : slug === "motion" ? <MotionSpecimen copy={copy.motion} />
           : <AccessSpecimen copy={copy.security} />}
-      </div>
-      <div className="pack-workshop__art" aria-hidden="true">
-        <Image src={piece} alt="" fill sizes="(max-width: 600px) 26vw, 240px" unoptimized />
       </div>
     </figure>
   );
