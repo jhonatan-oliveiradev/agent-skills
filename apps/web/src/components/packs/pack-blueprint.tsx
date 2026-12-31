@@ -14,6 +14,7 @@ import type { Locale } from "@/lib/locales";
 import type { Messages } from "@/lib/messages";
 import { getRemotePackInstallCommand } from "@/lib/remote-installer.mjs";
 import { PackCompositionMap } from "./pack-composition-map";
+import { hasPackEngraving, PackEngraving } from "./pack-engraving";
 
 interface PackInstallCommands {
   readonly bash: string;
@@ -107,7 +108,7 @@ export function PackBlueprint(props: Readonly<PackBlueprintProps>) {
       </Link>
 
       <header className="pack-blueprint__hero" data-pack-blueprint="hero">
-        <RouteArt figure="column" ground="black" />
+        {hasPackEngraving(pack.slug) ? <PackEngraving slug={pack.slug} placement="hero" /> : <RouteArt figure="column" ground="black" />}
         <div className="pack-blueprint__hero-copy">
           <p className="eyebrow">{systemLabel} / {status}</p>
           <h1>{pack.name}</h1>

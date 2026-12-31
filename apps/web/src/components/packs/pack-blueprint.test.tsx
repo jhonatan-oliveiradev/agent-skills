@@ -11,6 +11,18 @@ vi.mock("next/navigation", () => ({
 import PackDetailPage from "@/app/[locale]/packs/[slug]/page";
 
 describe("System Blueprint", () => {
+  it.each([
+    ["en", "social-content-studio"],
+    ["pt-BR", "social-content-studio"],
+    ["en", "cinematic-video-studio"],
+    ["pt-BR", "cinematic-video-studio"],
+  ] as const)("renders original pack art in %s for %s without changing install access", async (locale, slug) => {
+    const { container } = render(await PackDetailPage({ params: Promise.resolve({ locale, slug }) }));
+    expect(container.querySelector(`[data-pack-blueprint="hero"] [data-pack-art="${slug}"]`)).toBeInTheDocument();
+    expect(container.querySelectorAll(".pack-engraving__plate")).toHaveLength(3);
+    expect(container.querySelector(".studio-quick-install__trigger")).toBeInTheDocument();
+  });
+
   it("renders an active pack as an installable editorial blueprint", async () => {
     const { container } = render(
       await PackDetailPage({

@@ -1,6 +1,7 @@
 import type { Route } from "next";
 import Link from "next/link";
 import type { LocalizedPack } from "@/lib/catalog";
+import { PackEngraving } from "./pack-engraving";
 
 export interface PackDossierLabels {
   readonly active: string;
@@ -69,6 +70,8 @@ export function PackDossier({
             <span className="pack-dossier__pending">{labels.compositionPending}</span>
           )}
         </div>
+
+        <PackEngraving slug={pack.slug} placement="catalog" />
 
         <div className="pack-dossier__action">
           <span>{labels.explore}</span>

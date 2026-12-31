@@ -17,3 +17,7 @@ The footer: an imagined Athens at dusk, in 1-bit ordered dither.
 The kintsugi moon of the Tsukihara case.
 
 `python3 render.py <output dir>` writes `moon.webp`, `corona.webp`, `phases.webp`, and `shards.json`. Copy the pictures to `public/eclipse/` and the JSON to `src/components/home/eclipse/`. The fractures in the picture and the shard polygons come from the same Voronoi cells, so always replace all four files together.
+
+## Pack engravings -> apps/web/public/pack-engraving/
+
+See [Classical pack engravings](pack-engraving/README.md) for the original 3D scene generators, offline Blender and dithering pipeline.
