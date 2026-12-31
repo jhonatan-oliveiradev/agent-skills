@@ -19,7 +19,7 @@ export function PackEngraving({ slug, placement }: Readonly<{ slug: string; plac
             key={plate}
             className="pack-engraving__plate"
             data-depth={plate}
-            src={`/pack-engraving/${slug}/${plate}.svg`}
+            src={`/pack-engraving/${slug}/${plate}.png`}
             alt=""
             width={900}
             height={600}

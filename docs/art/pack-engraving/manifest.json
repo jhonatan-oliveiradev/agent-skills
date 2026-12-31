@@ -1,0 +1,12 @@
+{
+  "cinematic-video-studio": {
+    "back.png": "8c2c29e24942ce3c2fff99346e1f18c6f8f8d7bbbd6e8e8e64359212330a3c89",
+    "mid.png": "44e0187bda054a3e36736406a5d5ea31858b6e8a8da9d3a11d1cd53c42b46eca",
+    "front.png": "7667d68e3ebb50cc5d3ad9e104fbb1ba362f67164451001bacf21479180161fb"
+  },
+  "social-content-studio": {
+    "back.png": "0f8412190674a8cb9c77bf84f699b8489b3a945c16dfa53d444912b582b9027e",
+    "mid.png": "30d2b46c61b944871d44678a99ce2629bc316f2095929781bcb8fd77d3d5160b",
+    "front.png": "ae337708d81d59a56e8f779ac54ab522f7b0dd0726a71bd98fa565720999040d"
+  }
+}

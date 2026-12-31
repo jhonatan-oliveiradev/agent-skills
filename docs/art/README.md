@@ -18,6 +18,6 @@ The kintsugi moon of the Tsukihara case.
 
 `python3 render.py <output dir>` writes `moon.webp`, `corona.webp`, `phases.webp`, and `shards.json`. Copy the pictures to `public/eclipse/` and the JSON to `src/components/home/eclipse/`. The fractures in the picture and the shard polygons come from the same Voronoi cells, so always replace all four files together.
 
-## `pack-engraving/` -> `apps/web/public/pack-engraving/`
+## Pack engravings -> apps/web/public/pack-engraving/
 
-Two original code-drawn editorial engravings: a printing atelier and an optical theatre. Each scene uses three transparent 900 x 600 SVG depth plates with ordered dither and hand-built perspective geometry. Rebuild with `node docs/art/pack-engraving/export.mjs` (Node only). The generated SVGs are static and self-contained; the website adds only CSS hover, no live 3D or continuous animation. The Node test checks reproducibility, asset size and active-content exclusions.
+See [Classical pack engravings](pack-engraving/README.md) for the original 3D scene generators, offline Blender and dithering pipeline.
