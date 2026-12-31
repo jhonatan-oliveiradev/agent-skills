@@ -1,0 +1,73 @@
+{
+  "$schema": "../schemas/skill.schema.json",
+  "slug": "implementing-programmatic-video",
+  "category": "cinematic-video-studio",
+  "packs": [
+    "cinematic-video-studio"
+  ],
+  "maturity": "beta",
+  "difficulty": "advanced",
+  "featured": false,
+  "compatibility": {
+    "surfaces": [
+      "chatgpt",
+      "codex"
+    ],
+    "operatingSystems": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "installModes": [
+      "plugin",
+      "filesystem"
+    ]
+  },
+  "tags": [
+    "video",
+    "remotion",
+    "hyperframes",
+    "timeline",
+    "rendering"
+  ],
+  "dependencies": [],
+  "relatedSkills": [
+    "storyboarding-cinematic-videos",
+    "producing-video-assets",
+    "reviewing-video-deliverables",
+    "orchestrating-cinematic-web-motion",
+    "brag-slim"
+  ],
+  "version": "1.1.0",
+  "updatedAt": "2026-12-31",
+  "locales": {
+    "en": {
+      "displayName": "Implementing Programmatic Video",
+      "summary": "Build frame-addressable cinematic compositions with explicit timing, asset management and reproducible renders.",
+      "primaryBenefit": "An editable video pipeline with predictable timing, repeatable previews and honest rendering evidence.",
+      "whenToUse": "Use when turning an approved timed storyboard and available assets into a deterministic rendered video using code, a timeline renderer, or a reproducible composition pipeline such as Remotion or HyperFrames.",
+      "whenNotToUse": "Do not use for interactive website motion, primary script writing, obtaining asset rights, or publishing a master.",
+      "useCases": [
+        "Render a 9-second motion-comic teaser with deterministic animation.",
+        "Create several editorial aspect-ratio outputs from a versioned timeline."
+      ],
+      "examplePrompts": [
+        "Implement this approved teaser in the existing renderer. Keep timestamps, safe areas and asset paths deterministic; show actual render evidence or explain the missing capability."
+      ]
+    },
+    "pt-BR": {
+      "displayName": "Implementação de Vídeo Programático",
+      "summary": "Crie composições cinematográficas endereçadas por quadro com timing, assets e renders reproduzíveis.",
+      "primaryBenefit": "Um pipeline editável com timing previsível, prévias repetíveis e evidência real de render.",
+      "whenToUse": "Use ao transformar storyboard cronometrado e assets disponíveis em vídeo renderizado determinístico com código ou timeline.",
+      "whenNotToUse": "Não use para motion interativo de sites, roteiro principal, licenciamento de assets ou publicação do master.",
+      "useCases": [
+        "Renderizar um teaser de HQ animada de nove segundos com animação determinística.",
+        "Criar saídas editoriais em diferentes proporções a partir de uma timeline versionada."
+      ],
+      "examplePrompts": [
+        "Implemente este teaser aprovado no renderizador existente. Mantenha timestamps, áreas seguras e assets determinísticos; mostre evidência do render real ou explique a capacidade ausente."
+      ]
+    }
+  }
+}

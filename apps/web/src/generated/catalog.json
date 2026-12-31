@@ -6,13 +6,14 @@
     "en",
     "pt-BR"
   ],
-  "sourceDigest": "69408b8de84a86e150a5453b2cac374b5dfa02db82e9f4dcdffd24c2261b72af",
+  "sourceDigest": "e9f6680fb61e12f61d92325a1954ae99185f8a397fb54636fd296106b68f0235",
   "filters": {
     "categories": [
       "application-security",
       "architecture-engineering",
       "backend-data",
       "brand-design",
+      "cinematic-video-studio",
       "codebase-intelligence",
       "delivery",
       "developer-career",
@@ -23,12 +24,14 @@
       "motion",
       "product-design",
       "quality-testing",
+      "social-content-studio",
       "writing-communication"
     ],
     "packs": [
       "application-security",
       "architecture-engineering",
       "backend-data",
+      "cinematic-video-studio",
       "codebase-intelligence",
       "design-brand",
       "developer-career",
@@ -38,6 +41,7 @@
       "motion",
       "project-showcase-launch",
       "quality-testing",
+      "social-content-studio",
       "writing-communication"
     ],
     "tags": [
@@ -49,6 +53,8 @@
       "agent-skills",
       "agents",
       "ai-writing",
+      "analytics",
+      "animation",
       "animation-lifecycle",
       "animation-performance",
       "animation-pipeline",
@@ -59,8 +65,10 @@
       "art-direction",
       "assessment",
       "asset-pipeline",
+      "asset-production",
       "attributed-mit",
       "audience",
+      "audio",
       "authentication",
       "authorization",
       "backfills",
@@ -73,13 +81,17 @@
       "briefing",
       "browser",
       "bugs",
+      "calendar",
       "calls-to-action",
       "capabilities",
+      "captions",
       "career",
+      "carousels",
       "case-study",
       "change-evidence",
       "change-impact",
       "character-art",
+      "characters",
       "clarity",
       "code-review",
       "codebase",
@@ -87,6 +99,7 @@
       "color",
       "combat-animation",
       "communication",
+      "community",
       "component-apis",
       "confidence",
       "constraints",
@@ -114,6 +127,8 @@
       "distribution",
       "documentation",
       "editing",
+      "editorial",
+      "educational-content",
       "end-to-end",
       "engineering",
       "entrypoints",
@@ -121,6 +136,7 @@
       "evidence",
       "execution-trace",
       "explain",
+      "export",
       "external-services",
       "figma",
       "fit",
@@ -137,6 +153,8 @@
       "gsap",
       "handoff",
       "humanization",
+      "hyperframes",
+      "illustration",
       "image-reconstruction",
       "implementation",
       "incremental-delivery",
@@ -155,7 +173,9 @@
       "launch-copy",
       "launch-readiness",
       "launch-video",
+      "layout",
       "learning",
+      "licensing",
       "linkedin",
       "logo",
       "macos",
@@ -168,9 +188,13 @@
       "migration",
       "migrations",
       "milestones",
+      "mixing",
       "motion-design",
       "motion-performance",
+      "music",
       "naming",
+      "narration",
+      "narrative",
       "nextjs",
       "nodejs",
       "observability",
@@ -188,6 +212,7 @@
       "positioning",
       "postgresql",
       "practice",
+      "previsualization",
       "pricing-pages",
       "procedural-3d",
       "product",
@@ -199,19 +224,24 @@
       "project-scaffolding",
       "projects",
       "provenance",
+      "publishing",
       "pull-requests",
+      "qa",
       "quality",
       "quality-attributes",
       "query-performance",
       "react",
       "readme",
       "redesign",
+      "reels",
       "refactoring",
       "regression",
       "regression-review",
       "regression-testing",
       "relational-design",
       "release-workflow",
+      "remotion",
+      "rendering",
       "responsive-design",
       "reusable-processes",
       "rewriting",
@@ -223,18 +253,26 @@
       "runtime-validation",
       "schema-evolution",
       "scope",
+      "script",
       "scroll-animation",
       "scrolltrigger",
       "security",
       "semantic-search",
+      "series",
       "service-boundaries",
       "sessions",
       "showcase",
       "small-batches",
+      "social-media",
+      "sound-design",
       "sprite-animation",
       "ssrf",
+      "stories",
+      "storyboard",
+      "storytelling",
       "strategy",
       "structure",
+      "style-frames",
       "supply-chain",
       "tailwind-css",
       "tdd",
@@ -244,6 +282,8 @@
       "testing-surfaces",
       "threat-modeling",
       "threejs",
+      "timeline",
+      "timing",
       "tone",
       "topology",
       "trademark",
@@ -256,6 +296,7 @@
       "validation",
       "vercel",
       "verification",
+      "video",
       "visual-audit",
       "visual-consistency",
       "visual-critique",
@@ -263,6 +304,7 @@
       "visual-fidelity",
       "visual-identity",
       "voice",
+      "voiceover",
       "vulnerabilities",
       "web",
       "web-motion",
@@ -306,10 +348,10 @@
     ]
   },
   "counts": {
-    "skills": 66,
+    "skills": 78,
     "packs": {
-      "total": 13,
-      "active": 13,
+      "total": 15,
+      "active": 15,
       "planned": 0
     },
     "categories": {
@@ -317,6 +359,7 @@
       "architecture-engineering": 4,
       "backend-data": 4,
       "brand-design": 5,
+      "cinematic-video-studio": 6,
       "codebase-intelligence": 5,
       "delivery": 3,
       "developer-career": 6,
@@ -327,21 +370,23 @@
       "motion": 5,
       "product-design": 4,
       "quality-testing": 4,
+      "social-content-studio": 6,
       "writing-communication": 5
     },
     "maturity": {
-      "beta": 48,
+      "beta": 60,
       "stable": 18
     },
     "difficulty": {
-      "advanced": 31,
+      "advanced": 33,
       "beginner": 4,
-      "intermediate": 31
+      "intermediate": 41
     },
     "activePackMembership": {
       "application-security": 4,
       "architecture-engineering": 4,
       "backend-data": 4,
+      "cinematic-video-studio": 6,
       "codebase-intelligence": 5,
       "design-brand": 5,
       "developer-career": 6,
@@ -351,6 +396,7 @@
       "motion": 5,
       "project-showcase-launch": 4,
       "quality-testing": 4,
+      "social-content-studio": 6,
       "writing-communication": 5
     }
   },
@@ -1964,6 +2010,78 @@
     },
     {
       "$schema": "../schemas/skill.schema.json",
+      "slug": "designing-social-formats",
+      "category": "social-content-studio",
+      "packs": [
+        "social-content-studio"
+      ],
+      "maturity": "beta",
+      "difficulty": "intermediate",
+      "featured": false,
+      "compatibility": {
+        "surfaces": [
+          "chatgpt",
+          "codex"
+        ],
+        "operatingSystems": [
+          "linux",
+          "macos",
+          "windows"
+        ],
+        "installModes": [
+          "plugin",
+          "filesystem"
+        ]
+      },
+      "tags": [
+        "carousels",
+        "stories",
+        "reels",
+        "layout",
+        "responsive-design"
+      ],
+      "dependencies": [],
+      "relatedSkills": [
+        "writing-social-narratives",
+        "directing-social-visuals",
+        "storyboarding-cinematic-videos",
+        "preparing-social-publication"
+      ],
+      "version": "1.1.0",
+      "updatedAt": "2026-12-31",
+      "locales": {
+        "en": {
+          "displayName": "Designing Social Formats",
+          "summary": "Adapts carousels, Stories, static posts and Reel plans to their native reading behaviors.",
+          "primaryBenefit": "Avoids crop-only reuse and preserves legibility, distinct composition and honest delivery status.",
+          "whenToUse": "Use for multi-slide layouts, Stories, short-video visual handoffs, single-image posts and cross-format adaptations.",
+          "whenNotToUse": "Do not use to render a complete film, schedule posts or redesign the brand.",
+          "useCases": [
+            "Convert an educational carousel into a distinct Story sequence",
+            "Design a vertical Reel storyboard handoff using a recurring visual identity"
+          ],
+          "examplePrompts": [
+            "Adapt this carousel to Stories and a Reel plan with different native structures, mobile safe zones, editable layouts or a clearly labeled handoff."
+          ]
+        },
+        "pt-BR": {
+          "displayName": "Design de Formatos para Redes Sociais",
+          "summary": "Adapta carrosséis, Stories, posts estáticos e planos de Reels aos seus modos naturais de leitura.",
+          "primaryBenefit": "Evita reaproveitamento por simples recorte, preservando legibilidade, composição distinta e situação real da entrega.",
+          "whenToUse": "Use para layouts de vários slides, Stories, handoffs visuais de vídeo, posts de imagem única e adaptações entre formatos.",
+          "whenNotToUse": "Não use para renderizar um filme completo, agendar publicações ou redesenhar a marca.",
+          "useCases": [
+            "Converter um carrossel educativo em sequência própria de Stories",
+            "Preparar storyboard vertical para Reel mantendo a identidade visual recorrente"
+          ],
+          "examplePrompts": [
+            "Adapte este carrossel para Stories e um plano de Reel com estruturas próprias de cada formato, áreas seguras no celular e layouts editáveis ou handoff claramente identificado."
+          ]
+        }
+      }
+    },
+    {
+      "$schema": "../schemas/skill.schema.json",
       "slug": "designing-software-boundaries",
       "category": "architecture-engineering",
       "packs": [
@@ -2175,6 +2293,77 @@
     },
     {
       "$schema": "../schemas/skill.schema.json",
+      "slug": "designing-video-sound",
+      "category": "cinematic-video-studio",
+      "packs": [
+        "cinematic-video-studio"
+      ],
+      "maturity": "beta",
+      "difficulty": "advanced",
+      "featured": false,
+      "compatibility": {
+        "surfaces": [
+          "chatgpt",
+          "codex"
+        ],
+        "operatingSystems": [
+          "linux",
+          "macos",
+          "windows"
+        ],
+        "installModes": [
+          "plugin",
+          "filesystem"
+        ]
+      },
+      "tags": [
+        "audio",
+        "sound-design",
+        "music",
+        "narration",
+        "mixing"
+      ],
+      "dependencies": [],
+      "relatedSkills": [
+        "scripting-cinematic-videos",
+        "storyboarding-cinematic-videos",
+        "reviewing-video-deliverables"
+      ],
+      "version": "1.1.0",
+      "updatedAt": "2026-12-31",
+      "locales": {
+        "en": {
+          "displayName": "Designing Video Sound",
+          "summary": "Plan and mix narration, music and effects against a timed cut with explicit rights and intelligibility checks.",
+          "primaryBenefit": "An intentional sound layer that supports the image and preserves clean, editable audio stems.",
+          "whenToUse": "Use when a video needs narration planning or synchronization, sound effects, ambience, original or properly licensed music, dialogue cleanup, separate stems, audio editing, or mix verification.",
+          "whenNotToUse": "Do not reproduce protected music or fetch protected music externally. Use user-provided or authorized local recordings, or create original material; do not claim a mix from a cue sheet alone.",
+          "useCases": [
+            "Design a restrained sound map for a short educational animation.",
+            "Mix supplied voiceover and permitted audio as separate editable stems."
+          ],
+          "examplePrompts": [
+            "Create a sound design for this 30-second approved cut. Keep music, voice and SFX separate, verify rights, and distinguish actual audio from a proposed cue sheet."
+          ]
+        },
+        "pt-BR": {
+          "displayName": "Sound Design e Mixagem de Vídeo",
+          "summary": "Planeje e mixe narração, música e efeitos em relação ao corte, com direitos e inteligibilidade verificados.",
+          "primaryBenefit": "Uma camada sonora intencional que apoia a imagem e preserva trilhas editáveis.",
+          "whenToUse": "Use quando um vídeo precisar de narração, sincronização, efeitos, ambiência, trilha original/licenciada ou verificação de mixagem.",
+          "whenNotToUse": "Não reproduza música protegida nem a busque em fontes externas. Use gravações fornecidas pelo usuário ou de biblioteca local autorizada, ou crie material original; não afirme que a mixagem está pronta só com uma lista de cues.",
+          "useCases": [
+            "Desenhar um mapa de som contido para uma animação educativa.",
+            "Mixar narração fornecida e áudio permitido em trilhas editáveis separadas."
+          ],
+          "examplePrompts": [
+            "Crie o sound design deste corte aprovado de 30 segundos. Separe música, voz e efeitos, verifique direitos e diferencie áudio real de proposta de cues."
+          ]
+        }
+      }
+    },
+    {
+      "$schema": "../schemas/skill.schema.json",
       "slug": "designing-visual-identities",
       "category": "brand-design",
       "packs": [
@@ -2241,6 +2430,78 @@
           ],
           "examplePrompts": [
             "Use designing-visual-identities para traduzir esta estratégia de marca aprovada em territórios visuais distintos e testar o sistema escolhido em pontos de contato reais, restrições de acessibilidade e condições de reprodução."
+          ]
+        }
+      }
+    },
+    {
+      "$schema": "../schemas/skill.schema.json",
+      "slug": "directing-social-visuals",
+      "category": "social-content-studio",
+      "packs": [
+        "social-content-studio"
+      ],
+      "maturity": "beta",
+      "difficulty": "intermediate",
+      "featured": false,
+      "compatibility": {
+        "surfaces": [
+          "chatgpt",
+          "codex"
+        ],
+        "operatingSystems": [
+          "linux",
+          "macos",
+          "windows"
+        ],
+        "installModes": [
+          "plugin",
+          "filesystem"
+        ]
+      },
+      "tags": [
+        "art-direction",
+        "illustration",
+        "visual-identity",
+        "characters",
+        "social-media"
+      ],
+      "dependencies": [],
+      "relatedSkills": [
+        "designing-social-formats",
+        "designing-visual-identities",
+        "building-brand-guidelines",
+        "producing-video-assets"
+      ],
+      "version": "1.1.0",
+      "updatedAt": "2026-12-31",
+      "locales": {
+        "en": {
+          "displayName": "Directing Social Visuals",
+          "summary": "Converts approved references into a distinct social visual language and art brief.",
+          "primaryBenefit": "Builds consistent characters and series identity while varying composition and avoiding fake visual proof.",
+          "whenToUse": "Use when setting art direction, refining illustrated social posts or creating style frames.",
+          "whenNotToUse": "Do not use to create a full brand identity, handle final video production or publish visual assets.",
+          "useCases": [
+            "Define coherent visual rules for a varied educational series",
+            "Create a reference sheet and art brief for an original recurring character"
+          ],
+          "examplePrompts": [
+            "Create two distinct style-frame briefs from the approved references, with an original character sheet, proof labels and a fallback if generation tools are unavailable."
+          ]
+        },
+        "pt-BR": {
+          "displayName": "Direção de Arte para Redes Sociais",
+          "summary": "Transforma referências aprovadas em linguagem visual distinta e briefing de arte para redes sociais.",
+          "primaryBenefit": "Mantém personagens e identidade da série consistentes com composições variadas e sem falsas provas visuais.",
+          "whenToUse": "Use ao definir direção de arte, refinar posts ilustrados ou criar style frames.",
+          "whenNotToUse": "Não use para criar uma identidade completa, produzir o vídeo final ou publicar peças.",
+          "useCases": [
+            "Definir regras visuais coerentes para uma série educativa variada",
+            "Preparar ficha de referência e briefing de arte para um personagem original recorrente"
+          ],
+          "examplePrompts": [
+            "Crie dois briefings de style frames distintos a partir das referências aprovadas, com ficha do personagem original, indicação de provas e alternativa quando a geração de imagens não estiver disponível."
           ]
         }
       }
@@ -2676,6 +2937,79 @@
           ],
           "examplePrompts": [
             "Use humanizing-generated-prose para deixar este rascunho menos formulaico preservando fatos, qualificações, citações, URLs, números, trechos entre aspas e texto protegido. Aproxime-se da amostra de voz apenas onde houver traços observáveis; não otimize para detectores nem invente detalhes pessoais."
+          ]
+        }
+      }
+    },
+    {
+      "$schema": "../schemas/skill.schema.json",
+      "slug": "implementing-programmatic-video",
+      "category": "cinematic-video-studio",
+      "packs": [
+        "cinematic-video-studio"
+      ],
+      "maturity": "beta",
+      "difficulty": "advanced",
+      "featured": false,
+      "compatibility": {
+        "surfaces": [
+          "chatgpt",
+          "codex"
+        ],
+        "operatingSystems": [
+          "linux",
+          "macos",
+          "windows"
+        ],
+        "installModes": [
+          "plugin",
+          "filesystem"
+        ]
+      },
+      "tags": [
+        "video",
+        "remotion",
+        "hyperframes",
+        "timeline",
+        "rendering"
+      ],
+      "dependencies": [],
+      "relatedSkills": [
+        "storyboarding-cinematic-videos",
+        "producing-video-assets",
+        "reviewing-video-deliverables",
+        "orchestrating-cinematic-web-motion",
+        "brag-slim"
+      ],
+      "version": "1.1.0",
+      "updatedAt": "2026-12-31",
+      "locales": {
+        "en": {
+          "displayName": "Implementing Programmatic Video",
+          "summary": "Build frame-addressable cinematic compositions with explicit timing, asset management and reproducible renders.",
+          "primaryBenefit": "An editable video pipeline with predictable timing, repeatable previews and honest rendering evidence.",
+          "whenToUse": "Use when turning an approved timed storyboard and available assets into a deterministic rendered video using code, a timeline renderer, or a reproducible composition pipeline such as Remotion or HyperFrames.",
+          "whenNotToUse": "Do not use for interactive website motion, primary script writing, obtaining asset rights, or publishing a master.",
+          "useCases": [
+            "Render a 9-second motion-comic teaser with deterministic animation.",
+            "Create several editorial aspect-ratio outputs from a versioned timeline."
+          ],
+          "examplePrompts": [
+            "Implement this approved teaser in the existing renderer. Keep timestamps, safe areas and asset paths deterministic; show actual render evidence or explain the missing capability."
+          ]
+        },
+        "pt-BR": {
+          "displayName": "Implementação de Vídeo Programático",
+          "summary": "Crie composições cinematográficas endereçadas por quadro com timing, assets e renders reproduzíveis.",
+          "primaryBenefit": "Um pipeline editável com timing previsível, prévias repetíveis e evidência real de render.",
+          "whenToUse": "Use ao transformar storyboard cronometrado e assets disponíveis em vídeo renderizado determinístico com código ou timeline.",
+          "whenNotToUse": "Não use para motion interativo de sites, roteiro principal, licenciamento de assets ou publicação do master.",
+          "useCases": [
+            "Renderizar um teaser de HQ animada de nove segundos com animação determinística.",
+            "Criar saídas editoriais em diferentes proporções a partir de uma timeline versionada."
+          ],
+          "examplePrompts": [
+            "Implemente este teaser aprovado no renderizador existente. Mantenha timestamps, áreas seguras e assets determinísticos; mostre evidência do render real ou explique a capacidade ausente."
           ]
         }
       }
@@ -3450,6 +3784,78 @@
     },
     {
       "$schema": "../schemas/skill.schema.json",
+      "slug": "planning-social-content-series",
+      "category": "social-content-studio",
+      "packs": [
+        "social-content-studio"
+      ],
+      "maturity": "beta",
+      "difficulty": "intermediate",
+      "featured": false,
+      "compatibility": {
+        "surfaces": [
+          "chatgpt",
+          "codex"
+        ],
+        "operatingSystems": [
+          "linux",
+          "macos",
+          "windows"
+        ],
+        "installModes": [
+          "plugin",
+          "filesystem"
+        ]
+      },
+      "tags": [
+        "content-strategy",
+        "editorial",
+        "social-media",
+        "series",
+        "calendar"
+      ],
+      "dependencies": [],
+      "relatedSkills": [
+        "writing-social-narratives",
+        "directing-social-visuals",
+        "preparing-social-publication",
+        "defining-brand-strategy"
+      ],
+      "version": "1.1.0",
+      "updatedAt": "2026-12-31",
+      "locales": {
+        "en": {
+          "displayName": "Planning Social Content Series",
+          "summary": "Turns a shared editorial theme into distinct audience-relevant episodes, formats and a realistic production calendar.",
+          "primaryBenefit": "Creates a recognizable series without repetitive arguments or invented evidence.",
+          "whenToUse": "Use when planning a content series, editorial pillars, multiple social posts or a campaign calendar.",
+          "whenNotToUse": "Do not use to write final captions, design a brand system, render videos or publish posts.",
+          "useCases": [
+            "Map a theme from culture or science to distinct professional insights",
+            "Build a reviewable content calendar with meaningful format variation"
+          ],
+          "examplePrompts": [
+            "Plan eight educational posts around uncertainty and engineering decisions, with distinct learning goals, proof status, formats and approval checkpoints."
+          ]
+        },
+        "pt-BR": {
+          "displayName": "Planejamento de Séries para Redes Sociais",
+          "summary": "Transforma um tema editorial em episódios distintos, formatos adequados e um calendário realista de produção.",
+          "primaryBenefit": "Cria séries reconhecíveis sem argumentos repetitivos ou evidências inventadas.",
+          "whenToUse": "Use ao planejar uma série, pilares editoriais, várias publicações ou um calendário de campanha.",
+          "whenNotToUse": "Não use para redigir legendas finais, definir uma identidade de marca, renderizar vídeos ou publicar.",
+          "useCases": [
+            "Relacionar um tema cultural ou científico a aprendizados profissionais distintos",
+            "Construir um calendário revisável com variação relevante de formato"
+          ],
+          "examplePrompts": [
+            "Planeje oito posts educativos sobre incerteza e decisões de engenharia, com objetivos de aprendizado distintos, situação das evidências, formatos e etapas de aprovação."
+          ]
+        }
+      }
+    },
+    {
+      "$schema": "../schemas/skill.schema.json",
       "slug": "planning-written-communication",
       "category": "writing-communication",
       "packs": [
@@ -3585,6 +3991,150 @@
           ],
           "examplePrompts": [
             "Use preparing-project-launch para conferir demo, instalação e promessas antes de anunciarmos esta versão."
+          ]
+        }
+      }
+    },
+    {
+      "$schema": "../schemas/skill.schema.json",
+      "slug": "preparing-social-publication",
+      "category": "social-content-studio",
+      "packs": [
+        "social-content-studio"
+      ],
+      "maturity": "beta",
+      "difficulty": "intermediate",
+      "featured": false,
+      "compatibility": {
+        "surfaces": [
+          "chatgpt",
+          "codex"
+        ],
+        "operatingSystems": [
+          "linux",
+          "macos",
+          "windows"
+        ],
+        "installModes": [
+          "plugin",
+          "filesystem"
+        ]
+      },
+      "tags": [
+        "publishing",
+        "qa",
+        "analytics",
+        "accessibility",
+        "social-media"
+      ],
+      "dependencies": [],
+      "relatedSkills": [
+        "planning-social-content-series",
+        "writing-social-captions",
+        "designing-social-formats",
+        "reviewing-video-deliverables"
+      ],
+      "version": "1.1.0",
+      "updatedAt": "2026-12-31",
+      "locales": {
+        "en": {
+          "displayName": "Preparing Social Publication",
+          "summary": "Uses version-specific editorial, accessibility, privacy and rights gates before social distribution.",
+          "primaryBenefit": "Prevents wrong-account or wrong-version publication and turns real performance signals into careful experiments.",
+          "whenToUse": "Use for social content QA, review packets, scheduling readiness, final channel handoff or analytics feedback.",
+          "whenNotToUse": "Do not use to bypass publication approval, manufacture analytics, render the source video or redesign the visual identity.",
+          "useCases": [
+            "Verify carousel files and caption before requesting publication approval",
+            "Review a post's real results and define one testable next experiment"
+          ],
+          "examplePrompts": [
+            "Review these final files for source accuracy, mobile readability, rights and privacy; return a manifest and explicit publication permission requirements without posting."
+          ]
+        },
+        "pt-BR": {
+          "displayName": "Preparação e Revisão de Publicações",
+          "summary": "Aplica etapas de verificação editorial, acessibilidade, privacidade e direitos por versão antes da distribuição.",
+          "primaryBenefit": "Evita publicar na conta ou versão errada e transforma sinais reais de desempenho em experimentos cuidadosos.",
+          "whenToUse": "Use para revisar conteúdo social, preparar materiais para aprovação, verificar prontidão de agendamento, elaborar handoff ou analisar feedback.",
+          "whenNotToUse": "Não use para contornar aprovação, fabricar métricas, renderizar o vídeo ou redesenhar a identidade visual.",
+          "useCases": [
+            "Verificar carrossel e legenda antes de solicitar autorização de publicação",
+            "Revisar resultados reais de um post e definir um próximo experimento testável"
+          ],
+          "examplePrompts": [
+            "Revise estes arquivos finais quanto à precisão das fontes, legibilidade no celular, direitos e privacidade; retorne um manifesto e os requisitos de autorização sem publicar."
+          ]
+        }
+      }
+    },
+    {
+      "$schema": "../schemas/skill.schema.json",
+      "slug": "producing-video-assets",
+      "category": "cinematic-video-studio",
+      "packs": [
+        "cinematic-video-studio"
+      ],
+      "maturity": "beta",
+      "difficulty": "intermediate",
+      "featured": false,
+      "compatibility": {
+        "surfaces": [
+          "chatgpt",
+          "codex"
+        ],
+        "operatingSystems": [
+          "linux",
+          "macos",
+          "windows"
+        ],
+        "installModes": [
+          "plugin",
+          "filesystem"
+        ]
+      },
+      "tags": [
+        "video",
+        "asset-production",
+        "art-direction",
+        "licensing",
+        "continuity"
+      ],
+      "dependencies": [],
+      "relatedSkills": [
+        "storyboarding-cinematic-videos",
+        "implementing-programmatic-video",
+        "directing-social-visuals",
+        "designing-visual-identities"
+      ],
+      "version": "1.1.0",
+      "updatedAt": "2026-12-31",
+      "locales": {
+        "en": {
+          "displayName": "Producing Video Assets",
+          "summary": "Acquire, create and organize authorized visual assets with continuity and traceable rights.",
+          "primaryBenefit": "Production receives usable, properly licensed assets instead of unverified placeholders or inaccessible links.",
+          "whenToUse": "Use when approved cinematic shot plans require actual footage, product captures, original illustrations, generated images or video, typography, graphical overlays, or asset preparation and provenance tracking.",
+          "whenNotToUse": "Do not use for narrative planning, music sourcing, timeline composition, or final render verification.",
+          "useCases": [
+            "Prepare authentic product captures and original motion-comic artwork.",
+            "Maintain the same original character across five independent shot assets."
+          ],
+          "examplePrompts": [
+            "Prepare the asset list for these approved shots. Inspect actual files and record origin, usage rights, visual continuity, dimensions, and gaps."
+          ]
+        },
+        "pt-BR": {
+          "displayName": "Produção de Assets para Vídeo",
+          "summary": "Adquira, crie e organize assets visuais autorizados com continuidade e direitos rastreáveis.",
+          "primaryBenefit": "A produção recebe assets utilizáveis e licenciados em vez de placeholders sem verificação ou links inacessíveis.",
+          "whenToUse": "Use quando planos de vídeo aprovados precisarem de gravações, capturas, artes originais, imagens geradas, tipografia ou overlays.",
+          "whenNotToUse": "Não use para planejamento narrativo, busca de música, composição da timeline ou verificação do render final.",
+          "useCases": [
+            "Preparar capturas autênticas de produto e artes originais de HQ animada.",
+            "Manter o mesmo personagem original em cinco assets de planos independentes."
+          ],
+          "examplePrompts": [
+            "Prepare a lista de assets destes planos aprovados. Inspecione os arquivos reais e registre origem, licença, continuidade, dimensões e pendências."
           ]
         }
       }
@@ -3957,6 +4507,79 @@
     },
     {
       "$schema": "../schemas/skill.schema.json",
+      "slug": "reviewing-video-deliverables",
+      "category": "cinematic-video-studio",
+      "packs": [
+        "cinematic-video-studio"
+      ],
+      "maturity": "beta",
+      "difficulty": "intermediate",
+      "featured": false,
+      "compatibility": {
+        "surfaces": [
+          "chatgpt",
+          "codex"
+        ],
+        "operatingSystems": [
+          "linux",
+          "macos",
+          "windows"
+        ],
+        "installModes": [
+          "plugin",
+          "filesystem"
+        ]
+      },
+      "tags": [
+        "video",
+        "qa",
+        "export",
+        "accessibility",
+        "delivery"
+      ],
+      "dependencies": [],
+      "relatedSkills": [
+        "implementing-programmatic-video",
+        "designing-video-sound",
+        "preparing-social-publication",
+        "testing-web-applications-end-to-end",
+        "preparing-project-launch"
+      ],
+      "version": "1.1.0",
+      "updatedAt": "2026-12-31",
+      "locales": {
+        "en": {
+          "displayName": "Reviewing Video Deliverables",
+          "summary": "Review actual rendered artifacts at intended delivery size and distinguish verified outputs from incomplete work.",
+          "primaryBenefit": "Catch unreadable frames, wrong variants, sync or rights defects before an explicitly authorized release.",
+          "whenToUse": "Use when a rendered video, teaser, variant, or master needs visual, technical, editorial, accessibility, audio, rights, privacy, export, or delivery acceptance checks against a brief.",
+          "whenNotToUse": "Do not use to substitute source-code inspection for video playback or to publish merely because a review passed.",
+          "useCases": [
+            "Inspect a vertical social video for clipped captions, claim evidence and audio sync.",
+            "Compare two exports and identify the exact version ready for human approval."
+          ],
+          "examplePrompts": [
+            "Review this rendered master against the approved brief and asset manifest. Inspect the actual file and timestamps, report what was checked, and do not publish it."
+          ]
+        },
+        "pt-BR": {
+          "displayName": "Revisão e Entrega de Vídeos",
+          "summary": "Revise arquivos renderizados no tamanho de entrega e diferencie saídas verificadas de trabalho incompleto.",
+          "primaryBenefit": "Detecte frames ilegíveis, variantes erradas, falhas de sincronização ou direitos antes de uma publicação autorizada.",
+          "whenToUse": "Use quando um teaser, variante ou master renderizado precisar de revisão visual, técnica, editorial, de direitos ou exportação.",
+          "whenNotToUse": "Não use para substituir a reprodução por inspeção do código-fonte ou publicar só porque uma revisão passou.",
+          "useCases": [
+            "Inspecionar vídeo social vertical quanto a legendas, evidências e sincronização.",
+            "Comparar duas exportações e identificar a versão exata pronta para revisão humana."
+          ],
+          "examplePrompts": [
+            "Revise este master renderizado segundo o briefing aprovado e o manifesto. Inspecione o arquivo real e timestamps, informe o que foi verificado e não publique."
+          ]
+        }
+      }
+    },
+    {
+      "$schema": "../schemas/skill.schema.json",
       "slug": "reviewing-web-security",
       "category": "application-security",
       "packs": [
@@ -4022,6 +4645,79 @@
           ],
           "examplePrompts": [
             "Use reviewing-web-security para revisar esta aplicação web autorizada, priorizar achados materiais e trazer evidência reproduzível com passos de verificação da correção."
+          ]
+        }
+      }
+    },
+    {
+      "$schema": "../schemas/skill.schema.json",
+      "slug": "scripting-cinematic-videos",
+      "category": "cinematic-video-studio",
+      "packs": [
+        "cinematic-video-studio"
+      ],
+      "maturity": "beta",
+      "difficulty": "intermediate",
+      "featured": false,
+      "compatibility": {
+        "surfaces": [
+          "chatgpt",
+          "codex"
+        ],
+        "operatingSystems": [
+          "linux",
+          "macos",
+          "windows"
+        ],
+        "installModes": [
+          "plugin",
+          "filesystem"
+        ]
+      },
+      "tags": [
+        "video",
+        "script",
+        "storytelling",
+        "voiceover",
+        "timing"
+      ],
+      "dependencies": [],
+      "relatedSkills": [
+        "storyboarding-cinematic-videos",
+        "planning-written-communication",
+        "writing-brand-voice-and-messaging",
+        "writing-social-narratives",
+        "preparing-project-launch"
+      ],
+      "version": "1.1.0",
+      "updatedAt": "2026-12-31",
+      "locales": {
+        "en": {
+          "displayName": "Scripting Cinematic Videos",
+          "summary": "Translate a message into an evidence-aware cinematic script with timed beats.",
+          "primaryBenefit": "A script that communicates one idea within its actual runtime without making unsupported claims.",
+          "whenToUse": "Use when turning a creative brief, verified product evidence, educational idea, or fictional concept into a timed video script with narrative beats, voiceover, on-screen copy, and a feasible duration.",
+          "whenNotToUse": "Do not use for final image generation, shot design, animation implementation, mixing, or publishing.",
+          "useCases": [
+            "Plan a short explainer from verified technical evidence.",
+            "Adapt a fictional educational story into a 45-second narration."
+          ],
+          "examplePrompts": [
+            "Write a 30-second script about a queue that retries failed jobs. Separate verified behavior from illustration, and reserve time for narration and reading."
+          ]
+        },
+        "pt-BR": {
+          "displayName": "Roteiros de Vídeos Cinematográficos",
+          "summary": "Transforme uma mensagem em roteiro cinematográfico com evidências e blocos cronometrados.",
+          "primaryBenefit": "Um roteiro que comunica uma ideia no tempo disponível sem promessas sem fundamento.",
+          "whenToUse": "Use ao converter um briefing, evidência de produto, ideia educativa ou conceito ficcional em roteiro cronometrado.",
+          "whenNotToUse": "Não use para gerar imagens finais, desenhar planos, implementar animação, mixar ou publicar.",
+          "useCases": [
+            "Planejar um explicativo curto com evidências técnicas verificadas.",
+            "Adaptar uma história educativa ficcional à narração de 45 segundos."
+          ],
+          "examplePrompts": [
+            "Crie um roteiro de 30 segundos sobre uma fila que repete tarefas com falha. Separe comportamento verificado de ilustração e reserve tempo de narração e leitura."
           ]
         }
       }
@@ -4172,6 +4868,78 @@
           ],
           "examplePrompts": [
             "Use shipping-github-vercel-changes para preparar esta mudança do repositório para revisão conforme a política atual de branches."
+          ]
+        }
+      }
+    },
+    {
+      "$schema": "../schemas/skill.schema.json",
+      "slug": "storyboarding-cinematic-videos",
+      "category": "cinematic-video-studio",
+      "packs": [
+        "cinematic-video-studio"
+      ],
+      "maturity": "beta",
+      "difficulty": "intermediate",
+      "featured": false,
+      "compatibility": {
+        "surfaces": [
+          "chatgpt",
+          "codex"
+        ],
+        "operatingSystems": [
+          "linux",
+          "macos",
+          "windows"
+        ],
+        "installModes": [
+          "plugin",
+          "filesystem"
+        ]
+      },
+      "tags": [
+        "storyboard",
+        "style-frames",
+        "animation",
+        "previsualization",
+        "video"
+      ],
+      "dependencies": [],
+      "relatedSkills": [
+        "scripting-cinematic-videos",
+        "producing-video-assets",
+        "implementing-programmatic-video",
+        "directing-social-visuals"
+      ],
+      "version": "1.1.0",
+      "updatedAt": "2026-12-31",
+      "locales": {
+        "en": {
+          "displayName": "Storyboarding Cinematic Videos",
+          "summary": "Convert timed narrative beats into distinct, readable shots and a low-cost approval teaser.",
+          "primaryBenefit": "Validate visual direction and pacing before investing in the full master.",
+          "whenToUse": "Use when a timed video script needs shot design, a visual language, style frames, animatic, storyboard, or a short approval teaser before producing a complete video.",
+          "whenNotToUse": "Do not use to write the primary script, generate final media, implement a renderer, or bless an unreviewed master.",
+          "useCases": [
+            "Design an approval teaser for an educational motion comic.",
+            "Resolve a product demo’s portrait composition without cropping its key UI."
+          ],
+          "examplePrompts": [
+            "Develop a shot board, two style frames and a proposed eight-second teaser for this approved script; stop before the master."
+          ]
+        },
+        "pt-BR": {
+          "displayName": "Storyboard de Vídeos Cinematográficos",
+          "summary": "Converta blocos narrativos em planos legíveis e uma prévia curta para aprovação.",
+          "primaryBenefit": "Valide direção visual e ritmo antes de investir no vídeo completo.",
+          "whenToUse": "Use quando um roteiro cronometrado precisar de storyboard, direção de planos, style frames, animatic ou teaser.",
+          "whenNotToUse": "Não use para redigir o roteiro principal, gerar mídia final, implementar renderizador ou aprovar um master sem revisão.",
+          "useCases": [
+            "Desenhar um teaser para aprovação de uma HQ educativa animada.",
+            "Resolver a composição vertical de uma demo sem cortar a interface principal."
+          ],
+          "examplePrompts": [
+            "Desenvolva storyboard, dois style frames e uma proposta de teaser de oito segundos para este roteiro aprovado; pare antes do master."
           ]
         }
       }
@@ -5021,6 +5789,150 @@
           ]
         }
       }
+    },
+    {
+      "$schema": "../schemas/skill.schema.json",
+      "slug": "writing-social-captions",
+      "category": "social-content-studio",
+      "packs": [
+        "social-content-studio"
+      ],
+      "maturity": "beta",
+      "difficulty": "intermediate",
+      "featured": false,
+      "compatibility": {
+        "surfaces": [
+          "chatgpt",
+          "codex"
+        ],
+        "operatingSystems": [
+          "linux",
+          "macos",
+          "windows"
+        ],
+        "installModes": [
+          "plugin",
+          "filesystem"
+        ]
+      },
+      "tags": [
+        "copywriting",
+        "captions",
+        "accessibility",
+        "social-media",
+        "community"
+      ],
+      "dependencies": [],
+      "relatedSkills": [
+        "writing-social-narratives",
+        "writing-brand-voice-and-messaging",
+        "editing-for-clarity-and-tone",
+        "writing-conversion-copy"
+      ],
+      "version": "1.1.0",
+      "updatedAt": "2026-12-31",
+      "locales": {
+        "en": {
+          "displayName": "Writing Social Captions",
+          "summary": "Creates specific, voice-aware social captions and meaningful alternative text that complement an asset.",
+          "primaryBenefit": "Adds context and useful actions without restating every slide or inventing authority.",
+          "whenToUse": "Use when captioning an existing concept, carousel, Story, image or short video for a social channel.",
+          "whenNotToUse": "Do not use to create the entire narrative, define brand strategy, write sales offers, transcribe video or publish.",
+          "useCases": [
+            "Write a concise caption that extends an educational carousel",
+            "Adapt one social caption to two channels and prepare alt text"
+          ],
+          "examplePrompts": [
+            "Write the caption and proposed alternative text for this approved educational carousel; flag unsupported claims and avoid repeating slides."
+          ]
+        },
+        "pt-BR": {
+          "displayName": "Redação de Legendas para Redes Sociais",
+          "summary": "Cria legendas específicas, fiéis à voz e com texto alternativo significativo que complementa a peça.",
+          "primaryBenefit": "Acrescenta contexto e ações úteis sem repetir todos os slides ou inventar autoridade.",
+          "whenToUse": "Use ao legendar um conceito, carrossel, Story, imagem ou vídeo curto já definido.",
+          "whenNotToUse": "Não use para criar toda a narrativa, definir estratégia de marca, escrever ofertas de venda, transcrever vídeo ou publicar.",
+          "useCases": [
+            "Escrever uma legenda breve que amplie um carrossel educativo",
+            "Adaptar a legenda para dois canais e preparar texto alternativo"
+          ],
+          "examplePrompts": [
+            "Escreva a legenda e o texto alternativo proposto para este carrossel educativo aprovado; sinalize afirmações sem fonte e evite repetir os slides."
+          ]
+        }
+      }
+    },
+    {
+      "$schema": "../schemas/skill.schema.json",
+      "slug": "writing-social-narratives",
+      "category": "social-content-studio",
+      "packs": [
+        "social-content-studio"
+      ],
+      "maturity": "beta",
+      "difficulty": "intermediate",
+      "featured": false,
+      "compatibility": {
+        "surfaces": [
+          "chatgpt",
+          "codex"
+        ],
+        "operatingSystems": [
+          "linux",
+          "macos",
+          "windows"
+        ],
+        "installModes": [
+          "plugin",
+          "filesystem"
+        ]
+      },
+      "tags": [
+        "storytelling",
+        "educational-content",
+        "narrative",
+        "social-media",
+        "editorial"
+      ],
+      "dependencies": [],
+      "relatedSkills": [
+        "planning-social-content-series",
+        "writing-social-captions",
+        "designing-social-formats",
+        "scripting-cinematic-videos"
+      ],
+      "version": "1.1.0",
+      "updatedAt": "2026-12-31",
+      "locales": {
+        "en": {
+          "displayName": "Writing Social Narratives",
+          "summary": "Builds a credible narrative progression for educational or story-driven social content.",
+          "primaryBenefit": "Connects interesting premises and visual metaphors to substantive, defensible takeaways.",
+          "whenToUse": "Use for social storytelling, post arguments, comic narratives and beat maps.",
+          "whenNotToUse": "Do not use for durable brand voice, captions alone, final audiovisual timing or a rendered film.",
+          "useCases": [
+            "Turn a science analogy into a nuanced product-engineering story",
+            "Write a panel-by-panel fictional scenario distinct from a real case study"
+          ],
+          "examplePrompts": [
+            "Turn a fictional maintenance scenario into five narrative beats, separating invention from fact and ending on a concrete design decision."
+          ]
+        },
+        "pt-BR": {
+          "displayName": "Narrativas para Redes Sociais",
+          "summary": "Constrói uma progressão narrativa defensável para conteúdo social educativo ou baseado em histórias.",
+          "primaryBenefit": "Conecta premissas e metáforas visuais interessantes a conclusões úteis e fundamentadas.",
+          "whenToUse": "Use para storytelling social, argumentos de posts, narrativas em quadrinhos e mapas de progressão.",
+          "whenNotToUse": "Não use para voz duradoura da marca, legenda isolada, temporização audiovisual final ou filme renderizado.",
+          "useCases": [
+            "Transformar uma analogia científica em uma história de engenharia de produto",
+            "Escrever um cenário fictício quadro a quadro sem confundi-lo com estudo de caso real"
+          ],
+          "examplePrompts": [
+            "Transforme um cenário fictício de manutenção em cinco etapas narrativas, separando invenção de fato e terminando com uma decisão concreta de design."
+          ]
+        }
+      }
     }
   ],
   "packs": [
@@ -5281,6 +6193,123 @@
             "pt-BR": "Diagnostica caminhos de acesso PostgreSQL lentos ou incertos a partir de entradas representativas e evidências do plano de execução antes de alterar índices."
           },
           "difficulty": "advanced",
+          "maturity": "beta"
+        }
+      ]
+    },
+    {
+      "slug": "cinematic-video-studio",
+      "status": "active",
+      "featured": false,
+      "color": "violet",
+      "version": "1.1.0",
+      "locales": {
+        "en": {
+          "name": "Cinematic Video Studio",
+          "summary": "Evidence-led storytelling, cinematic previsualization, asset preparation, reproducible video composition, sound design and final review.",
+          "description": "A modular video production workflow that separates creative decisions from physical assets, rendering, audio and output evidence. Pick the stages you actually need, preserve the editable source, and validate a representative short teaser before producing the full master.",
+          "outcomes": [
+            "Write clear narratives and storyboard a distinct visual direction before expensive production.",
+            "Build reproducible video timelines with authorized visual and audio assets, explicit timing and accessible captions.",
+            "Verify actual delivery artifacts and review exact versions without conflating approval with publication."
+          ]
+        },
+        "pt-BR": {
+          "name": "Estúdio de Vídeo Cinematográfico",
+          "summary": "Storytelling com evidências, pré-visualização cinematográfica, preparação de assets, composição reproduzível, sound design e revisão final.",
+          "description": "Um fluxo modular de produção audiovisual que separa decisões criativas de assets reais, renderização, áudio e evidências da entrega. Escolha apenas as etapas necessárias, preserve a fonte editável e valide um teaser curto representativo antes de produzir o master.",
+          "outcomes": [
+            "Escrever narrativas claras e definir uma direção visual distinta antes de investir na produção.",
+            "Construir timelines reproduzíveis com assets visuais e sonoros autorizados, timing explícito e legendas acessíveis.",
+            "Verificar os arquivos reais de entrega e revisar versões exatas sem confundir aprovação com publicação."
+          ]
+        }
+      },
+      "skillSlugs": [
+        "scripting-cinematic-videos",
+        "storyboarding-cinematic-videos",
+        "producing-video-assets",
+        "implementing-programmatic-video",
+        "designing-video-sound",
+        "reviewing-video-deliverables"
+      ],
+      "skills": [
+        {
+          "slug": "scripting-cinematic-videos",
+          "displayName": {
+            "en": "Scripting Cinematic Videos",
+            "pt-BR": "Roteiros de Vídeos Cinematográficos"
+          },
+          "summary": {
+            "en": "Translate a message into an evidence-aware cinematic script with timed beats.",
+            "pt-BR": "Transforme uma mensagem em roteiro cinematográfico com evidências e blocos cronometrados."
+          },
+          "difficulty": "intermediate",
+          "maturity": "beta"
+        },
+        {
+          "slug": "storyboarding-cinematic-videos",
+          "displayName": {
+            "en": "Storyboarding Cinematic Videos",
+            "pt-BR": "Storyboard de Vídeos Cinematográficos"
+          },
+          "summary": {
+            "en": "Convert timed narrative beats into distinct, readable shots and a low-cost approval teaser.",
+            "pt-BR": "Converta blocos narrativos em planos legíveis e uma prévia curta para aprovação."
+          },
+          "difficulty": "intermediate",
+          "maturity": "beta"
+        },
+        {
+          "slug": "producing-video-assets",
+          "displayName": {
+            "en": "Producing Video Assets",
+            "pt-BR": "Produção de Assets para Vídeo"
+          },
+          "summary": {
+            "en": "Acquire, create and organize authorized visual assets with continuity and traceable rights.",
+            "pt-BR": "Adquira, crie e organize assets visuais autorizados com continuidade e direitos rastreáveis."
+          },
+          "difficulty": "intermediate",
+          "maturity": "beta"
+        },
+        {
+          "slug": "implementing-programmatic-video",
+          "displayName": {
+            "en": "Implementing Programmatic Video",
+            "pt-BR": "Implementação de Vídeo Programático"
+          },
+          "summary": {
+            "en": "Build frame-addressable cinematic compositions with explicit timing, asset management and reproducible renders.",
+            "pt-BR": "Crie composições cinematográficas endereçadas por quadro com timing, assets e renders reproduzíveis."
+          },
+          "difficulty": "advanced",
+          "maturity": "beta"
+        },
+        {
+          "slug": "designing-video-sound",
+          "displayName": {
+            "en": "Designing Video Sound",
+            "pt-BR": "Sound Design e Mixagem de Vídeo"
+          },
+          "summary": {
+            "en": "Plan and mix narration, music and effects against a timed cut with explicit rights and intelligibility checks.",
+            "pt-BR": "Planeje e mixe narração, música e efeitos em relação ao corte, com direitos e inteligibilidade verificados."
+          },
+          "difficulty": "advanced",
+          "maturity": "beta"
+        },
+        {
+          "slug": "reviewing-video-deliverables",
+          "displayName": {
+            "en": "Reviewing Video Deliverables",
+            "pt-BR": "Revisão e Entrega de Vídeos"
+          },
+          "summary": {
+            "en": "Review actual rendered artifacts at intended delivery size and distinguish verified outputs from incomplete work.",
+            "pt-BR": "Revise arquivos renderizados no tamanho de entrega e diferencie saídas verificadas de trabalho incompleto."
+          },
+          "difficulty": "intermediate",
           "maturity": "beta"
         }
       ]
@@ -6234,6 +7263,123 @@
           "summary": {
             "en": "Turns a reproduced defect into a deterministic automated guard that fails before the fix and protects the violated behavior afterward.",
             "pt-BR": "Transforma um defeito reproduzido em uma proteção automatizada determinística que falha antes da correção e preserva o comportamento violado depois dela."
+          },
+          "difficulty": "intermediate",
+          "maturity": "beta"
+        }
+      ]
+    },
+    {
+      "slug": "social-content-studio",
+      "status": "active",
+      "featured": false,
+      "color": "rose",
+      "version": "1.1.0",
+      "locales": {
+        "en": {
+          "name": "Social Content Studio",
+          "summary": "Editorial series, original narratives, social captions, visual direction, native-format design and evidence-led publication readiness.",
+          "description": "A modular workflow for making distinctive social content from real subject expertise, approved visual references and channel-specific design. It separates planning, narrative and art direction from production and external publication.",
+          "outcomes": [
+            "Develop an editorial series with distinct learning goals and reusable creative direction",
+            "Create substantive social narratives, complementary captions and format-specific compositions without inventing proof",
+            "Review actual assets for legibility, rights, privacy and version-specific approval, and learn from authorized performance data"
+          ]
+        },
+        "pt-BR": {
+          "name": "Estúdio de Conteúdo Social",
+          "summary": "Séries editoriais, narrativas originais, legendas, direção de arte, design por formato e preparação editorial baseada em evidências.",
+          "description": "Um fluxo modular para criar conteúdo social distinto a partir de conhecimentos reais, referências visuais aprovadas e design específico de cada canal. Separa planejamento, narrativa e direção de arte da produção e da publicação externa.",
+          "outcomes": [
+            "Desenvolver uma série editorial com objetivos de aprendizado distintos e direção criativa reutilizável",
+            "Criar narrativas sólidas, legendas complementares e composições próprias por formato sem inventar evidências",
+            "Revisar peças reais em legibilidade, direitos, privacidade e aprovação por versão, aprendendo com dados autorizados de desempenho"
+          ]
+        }
+      },
+      "skillSlugs": [
+        "planning-social-content-series",
+        "writing-social-narratives",
+        "writing-social-captions",
+        "directing-social-visuals",
+        "designing-social-formats",
+        "preparing-social-publication"
+      ],
+      "skills": [
+        {
+          "slug": "planning-social-content-series",
+          "displayName": {
+            "en": "Planning Social Content Series",
+            "pt-BR": "Planejamento de Séries para Redes Sociais"
+          },
+          "summary": {
+            "en": "Turns a shared editorial theme into distinct audience-relevant episodes, formats and a realistic production calendar.",
+            "pt-BR": "Transforma um tema editorial em episódios distintos, formatos adequados e um calendário realista de produção."
+          },
+          "difficulty": "intermediate",
+          "maturity": "beta"
+        },
+        {
+          "slug": "writing-social-narratives",
+          "displayName": {
+            "en": "Writing Social Narratives",
+            "pt-BR": "Narrativas para Redes Sociais"
+          },
+          "summary": {
+            "en": "Builds a credible narrative progression for educational or story-driven social content.",
+            "pt-BR": "Constrói uma progressão narrativa defensável para conteúdo social educativo ou baseado em histórias."
+          },
+          "difficulty": "intermediate",
+          "maturity": "beta"
+        },
+        {
+          "slug": "writing-social-captions",
+          "displayName": {
+            "en": "Writing Social Captions",
+            "pt-BR": "Redação de Legendas para Redes Sociais"
+          },
+          "summary": {
+            "en": "Creates specific, voice-aware social captions and meaningful alternative text that complement an asset.",
+            "pt-BR": "Cria legendas específicas, fiéis à voz e com texto alternativo significativo que complementa a peça."
+          },
+          "difficulty": "intermediate",
+          "maturity": "beta"
+        },
+        {
+          "slug": "directing-social-visuals",
+          "displayName": {
+            "en": "Directing Social Visuals",
+            "pt-BR": "Direção de Arte para Redes Sociais"
+          },
+          "summary": {
+            "en": "Converts approved references into a distinct social visual language and art brief.",
+            "pt-BR": "Transforma referências aprovadas em linguagem visual distinta e briefing de arte para redes sociais."
+          },
+          "difficulty": "intermediate",
+          "maturity": "beta"
+        },
+        {
+          "slug": "designing-social-formats",
+          "displayName": {
+            "en": "Designing Social Formats",
+            "pt-BR": "Design de Formatos para Redes Sociais"
+          },
+          "summary": {
+            "en": "Adapts carousels, Stories, static posts and Reel plans to their native reading behaviors.",
+            "pt-BR": "Adapta carrosséis, Stories, posts estáticos e planos de Reels aos seus modos naturais de leitura."
+          },
+          "difficulty": "intermediate",
+          "maturity": "beta"
+        },
+        {
+          "slug": "preparing-social-publication",
+          "displayName": {
+            "en": "Preparing Social Publication",
+            "pt-BR": "Preparação e Revisão de Publicações"
+          },
+          "summary": {
+            "en": "Uses version-specific editorial, accessibility, privacy and rights gates before social distribution.",
+            "pt-BR": "Aplica etapas de verificação editorial, acessibilidade, privacidade e direitos por versão antes da distribuição."
           },
           "difficulty": "intermediate",
           "maturity": "beta"

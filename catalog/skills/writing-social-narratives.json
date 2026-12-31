@@ -1,0 +1,72 @@
+{
+  "$schema": "../schemas/skill.schema.json",
+  "slug": "writing-social-narratives",
+  "category": "social-content-studio",
+  "packs": [
+    "social-content-studio"
+  ],
+  "maturity": "beta",
+  "difficulty": "intermediate",
+  "featured": false,
+  "compatibility": {
+    "surfaces": [
+      "chatgpt",
+      "codex"
+    ],
+    "operatingSystems": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "installModes": [
+      "plugin",
+      "filesystem"
+    ]
+  },
+  "tags": [
+    "storytelling",
+    "educational-content",
+    "narrative",
+    "social-media",
+    "editorial"
+  ],
+  "dependencies": [],
+  "relatedSkills": [
+    "planning-social-content-series",
+    "writing-social-captions",
+    "designing-social-formats",
+    "scripting-cinematic-videos"
+  ],
+  "version": "1.1.0",
+  "updatedAt": "2026-12-31",
+  "locales": {
+    "en": {
+      "displayName": "Writing Social Narratives",
+      "summary": "Builds a credible narrative progression for educational or story-driven social content.",
+      "primaryBenefit": "Connects interesting premises and visual metaphors to substantive, defensible takeaways.",
+      "whenToUse": "Use for social storytelling, post arguments, comic narratives and beat maps.",
+      "whenNotToUse": "Do not use for durable brand voice, captions alone, final audiovisual timing or a rendered film.",
+      "useCases": [
+        "Turn a science analogy into a nuanced product-engineering story",
+        "Write a panel-by-panel fictional scenario distinct from a real case study"
+      ],
+      "examplePrompts": [
+        "Turn a fictional maintenance scenario into five narrative beats, separating invention from fact and ending on a concrete design decision."
+      ]
+    },
+    "pt-BR": {
+      "displayName": "Narrativas para Redes Sociais",
+      "summary": "Constrói uma progressão narrativa defensável para conteúdo social educativo ou baseado em histórias.",
+      "primaryBenefit": "Conecta premissas e metáforas visuais interessantes a conclusões úteis e fundamentadas.",
+      "whenToUse": "Use para storytelling social, argumentos de posts, narrativas em quadrinhos e mapas de progressão.",
+      "whenNotToUse": "Não use para voz duradoura da marca, legenda isolada, temporização audiovisual final ou filme renderizado.",
+      "useCases": [
+        "Transformar uma analogia científica em uma história de engenharia de produto",
+        "Escrever um cenário fictício quadro a quadro sem confundi-lo com estudo de caso real"
+      ],
+      "examplePrompts": [
+        "Transforme um cenário fictício de manutenção em cinco etapas narrativas, separando invenção de fato e terminando com uma decisão concreta de design."
+      ]
+    }
+  }
+}

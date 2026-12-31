@@ -1,0 +1,38 @@
+{
+  "$schema": "../schemas/pack.schema.json",
+  "slug": "cinematic-video-studio",
+  "status": "active",
+  "featured": false,
+  "color": "violet",
+  "version": "1.1.0",
+  "skills": [
+    "scripting-cinematic-videos",
+    "storyboarding-cinematic-videos",
+    "producing-video-assets",
+    "implementing-programmatic-video",
+    "designing-video-sound",
+    "reviewing-video-deliverables"
+  ],
+  "locales": {
+    "en": {
+      "name": "Cinematic Video Studio",
+      "summary": "Evidence-led storytelling, cinematic previsualization, asset preparation, reproducible video composition, sound design and final review.",
+      "description": "A modular video production workflow that separates creative decisions from physical assets, rendering, audio and output evidence. Pick the stages you actually need, preserve the editable source, and validate a representative short teaser before producing the full master.",
+      "outcomes": [
+        "Write clear narratives and storyboard a distinct visual direction before expensive production.",
+        "Build reproducible video timelines with authorized visual and audio assets, explicit timing and accessible captions.",
+        "Verify actual delivery artifacts and review exact versions without conflating approval with publication."
+      ]
+    },
+    "pt-BR": {
+      "name": "Estúdio de Vídeo Cinematográfico",
+      "summary": "Storytelling com evidências, pré-visualização cinematográfica, preparação de assets, composição reproduzível, sound design e revisão final.",
+      "description": "Um fluxo modular de produção audiovisual que separa decisões criativas de assets reais, renderização, áudio e evidências da entrega. Escolha apenas as etapas necessárias, preserve a fonte editável e valide um teaser curto representativo antes de produzir o master.",
+      "outcomes": [
+        "Escrever narrativas claras e definir uma direção visual distinta antes de investir na produção.",
+        "Construir timelines reproduzíveis com assets visuais e sonoros autorizados, timing explícito e legendas acessíveis.",
+        "Verificar os arquivos reais de entrega e revisar versões exatas sem confundir aprovação com publicação."
+      ]
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "$schema": "../schemas/skill.schema.json",
+  "slug": "directing-social-visuals",
+  "category": "social-content-studio",
+  "packs": [
+    "social-content-studio"
+  ],
+  "maturity": "beta",
+  "difficulty": "intermediate",
+  "featured": false,
+  "compatibility": {
+    "surfaces": [
+      "chatgpt",
+      "codex"
+    ],
+    "operatingSystems": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "installModes": [
+      "plugin",
+      "filesystem"
+    ]
+  },
+  "tags": [
+    "art-direction",
+    "illustration",
+    "visual-identity",
+    "characters",
+    "social-media"
+  ],
+  "dependencies": [],
+  "relatedSkills": [
+    "designing-social-formats",
+    "designing-visual-identities",
+    "building-brand-guidelines",
+    "producing-video-assets"
+  ],
+  "version": "1.1.0",
+  "updatedAt": "2026-12-31",
+  "locales": {
+    "en": {
+      "displayName": "Directing Social Visuals",
+      "summary": "Converts approved references into a distinct social visual language and art brief.",
+      "primaryBenefit": "Builds consistent characters and series identity while varying composition and avoiding fake visual proof.",
+      "whenToUse": "Use when setting art direction, refining illustrated social posts or creating style frames.",
+      "whenNotToUse": "Do not use to create a full brand identity, handle final video production or publish visual assets.",
+      "useCases": [
+        "Define coherent visual rules for a varied educational series",
+        "Create a reference sheet and art brief for an original recurring character"
+      ],
+      "examplePrompts": [
+        "Create two distinct style-frame briefs from the approved references, with an original character sheet, proof labels and a fallback if generation tools are unavailable."
+      ]
+    },
+    "pt-BR": {
+      "displayName": "Direção de Arte para Redes Sociais",
+      "summary": "Transforma referências aprovadas em linguagem visual distinta e briefing de arte para redes sociais.",
+      "primaryBenefit": "Mantém personagens e identidade da série consistentes com composições variadas e sem falsas provas visuais.",
+      "whenToUse": "Use ao definir direção de arte, refinar posts ilustrados ou criar style frames.",
+      "whenNotToUse": "Não use para criar uma identidade completa, produzir o vídeo final ou publicar peças.",
+      "useCases": [
+        "Definir regras visuais coerentes para uma série educativa variada",
+        "Preparar ficha de referência e briefing de arte para um personagem original recorrente"
+      ],
+      "examplePrompts": [
+        "Crie dois briefings de style frames distintos a partir das referências aprovadas, com ficha do personagem original, indicação de provas e alternativa quando a geração de imagens não estiver disponível."
+      ]
+    }
+  }
+}

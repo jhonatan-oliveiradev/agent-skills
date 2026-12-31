@@ -1,0 +1,72 @@
+{
+  "$schema": "../schemas/skill.schema.json",
+  "slug": "producing-video-assets",
+  "category": "cinematic-video-studio",
+  "packs": [
+    "cinematic-video-studio"
+  ],
+  "maturity": "beta",
+  "difficulty": "intermediate",
+  "featured": false,
+  "compatibility": {
+    "surfaces": [
+      "chatgpt",
+      "codex"
+    ],
+    "operatingSystems": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "installModes": [
+      "plugin",
+      "filesystem"
+    ]
+  },
+  "tags": [
+    "video",
+    "asset-production",
+    "art-direction",
+    "licensing",
+    "continuity"
+  ],
+  "dependencies": [],
+  "relatedSkills": [
+    "storyboarding-cinematic-videos",
+    "implementing-programmatic-video",
+    "directing-social-visuals",
+    "designing-visual-identities"
+  ],
+  "version": "1.1.0",
+  "updatedAt": "2026-12-31",
+  "locales": {
+    "en": {
+      "displayName": "Producing Video Assets",
+      "summary": "Acquire, create and organize authorized visual assets with continuity and traceable rights.",
+      "primaryBenefit": "Production receives usable, properly licensed assets instead of unverified placeholders or inaccessible links.",
+      "whenToUse": "Use when approved cinematic shot plans require actual footage, product captures, original illustrations, generated images or video, typography, graphical overlays, or asset preparation and provenance tracking.",
+      "whenNotToUse": "Do not use for narrative planning, music sourcing, timeline composition, or final render verification.",
+      "useCases": [
+        "Prepare authentic product captures and original motion-comic artwork.",
+        "Maintain the same original character across five independent shot assets."
+      ],
+      "examplePrompts": [
+        "Prepare the asset list for these approved shots. Inspect actual files and record origin, usage rights, visual continuity, dimensions, and gaps."
+      ]
+    },
+    "pt-BR": {
+      "displayName": "Produção de Assets para Vídeo",
+      "summary": "Adquira, crie e organize assets visuais autorizados com continuidade e direitos rastreáveis.",
+      "primaryBenefit": "A produção recebe assets utilizáveis e licenciados em vez de placeholders sem verificação ou links inacessíveis.",
+      "whenToUse": "Use quando planos de vídeo aprovados precisarem de gravações, capturas, artes originais, imagens geradas, tipografia ou overlays.",
+      "whenNotToUse": "Não use para planejamento narrativo, busca de música, composição da timeline ou verificação do render final.",
+      "useCases": [
+        "Preparar capturas autênticas de produto e artes originais de HQ animada.",
+        "Manter o mesmo personagem original em cinco assets de planos independentes."
+      ],
+      "examplePrompts": [
+        "Prepare a lista de assets destes planos aprovados. Inspecione os arquivos reais e registre origem, licença, continuidade, dimensões e pendências."
+      ]
+    }
+  }
+}

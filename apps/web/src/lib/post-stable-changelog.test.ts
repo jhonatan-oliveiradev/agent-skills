@@ -32,7 +32,7 @@ describe("post-Stable changelog", () => {
     expect(readme).toContain("art-directing-web-interfaces");
     expect(readme).toMatch(/browser-local|local-first/i);
     expect(readme).toMatch(/import[\s\S]*export[\s\S]*reset|import\/export\/reset/i);
-    expect(readme).toMatch(/66 reusable skills across 13 active packs/i);
+    expect(readme).toMatch(/78 reusable skills across 15 active packs/i);
     expect(readme).toMatch(/`dev` is the pre-production integration branch/i);
     expect(readme).toMatch(/`main`.*production/i);
 

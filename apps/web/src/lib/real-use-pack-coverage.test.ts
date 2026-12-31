@@ -22,9 +22,9 @@ describe("real-use pack coverage", () => {
         "quality-testing",
         "writing-communication",
       ],
-      uncoveredPackSlugs: ["backend-data", "design-brand", "developer-career", "project-showcase-launch"],
+      uncoveredPackSlugs: ["backend-data", "cinematic-video-studio", "design-brand", "developer-career", "project-showcase-launch", "social-content-studio"],
       coveredCount: 9,
-      totalActivePacks: 13,
+      totalActivePacks: 15,
     });
   });
 

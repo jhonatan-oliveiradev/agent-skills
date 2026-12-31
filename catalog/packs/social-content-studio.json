@@ -1,0 +1,38 @@
+{
+  "$schema": "../schemas/pack.schema.json",
+  "slug": "social-content-studio",
+  "status": "active",
+  "featured": false,
+  "color": "rose",
+  "version": "1.1.0",
+  "skills": [
+    "planning-social-content-series",
+    "writing-social-narratives",
+    "writing-social-captions",
+    "directing-social-visuals",
+    "designing-social-formats",
+    "preparing-social-publication"
+  ],
+  "locales": {
+    "en": {
+      "name": "Social Content Studio",
+      "summary": "Editorial series, original narratives, social captions, visual direction, native-format design and evidence-led publication readiness.",
+      "description": "A modular workflow for making distinctive social content from real subject expertise, approved visual references and channel-specific design. It separates planning, narrative and art direction from production and external publication.",
+      "outcomes": [
+        "Develop an editorial series with distinct learning goals and reusable creative direction",
+        "Create substantive social narratives, complementary captions and format-specific compositions without inventing proof",
+        "Review actual assets for legibility, rights, privacy and version-specific approval, and learn from authorized performance data"
+      ]
+    },
+    "pt-BR": {
+      "name": "Estúdio de Conteúdo Social",
+      "summary": "Séries editoriais, narrativas originais, legendas, direção de arte, design por formato e preparação editorial baseada em evidências.",
+      "description": "Um fluxo modular para criar conteúdo social distinto a partir de conhecimentos reais, referências visuais aprovadas e design específico de cada canal. Separa planejamento, narrativa e direção de arte da produção e da publicação externa.",
+      "outcomes": [
+        "Desenvolver uma série editorial com objetivos de aprendizado distintos e direção criativa reutilizável",
+        "Criar narrativas sólidas, legendas complementares e composições próprias por formato sem inventar evidências",
+        "Revisar peças reais em legibilidade, direitos, privacidade e aprovação por versão, aprendendo com dados autorizados de desempenho"
+      ]
+    }
+  }
+}

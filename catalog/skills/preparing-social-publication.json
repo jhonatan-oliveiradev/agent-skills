@@ -1,0 +1,72 @@
+{
+  "$schema": "../schemas/skill.schema.json",
+  "slug": "preparing-social-publication",
+  "category": "social-content-studio",
+  "packs": [
+    "social-content-studio"
+  ],
+  "maturity": "beta",
+  "difficulty": "intermediate",
+  "featured": false,
+  "compatibility": {
+    "surfaces": [
+      "chatgpt",
+      "codex"
+    ],
+    "operatingSystems": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "installModes": [
+      "plugin",
+      "filesystem"
+    ]
+  },
+  "tags": [
+    "publishing",
+    "qa",
+    "analytics",
+    "accessibility",
+    "social-media"
+  ],
+  "dependencies": [],
+  "relatedSkills": [
+    "planning-social-content-series",
+    "writing-social-captions",
+    "designing-social-formats",
+    "reviewing-video-deliverables"
+  ],
+  "version": "1.1.0",
+  "updatedAt": "2026-12-31",
+  "locales": {
+    "en": {
+      "displayName": "Preparing Social Publication",
+      "summary": "Uses version-specific editorial, accessibility, privacy and rights gates before social distribution.",
+      "primaryBenefit": "Prevents wrong-account or wrong-version publication and turns real performance signals into careful experiments.",
+      "whenToUse": "Use for social content QA, review packets, scheduling readiness, final channel handoff or analytics feedback.",
+      "whenNotToUse": "Do not use to bypass publication approval, manufacture analytics, render the source video or redesign the visual identity.",
+      "useCases": [
+        "Verify carousel files and caption before requesting publication approval",
+        "Review a post's real results and define one testable next experiment"
+      ],
+      "examplePrompts": [
+        "Review these final files for source accuracy, mobile readability, rights and privacy; return a manifest and explicit publication permission requirements without posting."
+      ]
+    },
+    "pt-BR": {
+      "displayName": "Preparação e Revisão de Publicações",
+      "summary": "Aplica etapas de verificação editorial, acessibilidade, privacidade e direitos por versão antes da distribuição.",
+      "primaryBenefit": "Evita publicar na conta ou versão errada e transforma sinais reais de desempenho em experimentos cuidadosos.",
+      "whenToUse": "Use para revisar conteúdo social, preparar materiais para aprovação, verificar prontidão de agendamento, elaborar handoff ou analisar feedback.",
+      "whenNotToUse": "Não use para contornar aprovação, fabricar métricas, renderizar o vídeo ou redesenhar a identidade visual.",
+      "useCases": [
+        "Verificar carrossel e legenda antes de solicitar autorização de publicação",
+        "Revisar resultados reais de um post e definir um próximo experimento testável"
+      ],
+      "examplePrompts": [
+        "Revise estes arquivos finais quanto à precisão das fontes, legibilidade no celular, direitos e privacidade; retorne um manifesto e os requisitos de autorização sem publicar."
+      ]
+    }
+  }
+}

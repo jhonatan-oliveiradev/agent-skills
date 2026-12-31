@@ -192,8 +192,8 @@ test("rejects duplicate dependency names", async () => {
 test("validates all real catalog records and packs", async () => {
   assert.deepEqual(await validateCatalog(repositoryRoot), {
     errors: [],
-    skillCount: 66,
-    packCount: 13,
-    activePackCount: 13,
+    skillCount: 78,
+    packCount: 15,
+    activePackCount: 15,
   });
 });

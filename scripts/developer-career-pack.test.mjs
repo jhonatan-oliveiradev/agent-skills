@@ -105,7 +105,7 @@ test("each Developer Career method installs independently through the real CLI",
   }
 });
 
-test("syncs the current 66-skill and 13-pack catalog into the web projection", async () => {
+test("syncs a canonical skill and pack projection without hardcoded collection size", async () => {
   const fixtureRoot = await mkdtemp(path.join(tmpdir(), "agent-skills-catalog-sync-"));
   const fixtureWebRoot = path.join(fixtureRoot, "web");
   const generatedDirectory = path.join(fixtureRoot, "catalog", "generated");
@@ -115,8 +115,9 @@ test("syncs the current 66-skill and 13-pack catalog into the web projection", a
   const catalog = {
     version: "1.1.0",
     locales: ["en", "pt-BR"],
-    skills: Array.from({ length: 66 }, (_, index) => ({ slug: `skill-${index}` })),
-    packs: Array.from({ length: 13 }, (_, index) => ({ slug: `pack-${index}` })),
+    counts: { skills: 78, packs: { total: 15 } },
+    skills: Array.from({ length: 78 }, (_, index) => ({ slug: `skill-${index}` })),
+    packs: Array.from({ length: 15 }, (_, index) => ({ slug: `pack-${index}` })),
   };
   await writeFile(path.join(fixtureRoot, "VERSION"), "1.1.0\n");
   await writeFile(path.join(generatedDirectory, "catalog.json"), `${JSON.stringify(catalog, null, 2)}\n`);
@@ -130,4 +131,8 @@ test("syncs the current 66-skill and 13-pack catalog into the web projection", a
     await readJson(path.join(fixtureWebRoot, "src", "generated", "catalog.json")),
     catalog,
   );
+  const invalid = { ...catalog, counts: { ...catalog.counts, skills: 77 } };
+  await writeFile(path.join(generatedDirectory, "catalog.json"), JSON.stringify(invalid));
+  assert.throws(() => syncCatalog({ repoRoot: fixtureRoot, webRoot: fixtureWebRoot, runValidation: false }), /skill count must agree/);
+  assert.deepEqual(await readJson(path.join(fixtureWebRoot, "src", "generated", "catalog.json")), catalog);
 });

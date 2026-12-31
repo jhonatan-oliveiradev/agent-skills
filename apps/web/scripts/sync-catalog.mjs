@@ -32,11 +32,11 @@ function assertCatalog(catalog, version) {
   ) {
     throw new Error("Catalog locales must equal en, pt-BR");
   }
-  if (!Array.isArray(catalog.skills) || catalog.skills.length !== 66) {
-    throw new Error("Catalog must contain 66 skills");
+  if (!Array.isArray(catalog.skills) || catalog.skills.length !== catalog.counts?.skills) {
+    throw new Error("Catalog skill count must agree with the canonical projection");
   }
-  if (!Array.isArray(catalog.packs) || catalog.packs.length !== 13) {
-    throw new Error("Catalog must contain 13 packs");
+  if (!Array.isArray(catalog.packs) || catalog.packs.length !== catalog.counts?.packs?.total) {
+    throw new Error("Catalog pack count must agree with the canonical projection");
   }
 }
 
