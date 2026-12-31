@@ -38,6 +38,25 @@ const careerTargets = [
 export function InteriorMotion({ area }: Readonly<{ area: "studio" | "career" }>) {
   const pathname = usePathname();
 
+  // The bar takes its color from the hero until the hero has scrolled past it.
+  useEffect(() => {
+    const header = document.querySelector<HTMLElement>(".site-header");
+    const hero = document.querySelector(".route-art")?.parentElement;
+    if (!header || area !== "studio" || document.querySelector(".product-home")) return;
+    if (!hero) {
+      header.toggleAttribute("data-past-hero", true);
+      return () => header.removeAttribute("data-past-hero");
+    }
+    const observer = new IntersectionObserver(([entry]) => {
+      header.toggleAttribute("data-past-hero", !entry!.isIntersecting);
+    }, { rootMargin: "-72px 0px 0px 0px" });
+    observer.observe(hero);
+    return () => {
+      observer.disconnect();
+      header.removeAttribute("data-past-hero");
+    };
+  }, [area, pathname]);
+
   useEffect(() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     if (area === "studio" && document.querySelector(".product-home")) return;

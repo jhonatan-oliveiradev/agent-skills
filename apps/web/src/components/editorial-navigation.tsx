@@ -3,15 +3,17 @@
 import type { Route } from "next";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, X } from "lucide";
+import Image from "next/image";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
-import { MorphIcon } from "morphicons/react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
+import { figures, type RouteFigure } from "./editorial/route-art";
 import { TextRoll } from "./text-roll";
 
 type NavigationLink = Readonly<{
   href: Route;
   label: string;
+  figure: RouteFigure;
+  ground: "blue" | "cloth" | "stone" | "black";
   kicker: string;
   summary: string;
 }>;
@@ -130,11 +132,7 @@ export function EditorialNavigation({
         title={open ? closeLabel : openLabel}
         type="button"
       >
-        <span className="navigation-trigger__label">{indexLabel}</span>
-        <span className="navigation-trigger__standard" aria-hidden="true">
-          <MorphIcon icon={open ? X : Menu} reducedMotion="user" size={17} spring="snappy" strokeWidth={1.7} />
-        </span>
-        <svg className="navigation-trigger__hero-mark" aria-hidden="true" width="44" height="26" viewBox="0 0 44 26" fill="none">
+        <svg className="navigation-trigger__mark" aria-hidden="true" width="44" height="26" viewBox="0 0 44 26" fill="none">
           <motion.path
             initial={false}
             animate={{ d: open ? "M13 4 L31 22" : "M2 3 L42 3" }}
@@ -180,6 +178,7 @@ export function EditorialNavigation({
             aria-label={open ? label : undefined}
             aria-modal={open ? true : undefined}
             className="primary-navigation"
+            data-ground={activeLink.ground}
             data-navigation-mode="studio-index"
             data-viewport-contract="desktop-100dvh"
             id="primary-navigation"
@@ -200,7 +199,21 @@ export function EditorialNavigation({
                 : { duration: 0.48, ease: [0.22, 1, 0.36, 1] }
             }
           >
-            <div className="shell primary-navigation__frame">
+            <div className="primary-navigation__figure" aria-hidden="true">
+              <AnimatePresence initial={false}>
+                <motion.div
+                  animate={{ opacity: 1, y: "0%" }}
+                  data-figure={activeLink.figure}
+                  exit={{ opacity: 0 }}
+                  initial={reducedMotion ? false : { opacity: 0, y: "7%" }}
+                  key={`${activeLink.figure}-${activeLink.ground}`}
+                  transition={reducedMotion ? { duration: 0 } : { duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+                >
+                  <Image alt="" unoptimized {...figures[activeLink.figure]} />
+                </motion.div>
+              </AnimatePresence>
+            </div>
+            <div className="primary-navigation__frame">
               <div className="primary-navigation__masthead">
                 <div>
                   <span className="primary-navigation__eyebrow">{indexLabel} / 01—{String(links.length).padStart(2, "0")}</span>
@@ -208,8 +221,6 @@ export function EditorialNavigation({
                 </div>
                 <p>{indexSummary}</p>
               </div>
-
-              {utilities ? <div className="primary-navigation__hero-utilities">{utilities}</div> : null}
 
               <div className="primary-navigation__layout">
                 <nav aria-label={label} className="primary-navigation__list">
@@ -228,7 +239,6 @@ export function EditorialNavigation({
                               : { delay: 0.1 + index * 0.04, duration: 0.32 }
                           }
                         >
-                          <span aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
                           <Link
                             aria-current={isCurrent ? "page" : undefined}
                             href={link.href}
@@ -257,17 +267,14 @@ export function EditorialNavigation({
                       key={activeLink.href}
                       transition={reducedMotion ? { duration: 0 } : { duration: 0.22 }}
                     >
-                      <span>{activeLink.kicker}</span>
-                      <p>{activeLink.summary}</p>
-                      <span className="primary-navigation__context-index" aria-hidden="true">
-                        {String(activeIndex + 1).padStart(2, "0")} / {String(links.length).padStart(2, "0")}
-                      </span>
+                                            <p>{activeLink.summary}</p>
                     </motion.div>
                   </AnimatePresence>
                 </aside>
               </div>
 
               <div className="primary-navigation__footer">
+                {utilities ? <div className="primary-navigation__utilities">{utilities}</div> : null}
                 <dl className="primary-navigation__metadata">
                   <div>
                     <dt>{collectionLabel}</dt>

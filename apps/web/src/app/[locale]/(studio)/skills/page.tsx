@@ -48,6 +48,7 @@ export default async function SkillsPage({ params }: PageProps) {
     <article className="shell editorial-page methods-page" data-method-archive-page>
       <EditorialPageHero
         className="methods-page__hero"
+        art={{ figure: "glass", ground: "blue" }}
         eyebrow={editorialCopy.archiveLabel}
         title={editorialCopy.archiveTitle}
         summary={editorialCopy.archiveSummary}

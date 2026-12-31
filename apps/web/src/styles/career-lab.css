@@ -75,10 +75,10 @@
   color: var(--career-paper);
   padding: 0.7rem 1rem;
   font: inherit;
-  font-size: 0.78rem;
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
   text-decoration: none;
   cursor: pointer;
 }
@@ -96,10 +96,10 @@
   margin: 0;
   color: var(--career-copper-dark);
   font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace);
-  font-size: 0.72rem;
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .career-lab-rail {
@@ -125,9 +125,9 @@
 .career-lab-rail__brand span {
   color: var(--career-muted);
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.67rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-size: 0.84rem;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .career-lab-rail__brand strong {
@@ -173,7 +173,7 @@
 .career-lab-rail li > a > span,
 .career-lab-rail li > span > span {
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.65rem;
+  font-size: 0.84rem;
 }
 
 .career-lab-content {
@@ -235,9 +235,9 @@
 .career-overview__score span {
   color: var(--career-muted);
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.68rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.84rem;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .career-overview__grid {
@@ -312,8 +312,8 @@
 
 .career-overview__gaps li span {
   color: var(--career-copper-dark);
-  font-size: 0.72rem;
-  text-transform: uppercase;
+  font-size: 0.84rem;
+  text-transform: none;
 }
 
 .career-onboarding {
@@ -349,10 +349,10 @@
 }
 
 .career-onboarding__step label:not(.career-onboarding__roles label) {
-  font-size: 0.78rem;
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .career-onboarding textarea,
@@ -455,7 +455,7 @@
   background: transparent;
   border-color: var(--career-rule);
   color: var(--career-ink);
-  font-size: 0.63rem;
+  font-size: 0.84rem;
 }
 
 .career-data-controls input[type="file"] {
@@ -477,7 +477,7 @@
 .career-data-controls__status {
   margin: 0.25rem 0;
   color: var(--career-muted);
-  font-size: 0.72rem;
+  font-size: 0.84rem;
   line-height: 1.45;
 }
 
@@ -518,7 +518,7 @@
     justify-content: center;
     padding: 0.3rem;
     text-align: center;
-    font-size: 0.65rem;
+    font-size: 0.84rem;
   }
 
   .career-lab-rail li > a span:first-child {
@@ -624,13 +624,13 @@
   padding: 0.4rem 0.55rem;
   border-bottom: 1px solid transparent;
   white-space: nowrap;
-  font-size: 0.78rem;
+  font-size: 0.84rem;
 }
 
 .career-lab-rail li > a > span,
 .career-lab-rail li > span > span {
   opacity: 0.58;
-  font-size: 0.58rem;
+  font-size: 0.84rem;
 }
 
 .career-lab-rail .career-data-controls {
@@ -661,7 +661,7 @@
   min-height: 2.2rem;
   padding: 0.45rem 0.55rem;
   white-space: nowrap;
-  font-size: 0.56rem;
+  font-size: 0.84rem;
 }
 
 .career-lab-rail .career-data-controls__confirm {
@@ -694,9 +694,9 @@
   margin: 1rem 0 0;
   color: var(--career-muted);
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.72rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.84rem;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .career-overview__grid {
@@ -730,7 +730,7 @@
 
 .career-overview__competencies li span {
   color: var(--career-muted);
-  font-size: 0.78rem;
+  font-size: 0.84rem;
 }
 
 @media (max-width: 1180px) {

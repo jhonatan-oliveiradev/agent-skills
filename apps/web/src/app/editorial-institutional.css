@@ -20,11 +20,11 @@
   padding-block: 0.8rem;
   border-top: 1px solid color-mix(in srgb, var(--brand) 52%, var(--border));
   border-bottom: 1px solid var(--border);
-  font-family: var(--font-mono);
-  font-size: 0.67rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 750;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .institutional-page__publication span:first-child {
@@ -81,7 +81,7 @@
 
 .institutional-page__section-heading > span {
   color: var(--brand);
-  font-family: var(--font-mono);
+  font-family: var(--font-instrument);
   font-size: clamp(1.15rem, 2.3vw, 1.8rem);
   letter-spacing: -0.035em;
 }
@@ -121,11 +121,11 @@
 .institutional-page__expectations li > span,
 .institutional-changelog__release > header > span,
 .institutional-changelog__release > header p {
-  font-family: var(--font-mono);
-  font-size: 0.66rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.075em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .institutional-page__record-index {

@@ -1,3 +1,4 @@
+import { RouteArt } from "@/components/editorial/route-art";
 import type { Route } from "next";
 import Link from "next/link";
 import { EditorialMetadata } from "@/components/editorial/editorial-metadata";
@@ -61,6 +62,7 @@ export function EvidenceReport({
       </Link>
 
       <header className="evidence-report__hero">
+        <RouteArt figure="knight" ground="black" />
         <div className="evidence-report__hero-copy">
           <p className="eyebrow">{editorialCopy.report}</p>
           <h1>{item.title}</h1>

@@ -1,3 +1,4 @@
+import { RouteArt } from "@/components/editorial/route-art";
 import type { Metadata } from "next";
 import { resolveLocale } from "@/components/foundation-route";
 import { createProjectPageMetadata, getProjectPages, repositoryUrl } from "@/lib/project-pages";
@@ -14,6 +15,7 @@ export default async function ChangelogPage({ params }: PageProps) {
   return (
     <article className="shell institutional-page institutional-changelog" data-institutional-changelog>
       <header className="institutional-page__hero">
+        <RouteArt figure="column" ground="black" />
         <div className="institutional-page__publication">
           <span>{copy.eyebrow}</span>
           <span>{copy.releasesLabel}</span>

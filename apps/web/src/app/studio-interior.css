@@ -1,0 +1,52 @@
+/* Interior pages in the home's language: stone paper, one colored hero per destination. */
+body:not(:has(.sg)) #main-content { overflow-x: clip; }
+#main-content .shell:has(.route-art) { max-width: none; padding-top: 0; padding-inline: clamp(1.5rem, 3.4vw, 3.75rem); }
+:is(.editorial-page__hero, .field-manual__hero, .editorial-colophon__hero, .living-program__hero, .institutional-page__hero):has(> .route-art[data-ground="stone"]) { --text: #111216; --text-muted: #46474e; --brand: #111216; --border: #1112163b; --focus: #372cf8; }
+
+/* One hero composition: statement, summary, facts. The sculpture keeps the right third. */
+#main-content :is(.editorial-page__hero, .field-manual__hero, .editorial-colophon__hero, .living-program__hero, .institutional-page__hero, .method-dossier__hero, .pack-blueprint__hero, .evidence-report__hero) {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: clamp(1.8rem, 3vw, 3rem);
+  min-height: min(calc(100svh - 72px), 58rem);
+  box-sizing: border-box;
+  margin: 0;
+  overflow: visible;
+  padding: clamp(3.5rem, 7vw, 7rem) 0 clamp(2rem, 3.4vw, 3.4rem);
+  border: 0;
+}
+#main-content :is(.editorial-page__hero, .evidence-report__hero, .pack-blueprint__hero, .method-dossier__hero)::before,
+#main-content :is(.editorial-page__hero, .evidence-report__hero, .pack-blueprint__hero, .method-dossier__hero)::after { content: none; }
+#main-content :is(.field-manual__hero-grid, .editorial-colophon__hero-grid, .living-program__hero-grid, .institutional-page__hero-grid, .method-dossier__hero-grid) { display: flex; flex-direction: column; align-items: flex-start; gap: 1.6rem; width: 100%; margin: 0; padding: 0; border: 0; }
+#main-content :is(.field-manual__publication, .editorial-colophon__publication, .living-program__publication, .institutional-page__publication, .method-dossier__ordinal, .method-dossier__eyebrow),
+#main-content :is(.editorial-page__hero, .field-manual__hero, .editorial-colophon__hero, .institutional-page__hero, .pack-blueprint__hero, .evidence-report__hero) .eyebrow { display: none; }
+#main-content :is(.editorial-page__hero, .field-manual__hero, .editorial-colophon__hero, .living-program__hero, .institutional-page__hero, .method-dossier__hero, .pack-blueprint__hero, .evidence-report__hero) h1 {
+  max-width: min(62vw, 13ch);
+  margin: 0;
+  color: var(--text);
+  font-size: clamp(2.9rem, min(7.2vw, 13svh), 8rem);
+  line-height: .96;
+  overflow-wrap: break-word;
+}
+#main-content .evidence-report__hero h1 { max-width: min(62vw, 20ch); font-size: clamp(2.4rem, min(4.9vw, 9.5svh), 5.6rem); line-height: 1; }
+#main-content :is(.editorial-page__hero-summary, .field-manual__summary, .editorial-colophon__summary, .living-program__hero-copy > p, .institutional-page__hero-grid > p, .method-dossier__summary, .pack-blueprint__summary, .evidence-report__summary) {
+  max-width: 46ch; margin: 1.4rem 0 0; padding: 0; border: 0; color: var(--text); font-size: clamp(1.05rem, 1.35vw, 1.35rem); line-height: 1.45;
+}
+#main-content :is(.institutional-page__hero-grid, .editorial-colophon__hero-grid) > p { margin: 0; }
+#main-content :is(.editorial-page__hero, .method-dossier__hero, .pack-blueprint__hero, .evidence-report__hero, .field-manual__hero, .living-program__hero) :is(.editorial-page__metadata, .field-manual__metadata, .living-program__metrics) {
+  display: flex; flex-wrap: wrap; align-items: start; gap: .8rem clamp(1.6rem, 3.4vw, 3.6rem); align-self: flex-start; width: auto; max-width: 62%; margin: 0; padding: 0; border: 0;
+}
+#main-content :is(.editorial-page__metadata-item, .field-manual__metadata-item, .living-program__metrics > div):where(:is(.editorial-page__hero, .method-dossier__hero, .pack-blueprint__hero, .evidence-report__hero, .field-manual__hero, .living-program__hero) *) { display: flex; flex-direction: column; gap: .15rem; width: auto; min-height: 0; margin: 0; padding: 0; border: 0; }
+#main-content :is(.editorial-page__hero, .method-dossier__hero, .pack-blueprint__hero, .evidence-report__hero, .field-manual__hero, .living-program__hero) dt { color: var(--text-muted); font-size: .95rem; text-transform: lowercase; }
+#main-content :is(.editorial-page__hero, .method-dossier__hero, .pack-blueprint__hero, .evidence-report__hero, .field-manual__hero, .living-program__hero) dt::first-letter { text-transform: uppercase; }
+#main-content :is(.editorial-page__hero, .method-dossier__hero, .pack-blueprint__hero, .evidence-report__hero, .field-manual__hero, .living-program__hero) dd { margin: 0; color: var(--text); font-family: var(--font-instrument); font-size: 1.15rem; font-weight: 600; text-align: left; }
+#main-content :is(.method-dossier__back, .pack-blueprint__back, .evidence-report__back) { position: absolute; z-index: 1; margin: 1rem 0 0; color: #fff; }
+#main-content :is(.method-dossier__hero, .pack-blueprint__hero) .studio-quick-install__trigger { border-color: transparent; color: var(--hero-action); background: var(--hero-action-ground); }
+#main-content :is(.method-dossier__hero, .pack-blueprint__hero) .studio-quick-install__trigger:hover { background: #b1ffbe; }
+
+@media (max-width: 60rem) {
+  #main-content :is(.editorial-page__hero, .field-manual__hero, .editorial-colophon__hero, .living-program__hero, .institutional-page__hero, .method-dossier__hero, .pack-blueprint__hero, .evidence-report__hero) { min-height: 0; padding-top: 22rem; }
+  #main-content :is(.editorial-page__hero, .field-manual__hero, .editorial-colophon__hero, .living-program__hero, .institutional-page__hero, .method-dossier__hero, .pack-blueprint__hero, .evidence-report__hero) h1 { max-width: 13ch; font-size: clamp(2.6rem, 11.4vw, 5rem); }
+}

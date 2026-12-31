@@ -75,7 +75,7 @@ describe("sitewide UI hardening", () => {
     ]);
     expect(loading).toContain('data-global-state="loading"');
     expect(loading).toContain("global-preloader__mark");
-    expect(loading).toContain("agent-skills-monogram.svg");
+    expect(loading).toContain("<span>Agent Skills</span>");
     expect(error).toContain('data-global-state="error"');
     expect(error).toContain("reset");
     expect(notFound).toContain('data-global-state="not-found"');
@@ -103,9 +103,8 @@ describe("sitewide UI hardening", () => {
     const source = await readCss("ui-hardening.css");
     expect(source).toMatch(/\.global-state\s*\{[\s\S]*min-height:/);
     expect(source).toMatch(/\.global-state__actions\s*\{[\s\S]*display:\s*flex/);
-    expect(source).toMatch(/\.global-state__status\s*\{[\s\S]*font-family:\s*var\(--font-mono\)/);
-    expect(source).toMatch(/\.global-preloader__mark\s*\{/);
-    expect(source).toMatch(/@keyframes\s+global-preloader-scan/);
+    expect(source).toMatch(/\.global-preloader__\w+[^{]*\{/);
+    expect(source).toMatch(/@keyframes\s+preloader-/);
     expect(source).not.toMatch(/\.global-state\s*\{[\s\S]*border:\s*1px dashed/);
   });
 

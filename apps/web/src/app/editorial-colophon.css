@@ -20,11 +20,11 @@
   padding-block: 0.8rem;
   border-top: 1px solid color-mix(in srgb, var(--brand) 54%, var(--border));
   border-bottom: 1px solid var(--border);
-  font-family: var(--font-mono);
-  font-size: 0.67rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 750;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .editorial-colophon__publication span:first-child {
@@ -119,11 +119,11 @@
 .editorial-colophon__section-heading > span,
 .editorial-colophon__principle-number,
 .editorial-colophon__meta {
-  font-family: var(--font-mono);
-  font-size: 0.66rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .editorial-colophon__section-marker > span,

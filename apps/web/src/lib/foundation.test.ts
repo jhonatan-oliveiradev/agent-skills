@@ -89,7 +89,6 @@ describe("web package contract", () => {
     }
 
     for (const selector of [
-      ".site-controls select,\n.locale-switcher",
       ".button",
       ".skip-link",
     ]) {

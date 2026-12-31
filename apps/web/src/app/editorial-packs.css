@@ -89,7 +89,7 @@
 .pack-dossier__ordinal {
   align-self: start;
   color: color-mix(in srgb, var(--brand) 58%, var(--text-muted));
-  font-family: var(--font-mono);
+  font-family: var(--font-instrument);
   font-size: clamp(2.8rem, 6.8vw, 7rem);
   font-weight: 540;
   letter-spacing: -0.075em;
@@ -109,11 +109,11 @@
   gap: 0.7rem 1.5rem;
   margin-bottom: clamp(1.6rem, 3vw, 2.8rem);
   color: var(--text-muted);
-  font-family: var(--font-mono);
-  font-size: 0.67rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.065em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .pack-dossier__status span:first-child {
@@ -152,11 +152,11 @@
 .pack-dossier__composition > p {
   margin: 0 0 1rem;
   color: var(--brand);
-  font-family: var(--font-mono);
-  font-size: 0.65rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .pack-dossier__composition ol {
@@ -184,8 +184,8 @@
 
 .pack-dossier__composition li span {
   color: var(--text-muted);
-  font-family: var(--font-mono);
-  font-size: 0.62rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
 }
 
 .pack-dossier__pending {
@@ -205,11 +205,11 @@
   padding-top: 1.1rem;
   border-top: 1px solid color-mix(in srgb, var(--border) 91%, transparent);
   color: var(--text-muted);
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.055em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
   transition: color 260ms var(--ease-editorial), border-color 260ms var(--ease-editorial);
 }
 
@@ -317,7 +317,7 @@
 
   .pack-dossier__status {
     margin-bottom: 1.2rem;
-    font-size: 0.61rem;
+    font-size: 0.84rem;
   }
 
   .pack-dossier__identity h2 {
@@ -333,7 +333,7 @@
   }
 
   .pack-dossier__composition li {
-    font-size: 0.78rem;
+    font-size: 0.84rem;
   }
 }
 

@@ -79,8 +79,8 @@
   padding-top: 1.65rem;
   color: var(--career-muted);
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.67rem;
-  letter-spacing: 0.1em;
+  font-size: 0.84rem;
+  letter-spacing: 0;
 }
 
 .career-assessment-index__meta {
@@ -109,10 +109,10 @@
 .career-assessment-index__meta > span {
   color: var(--career-copper-dark);
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.65rem;
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
   white-space: nowrap;
 }
 
@@ -129,11 +129,11 @@
   border: 1px solid var(--career-rule-strong, var(--career-rule));
   color: var(--career-ink);
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.66rem;
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.06em;
+  letter-spacing: 0;
   text-decoration: none;
-  text-transform: uppercase;
+  text-transform: none;
 }
 
 .career-assessment-index__action:hover {
@@ -162,11 +162,11 @@
   margin: 0.45rem 0 0;
   color: var(--career-copper-dark);
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.68rem;
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.09em;
+  letter-spacing: 0;
   line-height: 1.5;
-  text-transform: uppercase;
+  text-transform: none;
 }
 
 .career-assessment-runner__header h1 {
@@ -252,7 +252,7 @@
   left: 0.1rem;
   color: var(--career-copper-dark);
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.7rem;
+  font-size: 0.84rem;
 }
 
 .career-assessment-runner__error {
@@ -287,10 +287,10 @@
   color: var(--career-ink);
   cursor: pointer;
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.66rem;
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .career-assessment-runner__action:hover,
@@ -339,10 +339,10 @@
   margin: 0 0 0.4rem;
   color: var(--career-muted);
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.7rem;
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .career-assessment-result__grid {
@@ -419,11 +419,11 @@
   color: var(--career-ink);
   cursor: pointer;
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.66rem;
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.07em;
+  letter-spacing: 0;
   text-decoration: none;
-  text-transform: uppercase;
+  text-transform: none;
 }
 
 .career-assessment-result__primary-action {

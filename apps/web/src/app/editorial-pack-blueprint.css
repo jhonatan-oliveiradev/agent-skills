@@ -8,12 +8,12 @@
   gap: 0.65rem;
   margin-top: clamp(1.5rem, 3vw, 2.5rem);
   color: var(--text-muted);
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.055em;
+  letter-spacing: 0;
   text-decoration: none;
-  text-transform: uppercase;
+  text-transform: none;
   transition: color 220ms var(--ease-editorial), transform 260ms var(--ease-editorial);
 }
 
@@ -85,10 +85,10 @@
 .pack-blueprint__intent::before {
   color: var(--brand);
   content: attr(data-intent-label);
-  font-family: var(--font-mono);
-  font-size: 0.66rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.07em;
+  letter-spacing: 0;
 }
 
 .pack-blueprint__intent p {
@@ -150,8 +150,8 @@
 .pack-blueprint__outcomes li > span {
   padding-top: 0.25rem;
   color: var(--brand);
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 700;
 }
 
@@ -278,8 +278,8 @@
   position: relative;
   z-index: 1;
   color: var(--text-muted);
-  font-family: var(--font-mono);
-  font-size: 0.64rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 700;
   text-align: right;
 }
@@ -335,11 +335,11 @@
 .pack-composition-map__context > p {
   margin: 0;
   color: var(--brand);
-  font-family: var(--font-mono);
-  font-size: 0.63rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .pack-composition-map__context strong {
@@ -370,7 +370,7 @@
 
 .pack-composition-map__pending > span {
   color: var(--brand);
-  font-family: var(--font-mono);
+  font-family: var(--font-instrument);
 }
 
 .pack-composition-map__pending p {
@@ -402,10 +402,10 @@
   margin: 0 0 1rem;
   color: var(--brand);
   font-family: var(--font-mono);
-  font-size: 0.65rem;
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.065em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .pack-blueprint[data-pack-state="planned"] .pack-blueprint__hero {

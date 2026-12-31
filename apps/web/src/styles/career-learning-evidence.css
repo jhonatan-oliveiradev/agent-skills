@@ -33,9 +33,9 @@
 .career-learning-unit__header > span {
   color: var(--career-muted);
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.72rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.84rem;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .career-learning-unit__model {
@@ -58,10 +58,10 @@
 .career-evidence-record dt {
   color: var(--career-copper-dark);
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.68rem;
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .career-learning-unit__model dd,
@@ -89,8 +89,8 @@
 .career-learning-unit__practice li > span {
   color: var(--career-copper-dark);
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.7rem;
-  text-transform: uppercase;
+  font-size: 0.84rem;
+  text-transform: none;
 }
 
 .career-learning-unit__practice p {
@@ -122,10 +122,10 @@
   color: var(--career-paper);
   padding: 0.75rem 1rem;
   font: inherit;
-  font-size: 0.72rem;
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
   cursor: pointer;
 }
 
@@ -232,7 +232,7 @@
 .career-evidence-form__capabilities code,
 .career-evidence-record code {
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.76rem;
+  font-size: 0.84rem;
 }
 
 .career-evidence-form fieldset {
@@ -257,10 +257,10 @@
   display: grid;
   gap: 0.6rem;
   color: var(--career-copper-dark);
-  font-size: 0.72rem;
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .career-evidence-form textarea,
@@ -292,7 +292,7 @@
   justify-content: space-between;
   gap: 1rem;
   color: var(--career-muted);
-  font-size: 0.72rem;
+  font-size: 0.84rem;
 }
 
 .career-evidence-record h3 {
@@ -314,9 +314,9 @@
 
 .career-evidence-record a {
   color: var(--career-copper-dark);
-  font-size: 0.78rem;
+  font-size: 0.84rem;
   font-weight: 700;
-  text-transform: uppercase;
+  text-transform: none;
 }
 
 .career-evidence-ledger__empty,

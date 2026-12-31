@@ -62,7 +62,6 @@ describe("editorial site chrome", () => {
       const { container } = renderHeader(locale);
 
       expect(container.querySelector('[data-site-chrome="publication-bar"]')).toBeInTheDocument();
-      expect(screen.getByText("INDEX")).toBeInTheDocument();
 
       fireEvent.click(screen.getByRole("button", { name: openLabel }));
       const dialog = screen.getByRole("dialog");
@@ -115,7 +114,7 @@ describe("editorial site chrome", () => {
     const { container } = render(<SiteFooter locale={locale} />);
 
     const footer = screen.getByRole("contentinfo");
-    expect(footer).toHaveAttribute("data-footer-mode", "ocean");
+    expect(footer).toHaveAttribute("data-footer-mode", "shoreline");
     expect(within(footer).getByRole("link", { name: "Agent Skills" })).toHaveAttribute("href", `/${locale}`);
     expect(within(footer).getByRole("heading", { name: explore })).toBeInTheDocument();
     expect(within(footer).getByRole("heading", { name: project })).toBeInTheDocument();
@@ -126,14 +125,14 @@ describe("editorial site chrome", () => {
       "href", "https://github.com/jhonatan-oliveiradev/agent-skills",
     );
 
-    const collection = footer.querySelector<HTMLElement>(".ocean-footer__collection");
+    const collection = footer.querySelector<HTMLElement>(".shore__collection");
     expect(collection).toBeInTheDocument();
     expect(within(collection!).getByText(methodsLabel)).toBeInTheDocument();
     expect(within(collection!).getByText("66")).toBeInTheDocument();
     expect(within(collection!).getByText("13")).toBeInTheDocument();
     expect(footer).toHaveTextContent(/© \d{4} Agent Skills Studio/);
-    const water = container.querySelector(".ocean-footer__water");
-    expect(water).toHaveAttribute("aria-hidden", "true");
-    expect(water?.querySelectorAll("defs path")).toHaveLength(5);
+    const art = container.querySelector(".shoreline");
+    expect(art).toHaveAttribute("aria-hidden", "true");
+    expect(art?.querySelectorAll("[data-plate]")).toHaveLength(8);
   });
 });

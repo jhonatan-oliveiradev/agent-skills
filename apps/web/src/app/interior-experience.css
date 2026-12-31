@@ -1,10 +1,5 @@
 /* Interior pages inherit the landing page's cobalt, ink, and sage system. */
-body:not(:has(.product-home)) .site-header[data-site-chrome="publication-bar"] {
-  transition: background-color 360ms ease, border-color 360ms ease;
-}
 
-body:not(:has(.product-home)) .site-header[data-site-chrome="publication-bar"] :is(a, button),
-body:not(:has(.product-home)) .site-footer :is(a, button),
 #main-content :is(a, button, summary) {
   transition: color 260ms ease, background-color 320ms ease, border-color 260ms ease,
     box-shadow 320ms ease, transform 380ms cubic-bezier(.22, 1, .36, 1), opacity 260ms ease;

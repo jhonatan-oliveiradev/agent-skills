@@ -1,8 +1,8 @@
-/* The reference uses Arial Black for the statement, with a quieter reading face. */
+/* Statements share the home display cut. */
 #main-content h1,
 .product-home h2 {
-  font-family: var(--font-impact-display);
-  font-weight: 900;
+  font-family: var(--font-instrument);
+  font-weight: 550;
   letter-spacing: -0.055em;
   text-wrap: balance;
 }

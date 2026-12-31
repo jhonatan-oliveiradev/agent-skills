@@ -23,11 +23,11 @@
   border-top: 1px solid color-mix(in srgb, var(--brand) 52%, var(--border));
   border-bottom: 1px solid var(--border);
   color: var(--brand);
-  font-family: var(--font-mono);
-  font-size: 0.67rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 750;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .field-manual__publication span:last-child {
@@ -86,11 +86,11 @@
 .field-manual__metadata dt,
 .field-manual__metadata dd,
 .field-manual__index > p {
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.075em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .field-manual__metadata dt {
@@ -167,9 +167,9 @@
 
 .field-manual__index a > span {
   color: color-mix(in srgb, var(--brand) 74%, var(--text-muted));
-  font-family: var(--font-mono);
-  font-size: 0.65rem;
-  letter-spacing: 0.08em;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
+  letter-spacing: 0;
 }
 
 .field-manual__index a strong {
@@ -273,10 +273,10 @@
 
 .field-manual__orientation li > span:first-child {
   color: var(--brand);
-  font-family: var(--font-mono);
-  font-size: 0.66rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.07em;
+  letter-spacing: 0;
 }
 
 .field-manual__install .installation-terminal {
@@ -319,10 +319,10 @@
   margin: 0 0 0.65rem;
   color: var(--text-muted);
   font-family: var(--font-mono);
-  font-size: 0.64rem;
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .field-manual__verify {

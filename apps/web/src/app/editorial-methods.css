@@ -45,11 +45,11 @@
 .method-archive__search > span,
 .method-archive__select > span {
   color: var(--text-muted);
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .method-archive__search input {
@@ -108,11 +108,11 @@
   position: relative;
   flex: none;
   padding: 0.45rem 0.6rem;
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.045em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
   transition: color 220ms var(--ease-editorial), background-color 220ms var(--ease-editorial);
 }
 
@@ -167,7 +167,7 @@
   border-radius: 0;
   background-color: var(--surface);
   color: var(--text);
-  font-size: 0.78rem;
+  font-size: 0.84rem;
   font-weight: 650;
   transition: border-color 220ms var(--ease-editorial);
 }
@@ -195,11 +195,11 @@
 
 .method-archive__summary strong,
 .method-archive__summary button {
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.055em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .method-archive__summary strong {
@@ -287,11 +287,11 @@
 .method-row__category,
 .method-row__meta,
 .method-row__benefit span {
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.065em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .method-row__index {
@@ -344,7 +344,7 @@
 
 .method-row__benefit span {
   color: var(--text-muted);
-  font-size: 0.62rem;
+  font-size: 0.84rem;
 }
 
 .method-row__meta {
@@ -475,7 +475,7 @@
   }
 
   .method-row__meta {
-    font-size: 0.62rem;
+    font-size: 0.84rem;
   }
 }
 

@@ -15,11 +15,11 @@
 .pack-blueprint__bundle-copy > p {
   margin: 0;
   color: var(--brand);
-  font-family: var(--font-mono);
-  font-size: 0.65rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 700;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .pack-blueprint__bundle-copy strong {
@@ -36,10 +36,10 @@
   display: block;
   margin-top: 0.85rem;
   color: var(--text-muted);
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 650;
-  letter-spacing: 0.035em;
+  letter-spacing: 0;
 }
 
 .pack-blueprint__bundle-action {
@@ -51,12 +51,12 @@
   padding: 1rem 1.15rem;
   border: 1px solid var(--control-border);
   color: var(--text);
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-family: var(--font-instrument);
+  font-size: 0.84rem;
   font-weight: 750;
-  letter-spacing: 0.055em;
+  letter-spacing: 0;
   text-decoration: none;
-  text-transform: uppercase;
+  text-transform: none;
   transition:
     border-color 220ms var(--ease-editorial),
     background-color 220ms var(--ease-editorial),

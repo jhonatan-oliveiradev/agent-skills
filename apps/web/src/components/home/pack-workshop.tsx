@@ -3,6 +3,7 @@
 import gsap from "gsap";
 import { useEffect, useId, useRef, useState } from "react";
 import type { Locale } from "@/lib/locales";
+import { ButtonPlate, ExposurePlate, TemplePlate } from "./pack-plates";
 
 const workshop = {
   "pt-BR": {
@@ -14,6 +15,7 @@ const workshop = {
       output: "Componente pronto para revisão.",
       states: ["Padrão", "Foco", "Carregando"],
       action: "Continuar",
+      notes: ["Rótulo", "Superfície", "Anel de foco", "Área de toque", "Grade de 8 px"],
     },
     motion: {
       title: "Uma transição em três tempos",
@@ -35,6 +37,7 @@ const workshop = {
       output: "A component ready for review.",
       states: ["Default", "Focus", "Loading"],
       action: "Continue",
+      notes: ["Label", "Surface", "Focus ring", "Touch target", "8 px grid"],
     },
     motion: {
       title: "A transition in three beats",
@@ -55,19 +58,22 @@ function FrontendSpecimen({ copy }: { copy: PackCopy["frontend"] }) {
   const [state, setState] = useState(1);
   return <>
     <figcaption>{copy.title}</figcaption>
+    <ButtonPlate state={state} action={copy.action} notes={copy.notes} />
     <dl className="pack-workshop__path">
       {[copy.brief, copy.method, copy.output].map((entry, i) => (
         <div key={entry}><dt>{copy.steps[i]}</dt><dd>{entry}</dd></div>
       ))}
     </dl>
-    <div className="pack-workshop__choices">
-      {copy.states.map((label, i) => (
-        <button type="button" key={label} aria-pressed={state === i} onClick={() => setState(i)}>{label}</button>
-      ))}
-    </div>
-    <div className="pack-workshop__button-sample" data-specimen-state={state} role="status">
-      {state === 2 ? copy.states[2] : copy.action}
-      {state === 2 && <i aria-hidden="true" />}
+    <div className="pack-workshop__controls">
+      <div className="pack-workshop__choices">
+        {copy.states.map((label, i) => (
+          <button type="button" key={label} aria-pressed={state === i} onClick={() => setState(i)}>{label}</button>
+        ))}
+      </div>
+      <div className="pack-workshop__button-sample" data-specimen-state={state} role="status">
+        {state === 2 ? copy.states[2] : copy.action}
+        {state === 2 && <i aria-hidden="true" />}
+      </div>
     </div>
   </>;
 }
@@ -109,16 +115,10 @@ function MotionSpecimen({ copy }: { copy: PackCopy["motion"] }) {
       onUpdate: () => setProgress(playhead.progress), onComplete: () => setPlaying(false),
     });
   }
-  const y = 67 - 56 * (3 * progress ** 2 - 2 * progress ** 3);
   return <>
     <figcaption>{copy.title}</figcaption>
-    <div>
-      <svg className="pack-workshop__curve" viewBox="0 0 240 78" fill="none" aria-hidden="true">
-        <path className="pack-workshop__axis" d="M10 11v56h220M10 39h220" />
-        <path className="pack-workshop__trace" d="M10 67C83.33 67 156.67 11 230 11" />
-        <line className="pack-workshop__axis" x1={10 + 220 * progress} x2={10 + 220 * progress} y1={y} y2="67" />
-        <circle className="pack-workshop__point" cx={10 + 220 * progress} cy={y} r="4" />
-      </svg>
+    <ExposurePlate progress={progress} />
+    <div className="pack-workshop__controls">
       <div className="pack-workshop__scrub">
         <button type="button" onClick={play}>{playing ? copy.stop : copy.play}</button>
         <label className="sr-only" htmlFor={id}>{copy.timeline}</label>
@@ -128,8 +128,8 @@ function MotionSpecimen({ copy }: { copy: PackCopy["motion"] }) {
           setProgress(Number(event.currentTarget.value) / 100);
         }} />
       </div>
+      <p className="pack-workshop__note">{copy.outcome}</p>
     </div>
-    <p className="pack-workshop__note">{copy.outcome}</p>
   </>;
 }
 
@@ -137,15 +137,18 @@ function AccessSpecimen({ copy }: { copy: PackCopy["security"] }) {
   const [actor, setActor] = useState(0);
   return <>
     <figcaption>{copy.title}</figcaption>
+    <TemplePlate allowed={actor === 0} notes={copy.rows.map(([kind]) => kind)} />
     <dl className="pack-workshop__path">
       {copy.rows.map(([kind, text]) => <div key={kind}><dt>{kind}</dt><dd>{text}</dd></div>)}
     </dl>
-    <div className="pack-workshop__choices">
-      {copy.actors.map((label, i) => (
-        <button type="button" key={label} aria-pressed={actor === i} onClick={() => setActor(i)}>{label}</button>
-      ))}
+    <div className="pack-workshop__controls">
+      <div className="pack-workshop__choices">
+        {copy.actors.map((label, i) => (
+          <button type="button" key={label} aria-pressed={actor === i} onClick={() => setActor(i)}>{label}</button>
+        ))}
+      </div>
+      <p className="pack-workshop__access" role="status">{copy.result[actor]}</p>
     </div>
-    <p className="pack-workshop__access" role="status">{copy.result[actor]}</p>
   </>;
 }
 
@@ -153,7 +156,7 @@ export function PackWorkshop({ slug, locale }: Readonly<{ slug: string; locale: 
   const copy = workshop[locale];
   return (
     <figure className="pack-workshop">
-      <div className="pack-workshop__specimen">
+      <div className="pack-workshop__specimen" data-plate={slug}>
         {slug === "frontend-product" ? <FrontendSpecimen copy={copy.frontend} />
           : slug === "motion" ? <MotionSpecimen copy={copy.motion} />
           : <AccessSpecimen copy={copy.security} />}

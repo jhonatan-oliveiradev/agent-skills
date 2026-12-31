@@ -29,6 +29,7 @@ export default async function PacksPage({ params }: PageProps) {
     <article className="shell packs-page editorial-packs-page" data-pack-archive-page>
       <EditorialPageHero
         className="editorial-packs-page__hero"
+        art={{ figure: "stone", ground: "cloth" }}
         eyebrow={copy.archiveLabel}
         title={copy.archiveTitle}
         summary={copy.archiveSummary}

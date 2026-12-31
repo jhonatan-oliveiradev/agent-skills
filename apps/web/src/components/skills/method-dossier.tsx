@@ -1,3 +1,4 @@
+import { RouteArt } from "@/components/editorial/route-art";
 import type { Route } from "next";
 import Link from "next/link";
 import { Fragment } from "react";
@@ -120,6 +121,7 @@ export function MethodDossier({
       </Link>
 
       <header className="method-dossier__hero" data-method-dossier="hero">
+        <RouteArt figure="veil" ground="blue" />
         <div className="method-dossier__hero-grid">
           <div className="method-dossier__ordinal" aria-hidden="true">
             {ordinal}

@@ -30,7 +30,7 @@ export function CinemaMotion() {
     const root = document.querySelector<HTMLElement>(".sg");
     const header = document.querySelector<HTMLElement>(".site-header");
     if (!root || !header) return;
-    const surfaces = Array.from(document.querySelectorAll<HTMLElement>(".sg [data-tone], .ocean-footer"));
+    const surfaces = Array.from(document.querySelectorAll<HTMLElement>(".sg [data-tone], .shore"));
     let frame = 0;
     let scene: HTMLElement | undefined;
     const sync = () => {
@@ -43,11 +43,12 @@ export function CinemaMotion() {
       });
       if (!current) return;
       scene = current;
-      header.dataset.productTone = current.dataset.tone === "light" ? "sg-light" : "sg-dark";
+      const night = current.matches(".shore") && document.documentElement.classList.contains("dark");
+      header.dataset.productTone = current.dataset.tone === "light" && !night ? "sg-light" : "sg-dark";
       const bounds = current.getBoundingClientRect();
       const held = root.dataset.cinema === "on" && current.hasAttribute("data-stage") && bounds.bottom >= window.innerHeight - 1;
       // Pictures and gradients cannot be matched by a flat bar, so text passing beneath is softened instead.
-      const pictured = current.matches(".sg-hero, .sg-finale, .ocean-footer");
+      const pictured = current.matches(".sg-hero, .sg-finale");
       const resting = current.matches(".sg-hero") ? held || bounds.top > -80 : bounds.top > -24;
       header.toggleAttribute("data-veil", pictured && !resting);
       header.style.setProperty("--sg-header", held || pictured ? "transparent" : getComputedStyle(current).backgroundColor);
