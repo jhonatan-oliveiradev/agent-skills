@@ -36,3 +36,14 @@ test("procedural 3D pack engravings have complete sources and compact paletted d
     assert.ok(bytes > 5000 && bytes <= 150_000, `${pack} uses ${bytes} bytes`);
   }
 });
+
+test("catalog hover glow fades on every edge and artwork composites onto the theme", () => {
+  const editorial = readFileSync(join(root, "apps/web/src/app/editorial-packs.css"), "utf8");
+  const engraving = readFileSync(join(root, "apps/web/src/components/packs/pack-engraving.css"), "utf8");
+  assert.match(editorial, /\.pack-dossier__link::before\s*\{[^}]*radial-gradient\(ellipse closest-side at 35% 48%[\s\S]*?transparent 100%\)/);
+  assert.match(editorial, /\.pack-dossier__link\s*\{[^}]*overflow:\s*visible/);
+  assert.match(engraving, /\.pack-engraving\s*\{[^}]*background:\s*transparent/);
+  assert.match(engraving, /\.pack-dossier__link > \.pack-engraving--catalog\s*\{[^}]*padding:\s*clamp\([^}]*background:\s*transparent/);
+  assert.match(engraving, /\.pack-dossier__link > \.pack-engraving--catalog \.pack-engraving__stage\s*\{[^}]*margin-inline:\s*auto;[^}]*width:\s*min\(100%, 760px\)/);
+  assert.doesNotMatch(engraving, /width:\s*14[0-9]%|margin-left:\s*-43%|\.pack-engraving--catalog::after/);
+});

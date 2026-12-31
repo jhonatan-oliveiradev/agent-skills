@@ -4,7 +4,7 @@
   position: relative;
   overflow: clip;
   isolation: isolate;
-  background: #101011;
+  background: transparent;
   pointer-events: none;
 }
 .pack-engraving__stage {
@@ -27,7 +27,7 @@
 .pack-engraving--hero {
   position: absolute;
   inset: 40rem 0 0;
-  background: #101011;
+  background: transparent;
 }
 .pack-engraving--hero .pack-engraving__stage {
   position: absolute;
@@ -46,20 +46,15 @@
   grid-column: 2 / -1;
   min-width: 0;
   min-height: clamp(13rem, 22vw, 24rem);
-  border: 1px solid #eee2;
-  background: #101011;
+  border: 0;
+  background: transparent;
 }
 .pack-engraving--catalog .pack-engraving__stage {
-  margin-left: auto;
+  margin-inline: auto;
   width: min(100%, 760px);
-  min-height: 100%;
+  min-height: 0;
 }
-.pack-engraving--catalog::after {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(90deg,#101011 0%,transparent 35%);
-  content: "";
-}
+
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
   .pack-dossier__link:hover .pack-engraving__plate[data-depth="back"],
   .pack-blueprint__hero:hover .pack-engraving__plate[data-depth="back"] { transform: translate(-1px,-1px); }
@@ -86,7 +81,7 @@
 @media (max-width: 44rem) {
   .pack-engraving--catalog { grid-column: 1 / -1; min-height: 0; }
   .pack-engraving--catalog .pack-engraving__stage { width: 100%; min-height: 0; }
-  .pack-engraving--catalog::after { background: none; }
+
 }
 @media (prefers-reduced-motion: reduce) {
   .pack-engraving__plate { transition: none !important; transform: none !important; }
@@ -122,20 +117,23 @@
   display: grid;
   align-items: center;
   min-height: 0;
-  background: #101011;
+  padding: clamp(0.75rem, 1.4vw, 1.5rem);
+  box-sizing: border-box;
+  background: transparent;
 }
 .pack-dossier__link > .pack-engraving--catalog .pack-engraving__stage {
-  margin-left: -43%;
-  width: 143%;
+  /* Keep the complete silhouette and room for the subtle depth motion. */
+  margin-inline: auto;
+  width: min(100%, 760px);
   min-height: 0;
 }
-.pack-dossier__link > .pack-engraving--catalog::after { background: none; }
+
 @media (max-width: 60rem) {
   .pack-dossier__link:has(> .pack-engraving--catalog) { grid-template-columns: clamp(2.25rem, 6vw, 4.5rem) minmax(0, 1fr); grid-template-rows: auto auto auto auto; min-height: 0; }
   .pack-dossier__link > .pack-engraving--catalog { grid-column: 2; grid-row: 2; }
   .pack-dossier__link:has(> .pack-engraving--catalog) .pack-dossier__composition { grid-column: 2; grid-row: 3; }
   .pack-dossier__link:has(> .pack-engraving--catalog) .pack-dossier__action { grid-column: 2; grid-row: 4; }
-  .pack-dossier__link > .pack-engraving--catalog .pack-engraving__stage { width: 120%; margin-left: -20%; }
+  .pack-dossier__link > .pack-engraving--catalog .pack-engraving__stage { width: 100%; margin-inline: auto; }
   #main-content .pack-blueprint__hero:has(> .route-art[data-figure="pack-engraving"]) h1 { max-width: 100%; font-size: clamp(2.1rem, 9vw, 4.7rem); }
 }
 @media (max-width: 44rem) {
