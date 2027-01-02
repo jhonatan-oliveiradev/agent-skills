@@ -42,8 +42,7 @@
   align-content: start;
 }
 
-.method-archive__search > span,
-.method-archive__select > span {
+.method-archive__search > span {
   color: var(--text-muted);
   font-family: var(--font-instrument);
   font-size: 0.84rem;
@@ -151,36 +150,6 @@
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0.75rem;
-}
-
-.method-archive__select {
-  display: grid;
-  gap: 0.4rem;
-}
-
-.method-archive__select select {
-  width: 100%;
-  min-height: 2.45rem;
-  box-sizing: border-box;
-  border: 0;
-  border-bottom: 1px solid var(--border);
-  border-radius: 0;
-  background-color: var(--surface);
-  color: var(--text);
-  font-size: 0.84rem;
-  font-weight: 650;
-  transition: border-color 220ms var(--ease-editorial);
-}
-
-.method-archive__select option {
-  background-color: var(--surface);
-  color: var(--text);
-}
-
-.method-archive__select select:hover,
-.method-archive__select select:focus-visible {
-  border-bottom-color: var(--brand);
-  outline: 0;
 }
 
 .method-archive__summary {
@@ -442,17 +411,11 @@
   }
 
   .method-archive__secondary-filters {
-    display: flex;
-    gap: 0.75rem;
-    overflow-x: auto;
-    padding-bottom: 0.35rem;
-    overscroll-behavior-inline: contain;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
   }
 
-  .method-archive__select {
-    min-width: 10.5rem;
-    flex: 1 0 10.5rem;
-  }
+
 
   .method-row__link {
     min-height: auto;
@@ -483,7 +446,6 @@
   .method-archive__search input,
   .method-archive__categories button,
   .method-archive__categories button::after,
-  .method-archive__select select,
   .method-archive__summary button,
   .method-row__link::before,
   .method-row__link::after,
@@ -501,5 +463,134 @@
   .method-row__link:hover .method-row__arrow,
   .method-row__link:focus-visible .method-row__arrow {
     transform: none;
+  }
+}
+
+/* Agent Skills catalog controls. Public Radix Select, with existing Studio tokens. */
+.catalog-filter {
+  display: grid;
+  min-width: 0;
+  gap: 8px;
+}
+
+.catalog-filter > label {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  font-weight: 650;
+}
+
+.catalog-filter__trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  box-sizing: border-box;
+  padding: 8px 12px;
+  border: 1px solid var(--control-border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  text-align: left;
+  font-size: 0.84rem;
+  font-weight: 650;
+  cursor: pointer;
+  transition: border-color var(--motion-feedback), background-color var(--motion-feedback);
+}
+
+.catalog-filter__trigger > span:first-child {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.catalog-filter__trigger:hover,
+.catalog-filter__trigger[data-state="open"] {
+  border-color: var(--brand);
+  background: var(--surface-elevated);
+}
+
+.catalog-filter__trigger:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.catalog-filter__chevron {
+  flex-shrink: 0;
+  color: var(--text-muted);
+  transition: transform var(--motion-feedback);
+}
+
+.catalog-filter__trigger[data-state="open"] .catalog-filter__chevron {
+  transform: rotate(180deg);
+}
+
+.catalog-filter__menu {
+  z-index: 100;
+  width: var(--radix-select-trigger-width);
+  max-width: var(--radix-select-content-available-width);
+  max-height: min(360px, var(--radix-select-content-available-height));
+  box-sizing: border-box;
+  overflow: hidden;
+  padding: 4px;
+  border: 1px solid var(--control-border);
+  border-radius: 12px;
+  background: var(--surface-elevated);
+  color: var(--text);
+  font-family: var(--font-instrument);
+  box-shadow: 0 12px 32px rgb(0 0 0 / 22%);
+}
+
+.catalog-filter__viewport {
+  min-width: 0;
+}
+
+.catalog-filter__option {
+  display: flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  box-sizing: border-box;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+.catalog-filter__option[data-highlighted] {
+  outline: 2px solid var(--focus);
+  outline-offset: -2px;
+  background: var(--surface);
+}
+
+.catalog-filter__option[data-state="checked"] {
+  color: var(--brand);
+  font-weight: 700;
+}
+
+.catalog-filter__indicator {
+  flex-shrink: 0;
+  color: var(--brand);
+}
+
+.catalog-filter__scroll {
+  display: flex;
+  min-height: 32px;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  background: var(--surface-elevated);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .catalog-filter__trigger,
+  .catalog-filter__chevron {
+    transition: none;
   }
 }

@@ -9,6 +9,7 @@ import {
   type SkillFilters,
 } from "@/lib/skill-filters";
 import { MethodRow } from "./method-row";
+import { CatalogFilterSelect } from "./catalog-filter-select";
 
 interface FilterOption {
   readonly value: string;
@@ -65,17 +66,13 @@ export function MethodArchive({
     values: readonly FilterOption[],
   ) {
     return (
-      <label className="method-archive__select">
-        <span>{label}</span>
-        <select value={filters[key]} onChange={(event) => updateFilter(key, event.target.value)}>
-          <option value="">{copy.all}</option>
-          {values.map((option) => (
-            <option key={option.value} value={option.value}>
-              {option.label}
-            </option>
-          ))}
-        </select>
-      </label>
+      <CatalogFilterSelect
+        label={label}
+        allLabel={copy.all}
+        value={filters[key]}
+        options={values}
+        onValueChange={(value) => updateFilter(key, value)}
+      />
     );
   }
 
