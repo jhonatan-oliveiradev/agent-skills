@@ -1,0 +1,69 @@
+{
+  "$schema": "../schemas/skill.schema.json",
+  "slug": "reviewing-editorial-quality",
+  "category": "strata-editorial-engine",
+  "packs": [
+    "strata-editorial-engine"
+  ],
+  "maturity": "beta",
+  "difficulty": "intermediate",
+  "featured": false,
+  "compatibility": {
+    "surfaces": [
+      "chatgpt",
+      "codex"
+    ],
+    "operatingSystems": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "installModes": [
+      "plugin",
+      "filesystem"
+    ]
+  },
+  "tags": [
+    "editorial",
+    "writing",
+    "reviewing"
+  ],
+  "dependencies": [],
+  "relatedSkills": [
+    "researching-editorial-evidence",
+    "editing-for-clarity-and-tone",
+    "optimizing-editorial-discoverability"
+  ],
+  "version": "1.1.0",
+  "updatedAt": "2027-01-02",
+  "locales": {
+    "en": {
+      "displayName": "Reviewing Editorial Quality",
+      "summary": "Apply independent evidence, craft, integrity, packaging and release gates.",
+      "primaryBenefit": "Find blockers before a text is considered ready for review.",
+      "whenToUse": "Reviewing a completed draft or assessing publication readiness.",
+      "whenNotToUse": "Auto-publishing or replacing source research with confidence scores.",
+      "useCases": [
+        "Reviewing a completed draft or assessing publication readiness.",
+        "Flag source gaps and changes in factual qualifiers before delivery"
+      ],
+      "examplePrompts": [
+        "Review this essay for unsupported claims, privacy, structure and publication blockers."
+      ]
+    },
+    "pt-BR": {
+      "displayName": "Revisão de Qualidade Editorial",
+      "summary": "Aplica critérios independentes de evidência, escrita, integridade, apresentação e entrega.",
+      "primaryBenefit": "Identificar bloqueios antes de considerar o texto pronto para revisão.",
+      "whenToUse": "Revisar um rascunho completo ou avaliar a prontidão para publicação.",
+      "whenNotToUse": "Publicar automaticamente ou substituir pesquisa por pontuações.",
+      "useCases": [
+        "Revisar um rascunho completo ou avaliar a prontidão para publicação.",
+        "Sinalizar lacunas de fontes e alterações de ressalvas antes da entrega"
+      ],
+      "examplePrompts": [
+        "Revise este ensaio em busca de afirmações sem suporte, privacidade, estrutura e bloqueios."
+      ]
+    }
+  }
+}

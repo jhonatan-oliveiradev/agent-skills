@@ -1,0 +1,69 @@
+{
+  "$schema": "../schemas/skill.schema.json",
+  "slug": "researching-editorial-evidence",
+  "category": "strata-editorial-engine",
+  "packs": [
+    "strata-editorial-engine"
+  ],
+  "maturity": "beta",
+  "difficulty": "intermediate",
+  "featured": false,
+  "compatibility": {
+    "surfaces": [
+      "chatgpt",
+      "codex"
+    ],
+    "operatingSystems": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "installModes": [
+      "plugin",
+      "filesystem"
+    ]
+  },
+  "tags": [
+    "editorial",
+    "writing",
+    "researching"
+  ],
+  "dependencies": [],
+  "relatedSkills": [
+    "planning-editorial-briefs",
+    "reviewing-editorial-quality",
+    "writing-long-form-editorial"
+  ],
+  "version": "1.1.0",
+  "updatedAt": "2027-01-02",
+  "locales": {
+    "en": {
+      "displayName": "Researching Editorial Evidence",
+      "summary": "Verify claims, source context, versions and uncertainty in a traceable ledger.",
+      "primaryBenefit": "Distinguish verified facts from qualified or unresolved claims.",
+      "whenToUse": "Researching or fact-checking a draft, technical article or analysis.",
+      "whenNotToUse": "Inventing experience or writing promotional prose.",
+      "useCases": [
+        "Researching or fact-checking a draft, technical article or analysis.",
+        "Map contradictory statistics to their source populations"
+      ],
+      "examplePrompts": [
+        "Verify the claims in this technical article against current official documentation."
+      ]
+    },
+    "pt-BR": {
+      "displayName": "Pesquisa e Evidências Editoriais",
+      "summary": "Verifica fatos, contexto das fontes, versões e incertezas num registro rastreável.",
+      "primaryBenefit": "Distinguir fatos verificados de afirmações condicionais ou pendentes.",
+      "whenToUse": "Pesquisar ou verificar fatos de um artigo técnico ou análise.",
+      "whenNotToUse": "Inventar experiências ou redigir textos promocionais.",
+      "useCases": [
+        "Pesquisar ou verificar fatos de um artigo técnico ou análise.",
+        "Relacionar estatísticas contraditórias às respectivas populações"
+      ],
+      "examplePrompts": [
+        "Verifique as afirmações deste artigo técnico com documentação oficial atual."
+      ]
+    }
+  }
+}

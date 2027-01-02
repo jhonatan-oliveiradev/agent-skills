@@ -1,0 +1,70 @@
+{
+  "$schema": "../schemas/skill.schema.json",
+  "slug": "structuring-editorial-ebooks",
+  "category": "strata-editorial-engine",
+  "packs": [
+    "strata-editorial-engine"
+  ],
+  "maturity": "beta",
+  "difficulty": "intermediate",
+  "featured": false,
+  "compatibility": {
+    "surfaces": [
+      "chatgpt",
+      "codex"
+    ],
+    "operatingSystems": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "installModes": [
+      "plugin",
+      "filesystem"
+    ]
+  },
+  "tags": [
+    "editorial",
+    "writing",
+    "structuring"
+  ],
+  "dependencies": [],
+  "relatedSkills": [
+    "planning-editorial-briefs",
+    "researching-editorial-evidence",
+    "writing-long-form-editorial",
+    "reviewing-editorial-quality"
+  ],
+  "version": "1.1.0",
+  "updatedAt": "2027-01-02",
+  "locales": {
+    "en": {
+      "displayName": "Structuring Editorial E-books",
+      "summary": "Evaluate and plan a durable resource with chapter goals, source gaps and rights.",
+      "primaryBenefit": "Expand only when added depth benefits readers.",
+      "whenToUse": "Deciding whether an essay can become a guide, handbook or e-book.",
+      "whenNotToUse": "Automatic manuscript generation or release without approval.",
+      "useCases": [
+        "Deciding whether an essay can become a guide, handbook or e-book.",
+        "Map a technical guide into distinct exercises and chapter goals"
+      ],
+      "examplePrompts": [
+        "Assess whether these three essays deserve an e-book and outline distinct chapters."
+      ]
+    },
+    "pt-BR": {
+      "displayName": "Estruturação de E-books e Guias",
+      "summary": "Avalia e planeja um recurso duradouro com objetivos de capítulos, lacunas e direitos.",
+      "primaryBenefit": "Expandir apenas quando a profundidade adicional beneficia o leitor.",
+      "whenToUse": "Decidir se um ensaio pode virar um guia, manual ou e-book.",
+      "whenNotToUse": "Gerar manuscrito ou publicar automaticamente sem aprovação.",
+      "useCases": [
+        "Decidir se um ensaio pode virar um guia, manual ou e-book.",
+        "Mapear um guia técnico em exercícios e objetivos de capítulos distintos"
+      ],
+      "examplePrompts": [
+        "Avalie se estes três ensaios merecem um e-book e proponha capítulos distintos."
+      ]
+    }
+  }
+}

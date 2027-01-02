@@ -1,0 +1,69 @@
+{
+  "$schema": "../schemas/skill.schema.json",
+  "slug": "writing-long-form-editorial",
+  "category": "strata-editorial-engine",
+  "packs": [
+    "strata-editorial-engine"
+  ],
+  "maturity": "beta",
+  "difficulty": "intermediate",
+  "featured": false,
+  "compatibility": {
+    "surfaces": [
+      "chatgpt",
+      "codex"
+    ],
+    "operatingSystems": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "installModes": [
+      "plugin",
+      "filesystem"
+    ]
+  },
+  "tags": [
+    "editorial",
+    "writing"
+  ],
+  "dependencies": [],
+  "relatedSkills": [
+    "researching-editorial-evidence",
+    "editing-for-clarity-and-tone",
+    "humanizing-generated-prose",
+    "reviewing-editorial-quality"
+  ],
+  "version": "1.1.0",
+  "updatedAt": "2027-01-02",
+  "locales": {
+    "en": {
+      "displayName": "Writing Long-form Editorial",
+      "summary": "Draft deep articles, tutorials, essays and cases from a brief and evidence.",
+      "primaryBenefit": "Deliver useful, natural prose without invented authority.",
+      "whenToUse": "Drafting or substantially restructuring long-form editorial content.",
+      "whenNotToUse": "Product microcopy, social-only captions or isolated sentence edits.",
+      "useCases": [
+        "Drafting or substantially restructuring long-form editorial content.",
+        "Draft a technical tutorial with explicitly untested examples"
+      ],
+      "examplePrompts": [
+        "Write an evidence-backed explainer with practical implications and tradeoffs."
+      ]
+    },
+    "pt-BR": {
+      "displayName": "Redação Editorial de Longa Forma",
+      "summary": "Redige artigos, tutoriais, ensaios e cases aprofundados com pauta e evidências.",
+      "primaryBenefit": "Entregar prosa útil, natural e sem autoridade inventada.",
+      "whenToUse": "Redigir ou reestruturar substancialmente conteúdo editorial longo.",
+      "whenNotToUse": "Microcopy, legendas isoladas ou edições pontuais.",
+      "useCases": [
+        "Redigir ou reestruturar substancialmente conteúdo editorial longo.",
+        "Redigir tutorial técnico com exemplos explicitamente não testados"
+      ],
+      "examplePrompts": [
+        "Escreva um artigo fundamentado com implicações práticas e tradeoffs."
+      ]
+    }
+  }
+}

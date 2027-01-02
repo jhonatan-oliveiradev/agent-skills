@@ -16,6 +16,7 @@ export const illustratedPackSlugs = [
   "project-showcase-launch",
   "quality-testing",
   "social-content-studio",
+  "strata-editorial-engine",
   "writing-communication",
 ] as const;
 const illustratedPacks: ReadonlySet<string> = new Set(illustratedPackSlugs);

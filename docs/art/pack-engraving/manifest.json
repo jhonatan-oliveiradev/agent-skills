@@ -69,6 +69,11 @@
     "mid.png": "30d2b46c61b944871d44678a99ce2629bc316f2095929781bcb8fd77d3d5160b",
     "front.png": "ae337708d81d59a56e8f779ac54ab522f7b0dd0726a71bd98fa565720999040d"
   },
+  "strata-editorial-engine": {
+    "back.png": "0d75dd99c60a250377fe34d46d472e979b11abf1ff9a4fe1eab5b3af1d3982ad",
+    "mid.png": "1891192f88123f9c13e95b822a39894f28b8dabc75438a9f8f80ce69fd003783",
+    "front.png": "1f0102043350ac70f0cdad4524b9ee7519a2e32fc418a5135b977c284b5f9c32"
+  },
   "writing-communication": {
     "back.png": "e44c054a3fb2694110764d5d1105c0d8bb2d9047576d74d7a432a12928223ffc",
     "mid.png": "3e5bbec9b9687c440c9f21823260e5b7829e44ef0e56c16a5c74e9f19982d2a6",

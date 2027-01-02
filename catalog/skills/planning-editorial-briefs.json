@@ -1,0 +1,69 @@
+{
+  "$schema": "../schemas/skill.schema.json",
+  "slug": "planning-editorial-briefs",
+  "category": "strata-editorial-engine",
+  "packs": [
+    "strata-editorial-engine"
+  ],
+  "maturity": "beta",
+  "difficulty": "intermediate",
+  "featured": false,
+  "compatibility": {
+    "surfaces": [
+      "chatgpt",
+      "codex"
+    ],
+    "operatingSystems": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "installModes": [
+      "plugin",
+      "filesystem"
+    ]
+  },
+  "tags": [
+    "editorial",
+    "writing",
+    "planning"
+  ],
+  "dependencies": [],
+  "relatedSkills": [
+    "planning-written-communication",
+    "researching-editorial-evidence",
+    "writing-long-form-editorial"
+  ],
+  "version": "1.1.0",
+  "updatedAt": "2027-01-02",
+  "locales": {
+    "en": {
+      "displayName": "Planning Editorial Briefs",
+      "summary": "Define a reader promise, thesis, genre, outline and evidence needs.",
+      "primaryBenefit": "Give a long-form draft a clear purpose.",
+      "whenToUse": "Planning a research-heavy article or editorial thesis.",
+      "whenNotToUse": "Final captions or isolated marketing copy.",
+      "useCases": [
+        "Planning a research-heavy article or editorial thesis.",
+        "Compare proposed newsletter themes by reader learning intent"
+      ],
+      "examplePrompts": [
+        "Plan an explainer about rollback versus recovery without inventing outage data."
+      ]
+    },
+    "pt-BR": {
+      "displayName": "Planejamento de Pautas e Teses",
+      "summary": "Define a promessa ao leitor, tese, gênero, estrutura e evidências necessárias.",
+      "primaryBenefit": "Dar propósito claro a um texto longo.",
+      "whenToUse": "Planejar um artigo aprofundado ou uma tese editorial.",
+      "whenNotToUse": "Legendas finais ou copy comercial isolada.",
+      "useCases": [
+        "Planejar um artigo aprofundado ou uma tese editorial.",
+        "Comparar temas de newsletter pela intenção de aprendizado"
+      ],
+      "examplePrompts": [
+        "Planeje um artigo sobre rollback e recuperação sem inventar incidentes."
+      ]
+    }
+  }
+}

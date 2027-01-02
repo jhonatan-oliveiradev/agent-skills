@@ -6,7 +6,7 @@
     "en",
     "pt-BR"
   ],
-  "sourceDigest": "e9f6680fb61e12f61d92325a1954ae99185f8a397fb54636fd296106b68f0235",
+  "sourceDigest": "623282f97b7747cbb30b70cde4561d9f9266b92d00b3fa8886086d2f1c8792b0",
   "filters": {
     "categories": [
       "application-security",
@@ -25,6 +25,7 @@
       "product-design",
       "quality-testing",
       "social-content-studio",
+      "strata-editorial-engine",
       "writing-communication"
     ],
     "packs": [
@@ -42,6 +43,7 @@
       "project-showcase-launch",
       "quality-testing",
       "social-content-studio",
+      "strata-editorial-engine",
       "writing-communication"
     ],
     "tags": [
@@ -49,6 +51,7 @@
       "access-control",
       "accessibility",
       "action-combat",
+      "adapting",
       "adr",
       "agent-skills",
       "agents",
@@ -200,6 +203,7 @@
       "observability",
       "open-source",
       "opportunities",
+      "optimizing",
       "orchestration",
       "owasp",
       "ownership",
@@ -242,8 +246,10 @@
       "release-workflow",
       "remotion",
       "rendering",
+      "researching",
       "responsive-design",
       "reusable-processes",
+      "reviewing",
       "rewriting",
       "risk",
       "roadmap",
@@ -272,6 +278,7 @@
       "storytelling",
       "strategy",
       "structure",
+      "structuring",
       "style-frames",
       "supply-chain",
       "tailwind-css",
@@ -348,10 +355,10 @@
     ]
   },
   "counts": {
-    "skills": 78,
+    "skills": 85,
     "packs": {
-      "total": 15,
-      "active": 15,
+      "total": 16,
+      "active": 16,
       "planned": 0
     },
     "categories": {
@@ -371,16 +378,17 @@
       "product-design": 4,
       "quality-testing": 4,
       "social-content-studio": 6,
+      "strata-editorial-engine": 7,
       "writing-communication": 5
     },
     "maturity": {
-      "beta": 60,
+      "beta": 67,
       "stable": 18
     },
     "difficulty": {
       "advanced": 33,
       "beginner": 4,
-      "intermediate": 41
+      "intermediate": 48
     },
     "activePackMembership": {
       "application-security": 4,
@@ -397,10 +405,81 @@
       "project-showcase-launch": 4,
       "quality-testing": 4,
       "social-content-studio": 6,
+      "strata-editorial-engine": 7,
       "writing-communication": 5
     }
   },
   "skills": [
+    {
+      "$schema": "../schemas/skill.schema.json",
+      "slug": "adapting-editorial-content",
+      "category": "strata-editorial-engine",
+      "packs": [
+        "strata-editorial-engine"
+      ],
+      "maturity": "beta",
+      "difficulty": "intermediate",
+      "featured": false,
+      "compatibility": {
+        "surfaces": [
+          "chatgpt",
+          "codex"
+        ],
+        "operatingSystems": [
+          "linux",
+          "macos",
+          "windows"
+        ],
+        "installModes": [
+          "plugin",
+          "filesystem"
+        ]
+      },
+      "tags": [
+        "editorial",
+        "writing",
+        "adapting"
+      ],
+      "dependencies": [],
+      "relatedSkills": [
+        "writing-long-form-editorial",
+        "writing-social-narratives",
+        "writing-social-captions",
+        "writing-conversion-copy"
+      ],
+      "version": "1.1.0",
+      "updatedAt": "2027-01-02",
+      "locales": {
+        "en": {
+          "displayName": "Adapting Editorial Content",
+          "summary": "Turn a reliable source into newsletters and channel-specific handoffs.",
+          "primaryBenefit": "Reuse ideas with distinct value while preserving evidence and voice.",
+          "whenToUse": "Adapting an existing article for newsletter, social, or a short-script brief.",
+          "whenNotToUse": "Writing unrelated campaigns or scheduling without authorization.",
+          "useCases": [
+            "Adapting an existing article for newsletter, social, or a short-script brief.",
+            "Create a relationship-focused email edition without changing source claims"
+          ],
+          "examplePrompts": [
+            "Adapt this article into a valuable newsletter and two distinct social briefs."
+          ]
+        },
+        "pt-BR": {
+          "displayName": "Adaptação de Conteúdo Editorial",
+          "summary": "Transforma uma fonte confiável em newsletters e handoffs próprios de cada canal.",
+          "primaryBenefit": "Reaproveitar ideias com valor distinto preservando evidências e voz.",
+          "whenToUse": "Adaptar artigo para newsletter, redes sociais ou briefing de roteiro.",
+          "whenNotToUse": "Criar campanhas sem relação ou agendar sem autorização.",
+          "useCases": [
+            "Adaptar artigo para newsletter, redes sociais ou briefing de roteiro.",
+            "Criar uma edição de e-mail de relacionamento sem mudar os fatos da fonte"
+          ],
+          "examplePrompts": [
+            "Adapte este artigo para uma newsletter útil e dois briefings sociais distintos."
+          ]
+        }
+      }
+    },
     {
       "$schema": "../schemas/skill.schema.json",
       "slug": "analyzing-change-blast-radius",
@@ -3365,6 +3444,75 @@
     },
     {
       "$schema": "../schemas/skill.schema.json",
+      "slug": "optimizing-editorial-discoverability",
+      "category": "strata-editorial-engine",
+      "packs": [
+        "strata-editorial-engine"
+      ],
+      "maturity": "beta",
+      "difficulty": "intermediate",
+      "featured": false,
+      "compatibility": {
+        "surfaces": [
+          "chatgpt",
+          "codex"
+        ],
+        "operatingSystems": [
+          "linux",
+          "macos",
+          "windows"
+        ],
+        "installModes": [
+          "plugin",
+          "filesystem"
+        ]
+      },
+      "tags": [
+        "editorial",
+        "writing",
+        "optimizing"
+      ],
+      "dependencies": [],
+      "relatedSkills": [
+        "researching-editorial-evidence",
+        "writing-long-form-editorial",
+        "reviewing-editorial-quality"
+      ],
+      "version": "1.1.0",
+      "updatedAt": "2027-01-02",
+      "locales": {
+        "en": {
+          "displayName": "Optimizing Editorial Discoverability",
+          "summary": "Prepare accurate search metadata, answer-friendly structure and link/schema recommendations.",
+          "primaryBenefit": "Improve discoverability without distorted claims or ranking promises.",
+          "whenToUse": "Reviewing article SEO, GEO, AEO or rendered metadata.",
+          "whenNotToUse": "Inventing search demand or manipulating search results.",
+          "useCases": [
+            "Reviewing article SEO, GEO, AEO or rendered metadata.",
+            "Prepare accurate multilingual metadata for real article versions"
+          ],
+          "examplePrompts": [
+            "Audit this article’s title, canonical, heading structure and citation clarity."
+          ]
+        },
+        "pt-BR": {
+          "displayName": "SEO e Descoberta Editorial",
+          "summary": "Prepara metadados precisos, estrutura clara de respostas e recomendações de links/schema.",
+          "primaryBenefit": "Melhorar a descoberta sem distorções ou promessas de ranking.",
+          "whenToUse": "Revisar SEO, GEO, AEO ou metadados de artigos.",
+          "whenNotToUse": "Inventar demanda de pesquisa ou manipular resultados.",
+          "useCases": [
+            "Revisar SEO, GEO, AEO ou metadados de artigos.",
+            "Preparar metadados multilíngues precisos para versões reais de artigos"
+          ],
+          "examplePrompts": [
+            "Audite título, canonical, estrutura de títulos e clareza das citações deste artigo."
+          ]
+        }
+      }
+    },
+    {
+      "$schema": "../schemas/skill.schema.json",
       "slug": "optimizing-frontend-motion-performance",
       "category": "motion",
       "packs": [
@@ -3567,6 +3715,75 @@
           ],
           "examplePrompts": [
             "Use planning-codebase-changes-with-evidence para preparar um briefing com escopo, estado atual, superfícies afetadas, riscos, questões não resolvidas, fatias sugeridas e superfícies de teste. Classifique as afirmações como observadas, inferidas ou não resolvidas e cite cada fonte e localização."
+          ]
+        }
+      }
+    },
+    {
+      "$schema": "../schemas/skill.schema.json",
+      "slug": "planning-editorial-briefs",
+      "category": "strata-editorial-engine",
+      "packs": [
+        "strata-editorial-engine"
+      ],
+      "maturity": "beta",
+      "difficulty": "intermediate",
+      "featured": false,
+      "compatibility": {
+        "surfaces": [
+          "chatgpt",
+          "codex"
+        ],
+        "operatingSystems": [
+          "linux",
+          "macos",
+          "windows"
+        ],
+        "installModes": [
+          "plugin",
+          "filesystem"
+        ]
+      },
+      "tags": [
+        "editorial",
+        "writing",
+        "planning"
+      ],
+      "dependencies": [],
+      "relatedSkills": [
+        "planning-written-communication",
+        "researching-editorial-evidence",
+        "writing-long-form-editorial"
+      ],
+      "version": "1.1.0",
+      "updatedAt": "2027-01-02",
+      "locales": {
+        "en": {
+          "displayName": "Planning Editorial Briefs",
+          "summary": "Define a reader promise, thesis, genre, outline and evidence needs.",
+          "primaryBenefit": "Give a long-form draft a clear purpose.",
+          "whenToUse": "Planning a research-heavy article or editorial thesis.",
+          "whenNotToUse": "Final captions or isolated marketing copy.",
+          "useCases": [
+            "Planning a research-heavy article or editorial thesis.",
+            "Compare proposed newsletter themes by reader learning intent"
+          ],
+          "examplePrompts": [
+            "Plan an explainer about rollback versus recovery without inventing outage data."
+          ]
+        },
+        "pt-BR": {
+          "displayName": "Planejamento de Pautas e Teses",
+          "summary": "Define a promessa ao leitor, tese, gênero, estrutura e evidências necessárias.",
+          "primaryBenefit": "Dar propósito claro a um texto longo.",
+          "whenToUse": "Planejar um artigo aprofundado ou uma tese editorial.",
+          "whenNotToUse": "Legendas finais ou copy comercial isolada.",
+          "useCases": [
+            "Planejar um artigo aprofundado ou uma tese editorial.",
+            "Comparar temas de newsletter pela intenção de aprendizado"
+          ],
+          "examplePrompts": [
+            "Planeje um artigo sobre rollback e recuperação sem inventar incidentes."
           ]
         }
       }
@@ -4294,6 +4511,75 @@
     },
     {
       "$schema": "../schemas/skill.schema.json",
+      "slug": "researching-editorial-evidence",
+      "category": "strata-editorial-engine",
+      "packs": [
+        "strata-editorial-engine"
+      ],
+      "maturity": "beta",
+      "difficulty": "intermediate",
+      "featured": false,
+      "compatibility": {
+        "surfaces": [
+          "chatgpt",
+          "codex"
+        ],
+        "operatingSystems": [
+          "linux",
+          "macos",
+          "windows"
+        ],
+        "installModes": [
+          "plugin",
+          "filesystem"
+        ]
+      },
+      "tags": [
+        "editorial",
+        "writing",
+        "researching"
+      ],
+      "dependencies": [],
+      "relatedSkills": [
+        "planning-editorial-briefs",
+        "reviewing-editorial-quality",
+        "writing-long-form-editorial"
+      ],
+      "version": "1.1.0",
+      "updatedAt": "2027-01-02",
+      "locales": {
+        "en": {
+          "displayName": "Researching Editorial Evidence",
+          "summary": "Verify claims, source context, versions and uncertainty in a traceable ledger.",
+          "primaryBenefit": "Distinguish verified facts from qualified or unresolved claims.",
+          "whenToUse": "Researching or fact-checking a draft, technical article or analysis.",
+          "whenNotToUse": "Inventing experience or writing promotional prose.",
+          "useCases": [
+            "Researching or fact-checking a draft, technical article or analysis.",
+            "Map contradictory statistics to their source populations"
+          ],
+          "examplePrompts": [
+            "Verify the claims in this technical article against current official documentation."
+          ]
+        },
+        "pt-BR": {
+          "displayName": "Pesquisa e Evidências Editoriais",
+          "summary": "Verifica fatos, contexto das fontes, versões e incertezas num registro rastreável.",
+          "primaryBenefit": "Distinguir fatos verificados de afirmações condicionais ou pendentes.",
+          "whenToUse": "Pesquisar ou verificar fatos de um artigo técnico ou análise.",
+          "whenNotToUse": "Inventar experiências ou redigir textos promocionais.",
+          "useCases": [
+            "Pesquisar ou verificar fatos de um artigo técnico ou análise.",
+            "Relacionar estatísticas contraditórias às respectivas populações"
+          ],
+          "examplePrompts": [
+            "Verifique as afirmações deste artigo técnico com documentação oficial atual."
+          ]
+        }
+      }
+    },
+    {
+      "$schema": "../schemas/skill.schema.json",
       "slug": "reviewing-api-security",
       "category": "application-security",
       "packs": [
@@ -4430,6 +4716,75 @@
           ],
           "examplePrompts": [
             "Use reviewing-apple-platform-interfaces para revisar esta tela iOS em React Native pelas diretrizes atuais da Apple e priorizar correções verificáveis."
+          ]
+        }
+      }
+    },
+    {
+      "$schema": "../schemas/skill.schema.json",
+      "slug": "reviewing-editorial-quality",
+      "category": "strata-editorial-engine",
+      "packs": [
+        "strata-editorial-engine"
+      ],
+      "maturity": "beta",
+      "difficulty": "intermediate",
+      "featured": false,
+      "compatibility": {
+        "surfaces": [
+          "chatgpt",
+          "codex"
+        ],
+        "operatingSystems": [
+          "linux",
+          "macos",
+          "windows"
+        ],
+        "installModes": [
+          "plugin",
+          "filesystem"
+        ]
+      },
+      "tags": [
+        "editorial",
+        "writing",
+        "reviewing"
+      ],
+      "dependencies": [],
+      "relatedSkills": [
+        "researching-editorial-evidence",
+        "editing-for-clarity-and-tone",
+        "optimizing-editorial-discoverability"
+      ],
+      "version": "1.1.0",
+      "updatedAt": "2027-01-02",
+      "locales": {
+        "en": {
+          "displayName": "Reviewing Editorial Quality",
+          "summary": "Apply independent evidence, craft, integrity, packaging and release gates.",
+          "primaryBenefit": "Find blockers before a text is considered ready for review.",
+          "whenToUse": "Reviewing a completed draft or assessing publication readiness.",
+          "whenNotToUse": "Auto-publishing or replacing source research with confidence scores.",
+          "useCases": [
+            "Reviewing a completed draft or assessing publication readiness.",
+            "Flag source gaps and changes in factual qualifiers before delivery"
+          ],
+          "examplePrompts": [
+            "Review this essay for unsupported claims, privacy, structure and publication blockers."
+          ]
+        },
+        "pt-BR": {
+          "displayName": "Revisão de Qualidade Editorial",
+          "summary": "Aplica critérios independentes de evidência, escrita, integridade, apresentação e entrega.",
+          "primaryBenefit": "Identificar bloqueios antes de considerar o texto pronto para revisão.",
+          "whenToUse": "Revisar um rascunho completo ou avaliar a prontidão para publicação.",
+          "whenNotToUse": "Publicar automaticamente ou substituir pesquisa por pontuações.",
+          "useCases": [
+            "Revisar um rascunho completo ou avaliar a prontidão para publicação.",
+            "Sinalizar lacunas de fontes e alterações de ressalvas antes da entrega"
+          ],
+          "examplePrompts": [
+            "Revise este ensaio em busca de afirmações sem suporte, privacidade, estrutura e bloqueios."
           ]
         }
       }
@@ -4940,6 +5295,76 @@
           ],
           "examplePrompts": [
             "Desenvolva storyboard, dois style frames e uma proposta de teaser de oito segundos para este roteiro aprovado; pare antes do master."
+          ]
+        }
+      }
+    },
+    {
+      "$schema": "../schemas/skill.schema.json",
+      "slug": "structuring-editorial-ebooks",
+      "category": "strata-editorial-engine",
+      "packs": [
+        "strata-editorial-engine"
+      ],
+      "maturity": "beta",
+      "difficulty": "intermediate",
+      "featured": false,
+      "compatibility": {
+        "surfaces": [
+          "chatgpt",
+          "codex"
+        ],
+        "operatingSystems": [
+          "linux",
+          "macos",
+          "windows"
+        ],
+        "installModes": [
+          "plugin",
+          "filesystem"
+        ]
+      },
+      "tags": [
+        "editorial",
+        "writing",
+        "structuring"
+      ],
+      "dependencies": [],
+      "relatedSkills": [
+        "planning-editorial-briefs",
+        "researching-editorial-evidence",
+        "writing-long-form-editorial",
+        "reviewing-editorial-quality"
+      ],
+      "version": "1.1.0",
+      "updatedAt": "2027-01-02",
+      "locales": {
+        "en": {
+          "displayName": "Structuring Editorial E-books",
+          "summary": "Evaluate and plan a durable resource with chapter goals, source gaps and rights.",
+          "primaryBenefit": "Expand only when added depth benefits readers.",
+          "whenToUse": "Deciding whether an essay can become a guide, handbook or e-book.",
+          "whenNotToUse": "Automatic manuscript generation or release without approval.",
+          "useCases": [
+            "Deciding whether an essay can become a guide, handbook or e-book.",
+            "Map a technical guide into distinct exercises and chapter goals"
+          ],
+          "examplePrompts": [
+            "Assess whether these three essays deserve an e-book and outline distinct chapters."
+          ]
+        },
+        "pt-BR": {
+          "displayName": "Estruturação de E-books e Guias",
+          "summary": "Avalia e planeja um recurso duradouro com objetivos de capítulos, lacunas e direitos.",
+          "primaryBenefit": "Expandir apenas quando a profundidade adicional beneficia o leitor.",
+          "whenToUse": "Decidir se um ensaio pode virar um guia, manual ou e-book.",
+          "whenNotToUse": "Gerar manuscrito ou publicar automaticamente sem aprovação.",
+          "useCases": [
+            "Decidir se um ensaio pode virar um guia, manual ou e-book.",
+            "Mapear um guia técnico em exercícios e objetivos de capítulos distintos"
+          ],
+          "examplePrompts": [
+            "Avalie se estes três ensaios merecem um e-book e proponha capítulos distintos."
           ]
         }
       }
@@ -5714,6 +6139,75 @@
           ],
           "examplePrompts": [
             "Use writing-effective-technical-handoffs para registrar o estado verificado deste trabalho para que uma sessão sem contexto possa continuar do próximo passo exato."
+          ]
+        }
+      }
+    },
+    {
+      "$schema": "../schemas/skill.schema.json",
+      "slug": "writing-long-form-editorial",
+      "category": "strata-editorial-engine",
+      "packs": [
+        "strata-editorial-engine"
+      ],
+      "maturity": "beta",
+      "difficulty": "intermediate",
+      "featured": false,
+      "compatibility": {
+        "surfaces": [
+          "chatgpt",
+          "codex"
+        ],
+        "operatingSystems": [
+          "linux",
+          "macos",
+          "windows"
+        ],
+        "installModes": [
+          "plugin",
+          "filesystem"
+        ]
+      },
+      "tags": [
+        "editorial",
+        "writing"
+      ],
+      "dependencies": [],
+      "relatedSkills": [
+        "researching-editorial-evidence",
+        "editing-for-clarity-and-tone",
+        "humanizing-generated-prose",
+        "reviewing-editorial-quality"
+      ],
+      "version": "1.1.0",
+      "updatedAt": "2027-01-02",
+      "locales": {
+        "en": {
+          "displayName": "Writing Long-form Editorial",
+          "summary": "Draft deep articles, tutorials, essays and cases from a brief and evidence.",
+          "primaryBenefit": "Deliver useful, natural prose without invented authority.",
+          "whenToUse": "Drafting or substantially restructuring long-form editorial content.",
+          "whenNotToUse": "Product microcopy, social-only captions or isolated sentence edits.",
+          "useCases": [
+            "Drafting or substantially restructuring long-form editorial content.",
+            "Draft a technical tutorial with explicitly untested examples"
+          ],
+          "examplePrompts": [
+            "Write an evidence-backed explainer with practical implications and tradeoffs."
+          ]
+        },
+        "pt-BR": {
+          "displayName": "Redação Editorial de Longa Forma",
+          "summary": "Redige artigos, tutoriais, ensaios e cases aprofundados com pauta e evidências.",
+          "primaryBenefit": "Entregar prosa útil, natural e sem autoridade inventada.",
+          "whenToUse": "Redigir ou reestruturar substancialmente conteúdo editorial longo.",
+          "whenNotToUse": "Microcopy, legendas isoladas ou edições pontuais.",
+          "useCases": [
+            "Redigir ou reestruturar substancialmente conteúdo editorial longo.",
+            "Redigir tutorial técnico com exemplos explicitamente não testados"
+          ],
+          "examplePrompts": [
+            "Escreva um artigo fundamentado com implicações práticas e tradeoffs."
           ]
         }
       }
@@ -7380,6 +7874,137 @@
           "summary": {
             "en": "Uses version-specific editorial, accessibility, privacy and rights gates before social distribution.",
             "pt-BR": "Aplica etapas de verificação editorial, acessibilidade, privacidade e direitos por versão antes da distribuição."
+          },
+          "difficulty": "intermediate",
+          "maturity": "beta"
+        }
+      ]
+    },
+    {
+      "slug": "strata-editorial-engine",
+      "status": "active",
+      "featured": false,
+      "color": "amber",
+      "version": "1.1.0",
+      "locales": {
+        "en": {
+          "name": "STRATA Editorial Engine",
+          "summary": "Research-backed articles, long-form writing, editorial discovery, review, adaptation and e-books.",
+          "description": "An original modular editorial workflow for turning expertise and evidence into useful prose. Use each method independently or combine them from brief to review. Reuse writing and social skills without duplicate dependencies. Publication stays a separate approved action.",
+          "outcomes": [
+            "Define a meaningful editorial thesis and traceable evidence ledger",
+            "Write and refine precise, useful long-form content and discoverability metadata",
+            "Review factual and editorial quality, then adapt reliable source material for newsletters, social briefs or e-books"
+          ]
+        },
+        "pt-BR": {
+          "name": "STRATA Editorial Engine",
+          "summary": "Artigos fundamentados, redação longa, descoberta editorial, revisão, adaptação e e-books.",
+          "description": "Um fluxo editorial original e modular para transformar conhecimento e evidências em prosa útil. Invoque os métodos individualmente ou combine-os da pauta à revisão. Reutilize skills de escrita e conteúdo social sem dependências duplicadas. Publicação permanece uma ação aprovada separadamente.",
+          "outcomes": [
+            "Definir uma tese editorial relevante e registro de evidências rastreável",
+            "Redigir e refinar conteúdo longo preciso, útil e metadados de descoberta",
+            "Revisar qualidade factual e editorial e adaptar material confiável para newsletters, briefings sociais ou e-books"
+          ]
+        }
+      },
+      "skillSlugs": [
+        "planning-editorial-briefs",
+        "researching-editorial-evidence",
+        "writing-long-form-editorial",
+        "optimizing-editorial-discoverability",
+        "reviewing-editorial-quality",
+        "adapting-editorial-content",
+        "structuring-editorial-ebooks"
+      ],
+      "skills": [
+        {
+          "slug": "planning-editorial-briefs",
+          "displayName": {
+            "en": "Planning Editorial Briefs",
+            "pt-BR": "Planejamento de Pautas e Teses"
+          },
+          "summary": {
+            "en": "Define a reader promise, thesis, genre, outline and evidence needs.",
+            "pt-BR": "Define a promessa ao leitor, tese, gênero, estrutura e evidências necessárias."
+          },
+          "difficulty": "intermediate",
+          "maturity": "beta"
+        },
+        {
+          "slug": "researching-editorial-evidence",
+          "displayName": {
+            "en": "Researching Editorial Evidence",
+            "pt-BR": "Pesquisa e Evidências Editoriais"
+          },
+          "summary": {
+            "en": "Verify claims, source context, versions and uncertainty in a traceable ledger.",
+            "pt-BR": "Verifica fatos, contexto das fontes, versões e incertezas num registro rastreável."
+          },
+          "difficulty": "intermediate",
+          "maturity": "beta"
+        },
+        {
+          "slug": "writing-long-form-editorial",
+          "displayName": {
+            "en": "Writing Long-form Editorial",
+            "pt-BR": "Redação Editorial de Longa Forma"
+          },
+          "summary": {
+            "en": "Draft deep articles, tutorials, essays and cases from a brief and evidence.",
+            "pt-BR": "Redige artigos, tutoriais, ensaios e cases aprofundados com pauta e evidências."
+          },
+          "difficulty": "intermediate",
+          "maturity": "beta"
+        },
+        {
+          "slug": "optimizing-editorial-discoverability",
+          "displayName": {
+            "en": "Optimizing Editorial Discoverability",
+            "pt-BR": "SEO e Descoberta Editorial"
+          },
+          "summary": {
+            "en": "Prepare accurate search metadata, answer-friendly structure and link/schema recommendations.",
+            "pt-BR": "Prepara metadados precisos, estrutura clara de respostas e recomendações de links/schema."
+          },
+          "difficulty": "intermediate",
+          "maturity": "beta"
+        },
+        {
+          "slug": "reviewing-editorial-quality",
+          "displayName": {
+            "en": "Reviewing Editorial Quality",
+            "pt-BR": "Revisão de Qualidade Editorial"
+          },
+          "summary": {
+            "en": "Apply independent evidence, craft, integrity, packaging and release gates.",
+            "pt-BR": "Aplica critérios independentes de evidência, escrita, integridade, apresentação e entrega."
+          },
+          "difficulty": "intermediate",
+          "maturity": "beta"
+        },
+        {
+          "slug": "adapting-editorial-content",
+          "displayName": {
+            "en": "Adapting Editorial Content",
+            "pt-BR": "Adaptação de Conteúdo Editorial"
+          },
+          "summary": {
+            "en": "Turn a reliable source into newsletters and channel-specific handoffs.",
+            "pt-BR": "Transforma uma fonte confiável em newsletters e handoffs próprios de cada canal."
+          },
+          "difficulty": "intermediate",
+          "maturity": "beta"
+        },
+        {
+          "slug": "structuring-editorial-ebooks",
+          "displayName": {
+            "en": "Structuring Editorial E-books",
+            "pt-BR": "Estruturação de E-books e Guias"
+          },
+          "summary": {
+            "en": "Evaluate and plan a durable resource with chapter goals, source gaps and rights.",
+            "pt-BR": "Avalia e planeja um recurso duradouro com objetivos de capítulos, lacunas e direitos."
           },
           "difficulty": "intermediate",
           "maturity": "beta"

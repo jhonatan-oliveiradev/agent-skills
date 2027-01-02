@@ -29,11 +29,11 @@ test("RC1 readiness matrix covers the four public Beta surfaces", async () => {
   }
 });
 
-test("current development catalog exposes 78 skills and 15 active packs", async () => {
+test("current development catalog exposes 85 skills and 16 active packs", async () => {
   const catalog = await readJson("catalog/generated/catalog.json");
 
-  assert.equal(catalog.counts.skills, 78);
-  assert.deepEqual(catalog.counts.packs, { total: 15, active: 15, planned: 0 });
+  assert.equal(catalog.counts.skills, 85);
+  assert.deepEqual(catalog.counts.packs, { total: 16, active: 16, planned: 0 });
 });
 
 test("project-level version owners are synchronized on the 1.1.0 development line", async () => {
