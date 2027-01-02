@@ -38,6 +38,7 @@ interface CatalogSkill {
   readonly relatedSkills: readonly string[];
   readonly version: string;
   readonly updatedAt: string;
+  readonly publishedAt?: string;
   readonly locales: Readonly<Record<Locale, CatalogSkillLocale>>;
 }
 
@@ -48,6 +49,8 @@ interface CatalogPack {
   readonly color: string;
   readonly version: string;
   readonly skillSlugs: readonly string[];
+  readonly publishedAt?: string;
+  readonly updatedAt?: string;
   readonly locales: Readonly<
     Record<
       Locale,
@@ -96,6 +99,8 @@ export interface LocalizedPack {
   readonly summary: string;
   readonly description: string;
   readonly outcomes: readonly string[];
+  readonly publishedAt?: string;
+  readonly updatedAt?: string;
   readonly skills: readonly SkillCatalogItem[];
 }
 
@@ -124,6 +129,8 @@ export function getLocalizedSkills(locale: Locale): readonly SkillCatalogItem[] 
     displayName: skill.locales[locale].displayName,
     summary: skill.locales[locale].summary,
     primaryBenefit: skill.locales[locale].primaryBenefit,
+    publishedAt: skill.publishedAt,
+    updatedAt: skill.updatedAt,
   }));
 }
 
@@ -161,12 +168,17 @@ export function getSkillInstallCommands(slug: string) {
 
 export function getLocalizedPacks(locale: Locale): readonly LocalizedPack[] {
   const skills = getLocalizedSkills(locale);
-  return catalog.packs.map((pack) => ({
+  return [...catalog.packs].sort((a, b) => {
+    if (a.status !== b.status) return a.status === "active" ? -1 : 1;
+    return (b.publishedAt ?? "").localeCompare(a.publishedAt ?? "") || a.slug.localeCompare(b.slug);
+  }).map((pack) => ({
     slug: pack.slug,
     status: pack.status,
     featured: pack.featured,
     color: pack.color,
     version: pack.version,
+    publishedAt: pack.publishedAt,
+    updatedAt: pack.updatedAt,
     ...pack.locales[locale],
     skills: pack.skillSlugs.map((slug) => skills.find((skill) => skill.slug === slug)!),
   }));

@@ -195,3 +195,12 @@ describe("catalog adapter", () => {
     expect(adapter.getPackInstallCommands?.("quality-testing", "planned")).toBeUndefined();
   });
 });
+
+it("lists packs by verified launch timestamp, newest first", () => {
+  const packs = catalogAdapter.getLocalizedPacks("pt-BR");
+  expect(packs[0].slug).toBe("strata-editorial-engine");
+  expect(packs.slice(1,3).map(pack => pack.slug).sort()).toEqual(["cinematic-video-studio", "social-content-studio"]);
+  expect(packs.every(pack => pack.publishedAt)).toBe(true);
+  const dates = packs.map(pack => pack.publishedAt!);
+  expect(dates).toEqual([...dates].sort().reverse());
+});

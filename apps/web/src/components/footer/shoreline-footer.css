@@ -16,7 +16,7 @@ footer.site-footer.shore {
   background: var(--shore-paper);
   font-family: var(--font-instrument);
 }
-.shore__sheet { padding: clamp(4.5rem, 8vw, 8rem) var(--shore-edge) 0; }
+.shore__sheet { position: relative; z-index: 2; padding: clamp(4.5rem, 8vw, 8rem) var(--shore-edge) 0; }
 .shore__line {
   max-width: 21ch;
   margin: 0;
@@ -61,7 +61,7 @@ footer.site-footer.shore {
 .shore__base a:not(.shore__brand) { font-size: .95rem; }
 
 /* One art pixel is one CSS pixel: the dots stay even at any width. */
-.shoreline { position: relative; height: 560px; margin-top: -40px; overflow: clip; }
+.shoreline { position: relative; height: 560px; margin-top: 16px; overflow: clip; }
 .shoreline i { position: absolute; bottom: 0; display: block; background-repeat: no-repeat; image-rendering: pixelated; }
 .shoreline [data-plate="hills"] { inset: auto 0 221px; height: 223px; background-image: url("/shoreline/hills.png"); background-position: center bottom; background-repeat: repeat-x; }
 .shoreline [data-plate="sea"] { inset: auto 0 0; height: 222px; background-image: url("/shoreline/sea.png"); background-repeat: repeat-x; animation: shoreline-sea 2.4s steps(4) infinite; }
@@ -102,7 +102,7 @@ footer.site-footer.shore {
   .shore__directory > div:nth-child(odd) { padding-left: 0; border-left: 0; }
   .shore a, .shore__collection div { min-height: 2.75rem; }
   .shore a.shore__brand { width: 100%; }
-  .shoreline { height: 520px; margin-top: 0; }
+  .shoreline { height: 520px; margin-top: 16px; }
   .shoreline [data-plate="acropolis"] { left: -372px; }
   .shoreline [data-plate="grass-left"] { left: -330px; }
   .shoreline [data-plate="grass-right"] { right: -300px; }

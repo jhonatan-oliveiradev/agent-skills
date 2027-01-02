@@ -1,3 +1,4 @@
+import { CatalogRecencyBadge } from "@/components/catalog-recency-badge";
 import type { Metadata, Route } from "next";
 import { AgentSkillIndex } from "@/components/home/agent-skill-index";
 import Image from "next/image";
@@ -98,7 +99,7 @@ export default async function HomePage({ params }: HomePageProps) {
   const cases = getBuiltWithSkillsCases(locale);
   const featured = featuredSlugs.map((slug) => skills.find((skill) => skill.slug === slug)).filter((skill): skill is NonNullable<typeof skill> => Boolean(skill));
   const featuredCases = caseSlugs.map((slug) => cases.find((item) => item.slug === slug)).filter((item): item is NonNullable<typeof item> => Boolean(item));
-  const featuredPacks = packSlugs.map((slug) => packs.find((pack) => pack.slug === slug)).filter((pack): pack is NonNullable<typeof pack> => Boolean(pack));
+  const featuredPacks = packs.filter((pack) => packSlugs.some((slug) => slug === pack.slug));
   const href = (path: string) => `/${locale}${path}` as Route;
 
   return (
@@ -174,6 +175,8 @@ export default async function HomePage({ params }: HomePageProps) {
             skills={featured.map((skill) => ({
               slug: skill.slug,
               displayName: skill.displayName,
+              publishedAt: skill.publishedAt,
+              updatedAt: skill.updatedAt,
               href: href(`/skills/${skill.slug}`),
             }))}
           />
@@ -188,7 +191,7 @@ export default async function HomePage({ params }: HomePageProps) {
         </header>
         {featuredPacks.map((pack) => (
           <article className="sg-pack" data-pack={pack.slug} key={pack.slug} aria-labelledby={`pack-${pack.slug}`}>
-            <h3 id={`pack-${pack.slug}`}>{pack.name}</h3>
+            <h3 id={`pack-${pack.slug}`}><CatalogRecencyBadge item={pack} locale={locale} />{pack.name}</h3>
             <div className="sg-pack__copy">
               <p>{pack.summary}</p>
               <p className="sg-pack__count">{pack.skills.length} skills</p>

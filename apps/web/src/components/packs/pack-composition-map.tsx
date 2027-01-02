@@ -1,5 +1,7 @@
 "use client";
 
+import { CatalogRecencyBadge } from "@/components/catalog-recency-badge";
+
 import type { Route } from "next";
 import Link from "next/link";
 import { useMemo, useState } from "react";
@@ -51,7 +53,7 @@ export function PackCompositionMap({
                     <span className="pack-composition-map__index">
                       {String(index + 1).padStart(2, "0")}
                     </span>
-                    <span className="pack-composition-map__method">{skill.displayName}</span>
+                    <span className="pack-composition-map__method"><CatalogRecencyBadge item={skill} locale={locale} />{skill.displayName}</span>
                     <span className="pack-composition-map__arrow" aria-hidden="true">↗</span>
                   </Link>
                 </li>

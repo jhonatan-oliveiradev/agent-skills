@@ -1,3 +1,5 @@
+import { catalogTitleStyle } from "@/lib/catalog-title";
+import { CatalogRecencyBadge } from "@/components/catalog-recency-badge";
 import { RouteArt } from "@/components/editorial/route-art";
 import type { Route } from "next";
 import Link from "next/link";
@@ -134,7 +136,7 @@ export function MethodDossier({
               <span aria-hidden="true">·</span>
               <span>{category}</span>
             </p>
-            <h1>{skill.displayName}</h1>
+            <h1 className="catalog-fit-title" style={catalogTitleStyle(skill.displayName)}><CatalogRecencyBadge item={skill} locale={locale} />{skill.displayName}</h1>
             <p className="method-dossier__summary">{skill.summary}</p>
             <QuickInstallDrawer locale={locale} name={skill.displayName} remoteCommand={getRemoteSkillInstallCommand(skill.slug)} commands={commands} />
           </div>

@@ -5,6 +5,8 @@
   "featured": false,
   "color": "violet",
   "version": "1.1.0",
+  "publishedAt": "2026-09-01T21:38:45Z",
+  "updatedAt": "2026-09-01",
   "skills": [
     "designing-relational-data-models",
     "building-reliable-node-api-boundaries",
