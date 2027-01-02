@@ -1,6 +1,6 @@
 # Agent Skills Studio
 
-A curated Agent Skills library for production frontend, product design, motion, visual QA, delivery workflows, backend and data engineering, software architecture and engineering, quality and testing, application security, engineering workflow, developer career, brand design, writing and communication, social content, cinematic video, and game-development tasks. The current development catalog publishes 78 reusable skills across 15 active packs. Most skills are independently written and project-agnostic; attributed upstream inclusions are identified below.
+A curated Agent Skills library for production frontend, product design, motion, visual QA, delivery workflows, backend and data engineering, software architecture and engineering, quality and testing, application security, engineering workflow, developer career, brand design, writing and communication, social content, cinematic video, editorial production, and game-development tasks. The current development catalog publishes 85 reusable skills across 16 active packs. Most skills are independently written and project-agnostic; attributed upstream inclusions are identified below.
 
 ## Contribute / Contribuir
 
@@ -133,6 +133,19 @@ kept.
 - `reviewing-video-deliverables`
 
 Both packs are independently invokable. Social content methods own series, narrative, captions, art direction, channel-native formats and publication review. Cinematic video methods own time-based scripts, storyboards, original asset provenance, frame-based composition, sound and delivery QA. The existing writing, brand, web-motion and launch methods remain distinct. No renderer, provider, paid account or publication permission is assumed.
+
+### STRATA Editorial Engine
+- `planning-editorial-briefs`
+- `researching-editorial-evidence`
+- `writing-long-form-editorial`
+- `optimizing-editorial-discoverability`
+- `reviewing-editorial-quality`
+- `adapting-editorial-content`
+- `structuring-editorial-ebooks`
+
+STRATA is an original editorial method with seven independently invokable skills for research-led long-form writing, newsletters and e-books. It reuses the existing writing and social methods instead of duplicating them. The public methods are voice-neutral; optional personal or brand profiles remain private. Quick and full editorial workflows are documented in the planning method. Source integrity, review and explicit publication approval remain separate. No external skill bundle or paid provider is required.
+
+Research references (conceptual inspiration only, no upstream prompts or code included): [Claude Blog](https://github.com/AgriciDaniel/claude-blog), [Content Research Writer](https://github.com/ComposioHQ/awesome-claude-skills/blob/master/content-research-writer/SKILL.md), [Humanizer PT-BR](https://github.com/mackswendhell/humanizer-pt-br), [Stop Slop](https://github.com/hardikpandya/stop-slop) and [Marketing Cockpit](https://github.com/Littlpinguin/marketing-cockpit-template). No third-party installer was run. See [method evaluation](docs/strata-editorial-engine.md) for the distinctions.
 
 ### Agent practice
 - `selecting-working-methods`
@@ -330,9 +343,10 @@ The active, installable packs are:
 - `developer-career` — Developer Career (6 skills);
 - `project-showcase-launch` — Project Showcase & Launch (4 skills);
 - `social-content-studio` — Social Content Studio (6 skills);
-- `cinematic-video-studio` — Cinematic Video Studio (6 skills).
+- `cinematic-video-studio` — Cinematic Video Studio (6 skills);
+- `strata-editorial-engine` — STRATA Editorial Engine (7 skills).
 
-All fifteen published packs are active and installable.
+All sixteen published packs are active and installable.
 
 Install an active pack on Bash or PowerShell:
 
@@ -401,9 +415,10 @@ Os pacotes ativos e instaláveis são:
 - `developer-career` — Carreira de Desenvolvedor (6 skills);
 - `project-showcase-launch` — Apresentação & Lançamento (4 skills);
 - `social-content-studio` — Estúdio de Conteúdo Social (6 skills);
-- `cinematic-video-studio` — Estúdio de Vídeo Cinematográfico (6 skills).
+- `cinematic-video-studio` — Estúdio de Vídeo Cinematográfico (6 skills);
+- `strata-editorial-engine` — STRATA Editorial Engine (7 skills).
 
-Todos os quinze pacotes publicados estão ativos e são instaláveis.
+Todos os dezesseis pacotes publicados estão ativos e são instaláveis.
 
 `brag-slim` é a variante oficial em um único arquivo de [latent-spaces/brag](https://github.com/latent-spaces/brag), incluída com a licença MIT em [skills/brag-slim/LICENSE](skills/brag-slim/LICENSE). Ela pode gerar vídeo curto, pôster e texto para publicação quando o agente dispõe de ferramentas de renderização. Para usar o fluxo completo com Hyperframes, instale o [`/brag` original](https://github.com/latent-spaces/brag) separadamente; ele requer Node.js 22+, FFmpeg e Hyperframes. A instalação do pack, por si só, não renderiza o vídeo nem publica conteúdo.
 

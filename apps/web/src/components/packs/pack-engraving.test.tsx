@@ -6,7 +6,8 @@ describe("Procedural pack engravings", () => {
   it("registers the illustrated catalog without accepting arbitrary input", () => {
     expect(hasPackEngraving("social-content-studio")).toBe(true);
     expect(hasPackEngraving("cinematic-video-studio")).toBe(true);
-    expect(illustratedPackSlugs).toHaveLength(15);
+    expect(hasPackEngraving("strata-editorial-engine")).toBe(true);
+    expect(illustratedPackSlugs).toHaveLength(16);
     expect(hasPackEngraving("frontend-product")).toBe(true);
     expect(hasPackEngraving("unknown-pack")).toBe(false);
     expect(hasPackEngraving("toString")).toBe(false);

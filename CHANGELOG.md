@@ -4,6 +4,11 @@ All notable changes to this skill library are documented here.
 
 ## [Unreleased]
 
+### STRATA Editorial Engine
+
+- Added seven original modular editorial methods for briefs, evidence, long-form prose, discoverability, quality review, newsletters/adaptation and e-books, bringing the development catalog to 85 skills and 16 active packs.
+- Independent voice profiles, fact-checking and publication approval remain separate; no third-party install required.
+
 ### Social Content Studio & Cinematic Video Studio
 
 - Added two original six-method packs for social editorial creation and cinematic video production, bringing the catalog to 78 canonical skills and 15 active packs.

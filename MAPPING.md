@@ -330,3 +330,17 @@ Design & Brand v1 does not mirror a branding framework or require a design tool.
 | Public Agent Skills copywriting and humanization implementations | Competitive review only | Responsibility boundaries across the Writing & Communication pack; no prose mirrored |
 
 Writing & Communication v1 deliberately separates planning, persuasion, interaction text, general editing, and generated-prose humanization instead of publishing one broad copywriting skill. Durable brand voice remains in Design & Brand; conversion copy must not fabricate evidence or manipulate consent; product/UX copy must describe real system behavior; editing and humanization preserve facts, citations, protected spans, and source uncertainty; humanization is not optimized for AI-detector scores.
+
+## STRATA Editorial Engine
+
+| Skill | Responsibility |
+| --- | --- |
+| `planning-editorial-briefs` | Thesis, reader intent, genre, evidence needs |
+| `researching-editorial-evidence` | Claims, provenance, verification, uncertainty |
+| `writing-long-form-editorial` | Articles, tutorials, essays and case studies |
+| `optimizing-editorial-discoverability` | Search intent, metadata, source-friendly structure |
+| `reviewing-editorial-quality` | Independent quality, evidence and release gates |
+| `adapting-editorial-content` | Newsletter or channel-specific source adaptation |
+| `structuring-editorial-ebooks` | Go/no-go, chapter design, evidence and rights |
+
+These methods are original and tool-neutral. Reuse the existing Writing & Communication and Social Content Studio skills for copy, humanization, channel-specific writing and publication review.

@@ -1,0 +1,69 @@
+{
+  "$schema": "../schemas/skill.schema.json",
+  "slug": "optimizing-editorial-discoverability",
+  "category": "strata-editorial-engine",
+  "packs": [
+    "strata-editorial-engine"
+  ],
+  "maturity": "beta",
+  "difficulty": "intermediate",
+  "featured": false,
+  "compatibility": {
+    "surfaces": [
+      "chatgpt",
+      "codex"
+    ],
+    "operatingSystems": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "installModes": [
+      "plugin",
+      "filesystem"
+    ]
+  },
+  "tags": [
+    "editorial",
+    "writing",
+    "optimizing"
+  ],
+  "dependencies": [],
+  "relatedSkills": [
+    "researching-editorial-evidence",
+    "writing-long-form-editorial",
+    "reviewing-editorial-quality"
+  ],
+  "version": "1.1.0",
+  "updatedAt": "2027-01-02",
+  "locales": {
+    "en": {
+      "displayName": "Optimizing Editorial Discoverability",
+      "summary": "Prepare accurate search metadata, answer-friendly structure and link/schema recommendations.",
+      "primaryBenefit": "Improve discoverability without distorted claims or ranking promises.",
+      "whenToUse": "Reviewing article SEO, GEO, AEO or rendered metadata.",
+      "whenNotToUse": "Inventing search demand or manipulating search results.",
+      "useCases": [
+        "Reviewing article SEO, GEO, AEO or rendered metadata.",
+        "Prepare accurate multilingual metadata for real article versions"
+      ],
+      "examplePrompts": [
+        "Audit this article’s title, canonical, heading structure and citation clarity."
+      ]
+    },
+    "pt-BR": {
+      "displayName": "SEO e Descoberta Editorial",
+      "summary": "Prepara metadados precisos, estrutura clara de respostas e recomendações de links/schema.",
+      "primaryBenefit": "Melhorar a descoberta sem distorções ou promessas de ranking.",
+      "whenToUse": "Revisar SEO, GEO, AEO ou metadados de artigos.",
+      "whenNotToUse": "Inventar demanda de pesquisa ou manipular resultados.",
+      "useCases": [
+        "Revisar SEO, GEO, AEO ou metadados de artigos.",
+        "Preparar metadados multilíngues precisos para versões reais de artigos"
+      ],
+      "examplePrompts": [
+        "Audite título, canonical, estrutura de títulos e clareza das citações deste artigo."
+      ]
+    }
+  }
+}

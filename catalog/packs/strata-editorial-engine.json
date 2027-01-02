@@ -1,0 +1,39 @@
+{
+  "$schema": "../schemas/pack.schema.json",
+  "slug": "strata-editorial-engine",
+  "status": "active",
+  "featured": false,
+  "color": "amber",
+  "version": "1.1.0",
+  "skills": [
+    "planning-editorial-briefs",
+    "researching-editorial-evidence",
+    "writing-long-form-editorial",
+    "optimizing-editorial-discoverability",
+    "reviewing-editorial-quality",
+    "adapting-editorial-content",
+    "structuring-editorial-ebooks"
+  ],
+  "locales": {
+    "en": {
+      "name": "STRATA Editorial Engine",
+      "summary": "Research-backed articles, long-form writing, editorial discovery, review, adaptation and e-books.",
+      "description": "An original modular editorial workflow for turning expertise and evidence into useful prose. Use each method independently or combine them from brief to review. Reuse writing and social skills without duplicate dependencies. Publication stays a separate approved action.",
+      "outcomes": [
+        "Define a meaningful editorial thesis and traceable evidence ledger",
+        "Write and refine precise, useful long-form content and discoverability metadata",
+        "Review factual and editorial quality, then adapt reliable source material for newsletters, social briefs or e-books"
+      ]
+    },
+    "pt-BR": {
+      "name": "STRATA Editorial Engine",
+      "summary": "Artigos fundamentados, redação longa, descoberta editorial, revisão, adaptação e e-books.",
+      "description": "Um fluxo editorial original e modular para transformar conhecimento e evidências em prosa útil. Invoque os métodos individualmente ou combine-os da pauta à revisão. Reutilize skills de escrita e conteúdo social sem dependências duplicadas. Publicação permanece uma ação aprovada separadamente.",
+      "outcomes": [
+        "Definir uma tese editorial relevante e registro de evidências rastreável",
+        "Redigir e refinar conteúdo longo preciso, útil e metadados de descoberta",
+        "Revisar qualidade factual e editorial e adaptar material confiável para newsletters, briefings sociais ou e-books"
+      ]
+    }
+  }
+}

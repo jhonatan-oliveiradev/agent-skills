@@ -1,0 +1,70 @@
+{
+  "$schema": "../schemas/skill.schema.json",
+  "slug": "adapting-editorial-content",
+  "category": "strata-editorial-engine",
+  "packs": [
+    "strata-editorial-engine"
+  ],
+  "maturity": "beta",
+  "difficulty": "intermediate",
+  "featured": false,
+  "compatibility": {
+    "surfaces": [
+      "chatgpt",
+      "codex"
+    ],
+    "operatingSystems": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "installModes": [
+      "plugin",
+      "filesystem"
+    ]
+  },
+  "tags": [
+    "editorial",
+    "writing",
+    "adapting"
+  ],
+  "dependencies": [],
+  "relatedSkills": [
+    "writing-long-form-editorial",
+    "writing-social-narratives",
+    "writing-social-captions",
+    "writing-conversion-copy"
+  ],
+  "version": "1.1.0",
+  "updatedAt": "2027-01-02",
+  "locales": {
+    "en": {
+      "displayName": "Adapting Editorial Content",
+      "summary": "Turn a reliable source into newsletters and channel-specific handoffs.",
+      "primaryBenefit": "Reuse ideas with distinct value while preserving evidence and voice.",
+      "whenToUse": "Adapting an existing article for newsletter, social, or a short-script brief.",
+      "whenNotToUse": "Writing unrelated campaigns or scheduling without authorization.",
+      "useCases": [
+        "Adapting an existing article for newsletter, social, or a short-script brief.",
+        "Create a relationship-focused email edition without changing source claims"
+      ],
+      "examplePrompts": [
+        "Adapt this article into a valuable newsletter and two distinct social briefs."
+      ]
+    },
+    "pt-BR": {
+      "displayName": "Adaptação de Conteúdo Editorial",
+      "summary": "Transforma uma fonte confiável em newsletters e handoffs próprios de cada canal.",
+      "primaryBenefit": "Reaproveitar ideias com valor distinto preservando evidências e voz.",
+      "whenToUse": "Adaptar artigo para newsletter, redes sociais ou briefing de roteiro.",
+      "whenNotToUse": "Criar campanhas sem relação ou agendar sem autorização.",
+      "useCases": [
+        "Adaptar artigo para newsletter, redes sociais ou briefing de roteiro.",
+        "Criar uma edição de e-mail de relacionamento sem mudar os fatos da fonte"
+      ],
+      "examplePrompts": [
+        "Adapte este artigo para uma newsletter útil e dois briefings sociais distintos."
+      ]
+    }
+  }
+}
