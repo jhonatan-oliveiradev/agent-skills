@@ -113,7 +113,7 @@ export function PackBlueprint(props: Readonly<PackBlueprintProps>) {
         {hasPackEngraving(pack.slug) ? <PackEngraving slug={pack.slug} placement="hero" /> : <RouteArt figure="column" ground="black" />}
         <div className="pack-blueprint__hero-copy">
           <p className="eyebrow">{systemLabel} / {status}</p>
-          <h1 className="catalog-fit-title" style={catalogTitleStyle(pack.name)}><CatalogRecencyBadge item={pack} locale={locale} />{pack.name}</h1>
+          <h1 className="catalog-fit-title" style={catalogTitleStyle(pack.name)}>{pack.name}<CatalogRecencyBadge item={pack} locale={locale} /></h1>
           <p className="pack-blueprint__summary">{pack.summary}</p>
           {commands ? <QuickInstallDrawer locale={locale} name={pack.name} remoteCommand={getRemotePackInstallCommand(pack.slug)} commands={commands} /> : null}
         </div>

@@ -136,7 +136,7 @@ export function MethodDossier({
               <span aria-hidden="true">·</span>
               <span>{category}</span>
             </p>
-            <h1 className="catalog-fit-title" style={catalogTitleStyle(skill.displayName)}><CatalogRecencyBadge item={skill} locale={locale} />{skill.displayName}</h1>
+            <h1 className="catalog-fit-title" style={catalogTitleStyle(skill.displayName)}>{skill.displayName}<CatalogRecencyBadge item={skill} locale={locale} /></h1>
             <p className="method-dossier__summary">{skill.summary}</p>
             <QuickInstallDrawer locale={locale} name={skill.displayName} remoteCommand={getRemoteSkillInstallCommand(skill.slug)} commands={commands} />
           </div>
