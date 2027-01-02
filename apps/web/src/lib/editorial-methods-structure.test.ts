@@ -2,6 +2,7 @@ import { readFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 import { editorialMethodsCopy } from "./editorial-methods-copy";
+import { messages } from "./messages";
 
 const appRoot = resolve(process.cwd(), "src");
 
@@ -32,15 +33,34 @@ describe("editorial methods system", () => {
     expect(page).not.toContain("SiteFooter");
   });
 
-  it("keeps native Method Archive select menus readable on themed surfaces", async () => {
-    const css = await read("app/editorial-methods.css");
-    const selectRule = getRule(css, ".method-archive__select select");
-    const optionRule = getRule(css, ".method-archive__select option");
+  it("uses a themed portal for the three Method Archive filter controls", async () => {
+    const [archive, select, css] = await Promise.all([
+      read("components/skills/method-archive.tsx"),
+      read("components/skills/catalog-filter-select.tsx"),
+      read("app/editorial-methods.css"),
+    ]);
 
-    expect(selectRule).toContain("background-color: var(--surface);");
-    expect(selectRule).toContain("color: var(--text);");
-    expect(optionRule).toContain("background-color: var(--surface);");
-    expect(optionRule).toContain("color: var(--text);");
+    expect(archive).toContain("CatalogFilterSelect");
+    expect(archive).not.toContain("<select");
+    expect(archive).toContain('selectFilter(copy.pack, "pack", options.packs)');
+    expect(archive).toContain('selectFilter(copy.difficulty, "difficulty", options.difficulties)');
+    expect(archive).toContain('selectFilter(copy.maturity, "maturity", options.maturities)');
+    expect(select).toContain("<Select.Portal>");
+    expect(select).toContain('position="popper"');
+    const triggerRule = getRule(css, ".catalog-filter__trigger");
+    const menuRule = getRule(css, ".catalog-filter__menu");
+    expect(triggerRule).toContain("background: var(--surface);");
+    expect(triggerRule).toContain("min-height: 44px;");
+    expect(menuRule).toContain("background: var(--surface-elevated);");
+    expect(menuRule).toContain("color: var(--text);");
+    expect(menuRule).toContain("--radix-select-content-available-height");
+  });
+
+  it("localizes every current difficulty and maturity option", () => {
+    expect(messages.en.skillsCatalog.values.beginner).toBe("Beginner");
+    expect(messages["pt-BR"].skillsCatalog.values.beginner).toBe("Iniciante");
+    expect(messages.en.skillsCatalog.values.beta).toBe("Beta");
+    expect(messages["pt-BR"].skillsCatalog.values.beta).toBe("Beta");
   });
 
   it("frames discovery around the task instead of catalog taxonomy", async () => {

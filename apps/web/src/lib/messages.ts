@@ -50,7 +50,7 @@ export interface Messages {
     readonly benefit: string;
     readonly tags: string;
     readonly loading: string;
-    readonly values: Readonly<Record<"advanced" | "intermediate" | "stable", string>>;
+    readonly values: Readonly<Record<"advanced" | "beginner" | "intermediate" | "beta" | "stable", string>>;
     readonly categories: Readonly<Record<string, string>>;
   };
   readonly packCatalog: {
@@ -282,7 +282,7 @@ export const messages = {
       benefit: "Primary benefit",
       tags: "Tags",
       loading: "Loading catalog…",
-      values: { advanced: "Advanced", intermediate: "Intermediate", stable: "Stable" },
+      values: { advanced: "Advanced", beginner: "Beginner", intermediate: "Intermediate", beta: "Beta", stable: "Stable" },
       categories: {
         delivery: "Delivery",
         frontend: "Frontend",
@@ -554,7 +554,7 @@ export const messages = {
       benefit: "Principal benefício",
       tags: "Tags",
       loading: "Carregando catálogo…",
-      values: { advanced: "Avançada", intermediate: "Intermediária", stable: "Estável" },
+      values: { advanced: "Avançada", beginner: "Iniciante", intermediate: "Intermediária", beta: "Beta", stable: "Estável" },
       categories: {
         delivery: "Entrega",
         frontend: "Frontend",
