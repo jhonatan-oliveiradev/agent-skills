@@ -54,7 +54,7 @@ export function AgentSkillIndex({ skills, locale }: Readonly<{ skills: Skill[]; 
               onClick={() => { setSelected(index); goTo(index); }}
             >
               <span className={styles.number}>{plate(index)}</span>
-              <span className={styles.title}><CatalogRecencyBadge item={skill} locale={locale} />{skill.displayName}</span>
+              <span className={styles.title}>{skill.displayName}<CatalogRecencyBadge item={skill} locale={locale} /></span>
             </button>
           </li>
         ))}

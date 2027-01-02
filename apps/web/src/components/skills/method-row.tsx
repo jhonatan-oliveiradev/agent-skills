@@ -31,7 +31,7 @@ export function MethodRow({
 
         <div className="method-row__identity">
           <p className="method-row__category">{labels.category}</p>
-          <h2 className="method-row__title catalog-fit-list-title" style={catalogTitleStyle(skill.displayName)}><CatalogRecencyBadge item={skill} locale={href.startsWith("/pt-BR/") ? "pt-BR" : "en"} />{skill.displayName}</h2>
+          <h2 className="method-row__title catalog-fit-list-title" style={catalogTitleStyle(skill.displayName)}>{skill.displayName}<CatalogRecencyBadge item={skill} locale={href.startsWith("/pt-BR/") ? "pt-BR" : "en"} /></h2>
           <p className="method-row__summary">{skill.summary}</p>
           <p className="method-row__benefit">
             <span>{labels.benefit}</span>

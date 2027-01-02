@@ -19,7 +19,7 @@ describe("release badges in the catalog", () => {
     vi.setSystemTime(new Date("2027-01-02T13:00:00Z"));
     render(<MethodRow index={0} href="/pt-BR/skills/test" labels={{category:"Design", difficulty:"Intermediário", maturity:"Beta", benefit:"Benefício"}} skill={{slug:"test", category:"test", packs:[], maturity:"beta", difficulty:"intermediate", tags:[], displayName:"Método de teste", summary:"Resumo", primaryBenefit:"Benefício", publishedAt:"2027-01-02T12:00:00Z"}} />);
     render(<PackDossier index={0} href="/en/packs/test" labels={{active:"Active",planned:"Planned",methods:"Methods",composition:"Composition",compositionPending:"Pending",explore:"Explore"}} pack={{slug:"test",status:"active",featured:false,color:"amber",version:"1.0.0",name:"Test pack",summary:"Summary",description:"Description",outcomes:[],skills:[],publishedAt:"2026-09-01T00:00:00Z",updatedAt:"2027-01-01"}} />);
-    expect(screen.getByRole("heading", {name:/Novo Método de teste/})).toBeInTheDocument();
-    expect(screen.getByRole("heading", {name:/Updated Test pack/})).toBeInTheDocument();
+    expect(screen.getByRole("heading", {name:/^Método de teste Novo$/})).toBeInTheDocument();
+    expect(screen.getByRole("heading", {name:/^Test pack Updated$/})).toBeInTheDocument();
   });
 });

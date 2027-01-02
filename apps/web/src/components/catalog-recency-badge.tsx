@@ -31,5 +31,5 @@ export function CatalogRecencyBadge({ item, locale }: Readonly<{ item: ReleaseDa
   }, [publishedAt, updatedAt, status]);
   const kind = useSyncExternalStore(subscribe, getSnapshot, () => null);
   if (!kind) return null;
-  return <><span className="catalog-recency-badge" data-recency={kind}>{labels[locale === "pt-BR" ? "pt-BR" : "en"][kind]}</span>{" "}</>;
+  return <>{" "}<span className="catalog-recency-badge" data-recency={kind}>{labels[locale === "pt-BR" ? "pt-BR" : "en"][kind]}</span></>;
 }

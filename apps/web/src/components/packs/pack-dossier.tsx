@@ -53,7 +53,7 @@ export function PackDossier({
                 : labels.compositionPending}
             </span>
           </div>
-          <h2 className="catalog-fit-list-title" style={catalogTitleStyle(pack.name)}><CatalogRecencyBadge item={pack} locale={href.startsWith("/pt-BR/") ? "pt-BR" : "en"} />{pack.name}</h2>
+          <h2 className="catalog-fit-list-title" style={catalogTitleStyle(pack.name)}>{pack.name}<CatalogRecencyBadge item={pack} locale={href.startsWith("/pt-BR/") ? "pt-BR" : "en"} /></h2>
           <p>{pack.summary}</p>
         </div>
 

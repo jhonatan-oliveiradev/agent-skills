@@ -25,7 +25,7 @@ export function SkillCard({
           <span>{labels.values[skill.difficulty] ?? skill.difficulty}</span>
           <span>{labels.values[skill.maturity] ?? skill.maturity}</span>
         </div>
-        <h2><CatalogRecencyBadge item={skill} locale={href.startsWith("/pt-BR/") ? "pt-BR" : "en"} />{skill.displayName}</h2>
+        <h2>{skill.displayName}<CatalogRecencyBadge item={skill} locale={href.startsWith("/pt-BR/") ? "pt-BR" : "en"} /></h2>
         <p>{skill.summary}</p>
         <dl className="skill-card__details">
           <div>

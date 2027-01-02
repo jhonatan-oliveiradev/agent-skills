@@ -191,7 +191,7 @@ export default async function HomePage({ params }: HomePageProps) {
         </header>
         {featuredPacks.map((pack) => (
           <article className="sg-pack" data-pack={pack.slug} key={pack.slug} aria-labelledby={`pack-${pack.slug}`}>
-            <h3 id={`pack-${pack.slug}`}><CatalogRecencyBadge item={pack} locale={locale} />{pack.name}</h3>
+            <h3 id={`pack-${pack.slug}`}>{pack.name}<CatalogRecencyBadge item={pack} locale={locale} /></h3>
             <div className="sg-pack__copy">
               <p>{pack.summary}</p>
               <p className="sg-pack__count">{pack.skills.length} skills</p>
