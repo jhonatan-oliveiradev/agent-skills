@@ -6,7 +6,7 @@
     "en",
     "pt-BR"
   ],
-  "sourceDigest": "623282f97b7747cbb30b70cde4561d9f9266b92d00b3fa8886086d2f1c8792b0",
+  "sourceDigest": "dcb7508977f722a5b31c3ef34732cc21fe0f15cc120c91daeb668b15f0746e58",
   "filters": {
     "categories": [
       "application-security",
@@ -449,6 +449,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2027-01-02",
+      "publishedAt": "2027-01-02T12:23:30Z",
       "locales": {
         "en": {
           "displayName": "Adapting Editorial Content",
@@ -519,6 +520,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-02",
+      "publishedAt": "2026-09-02T20:06:10Z",
       "locales": {
         "en": {
           "displayName": "Analyzing Change Blast Radius",
@@ -589,6 +591,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-04",
+      "publishedAt": "2026-09-08T21:14:45Z",
       "locales": {
         "en": {
           "displayName": "Analyzing Developer Career Opportunities",
@@ -660,6 +663,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-28",
+      "publishedAt": "2026-09-28T22:03:35Z",
       "locales": {
         "en": {
           "displayName": "Art Directing Web Interfaces",
@@ -730,6 +734,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-04",
+      "publishedAt": "2026-09-08T21:14:45Z",
       "locales": {
         "en": {
           "displayName": "Assessing Developer Proficiency",
@@ -801,6 +806,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-01",
+      "publishedAt": "2026-09-02T00:03:43Z",
       "locales": {
         "en": {
           "displayName": "Auditing Dependency Risk",
@@ -869,6 +875,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-08-26",
+      "publishedAt": "2026-08-27T14:59:28Z",
       "locales": {
         "en": {
           "displayName": "Auditing Pixel-Perfect Frontend",
@@ -938,6 +945,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-08-26",
+      "publishedAt": "2026-08-27T14:59:28Z",
       "locales": {
         "en": {
           "displayName": "Bootstrapping Modern Web Apps",
@@ -1007,6 +1015,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-27",
+      "publishedAt": "2026-09-28T11:46:10Z",
       "locales": {
         "en": {
           "displayName": "Brag Slim — Project Launch Video",
@@ -1078,6 +1087,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-01",
+      "publishedAt": "2026-09-02T01:46:06Z",
       "locales": {
         "en": {
           "displayName": "Building Brand Guidelines",
@@ -1146,6 +1156,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-08-26",
+      "publishedAt": "2026-08-27T14:59:28Z",
       "locales": {
         "en": {
           "displayName": "Building Conversion Product Pages",
@@ -1217,6 +1228,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-04",
+      "publishedAt": "2026-09-08T21:14:45Z",
       "locales": {
         "en": {
           "displayName": "Building Developer Career Roadmaps",
@@ -1285,6 +1297,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-08-26",
+      "publishedAt": "2026-08-27T14:59:28Z",
       "locales": {
         "en": {
           "displayName": "Building Hybrid Game Assets",
@@ -1354,6 +1367,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-08-26",
+      "publishedAt": "2026-08-27T14:59:28Z",
       "locales": {
         "en": {
           "displayName": "Building Premium Next.js Interfaces",
@@ -1423,6 +1437,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-27",
+      "publishedAt": "2026-09-28T11:46:10Z",
       "locales": {
         "en": {
           "displayName": "Building Project Showcases",
@@ -1494,6 +1509,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-01",
+      "publishedAt": "2026-09-01T23:21:55Z",
       "locales": {
         "en": {
           "displayName": "Building Regression Tests",
@@ -1570,6 +1586,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-01",
+      "publishedAt": "2026-09-01T21:38:45Z",
       "locales": {
         "en": {
           "displayName": "Building Reliable Node API Boundaries",
@@ -1640,6 +1657,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-01",
+      "publishedAt": "2026-09-01T22:54:04Z",
       "locales": {
         "en": {
           "displayName": "Choosing Application Architecture",
@@ -1709,6 +1727,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-08-26",
+      "publishedAt": "2026-08-27T14:59:28Z",
       "locales": {
         "en": {
           "displayName": "Craft Premium Motion",
@@ -1777,6 +1796,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-08-26",
+      "publishedAt": "2026-08-27T14:59:28Z",
       "locales": {
         "en": {
           "displayName": "Creating Character Sprite Pipelines",
@@ -1848,6 +1868,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-01",
+      "publishedAt": "2026-09-02T01:46:06Z",
       "locales": {
         "en": {
           "displayName": "Defining Brand Strategy",
@@ -1916,6 +1937,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-08-26",
+      "publishedAt": "2026-08-27T14:59:28Z",
       "locales": {
         "en": {
           "displayName": "Designing Action Combat",
@@ -1986,6 +2008,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-04",
+      "publishedAt": "2026-09-08T21:14:45Z",
       "locales": {
         "en": {
           "displayName": "Designing Developer Portfolio Evidence",
@@ -2056,6 +2079,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-01",
+      "publishedAt": "2026-09-01T21:38:45Z",
       "locales": {
         "en": {
           "displayName": "Designing Relational Data Models",
@@ -2128,6 +2152,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-12-31",
+      "publishedAt": "2026-12-31T21:26:42Z",
       "locales": {
         "en": {
           "displayName": "Designing Social Formats",
@@ -2199,6 +2224,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-01",
+      "publishedAt": "2026-09-01T22:54:04Z",
       "locales": {
         "en": {
           "displayName": "Designing Software Boundaries",
@@ -2270,6 +2296,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-01",
+      "publishedAt": "2026-09-01T23:21:55Z",
       "locales": {
         "en": {
           "displayName": "Designing Test Strategies",
@@ -2339,6 +2366,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-08-26",
+      "publishedAt": "2026-08-27T14:59:28Z",
       "locales": {
         "en": {
           "displayName": "Designing UI Systems",
@@ -2410,6 +2438,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-12-31",
+      "publishedAt": "2026-12-31T21:26:42Z",
       "locales": {
         "en": {
           "displayName": "Designing Video Sound",
@@ -2482,6 +2511,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-01",
+      "publishedAt": "2026-09-02T01:46:06Z",
       "locales": {
         "en": {
           "displayName": "Designing Visual Identities",
@@ -2554,6 +2584,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-12-31",
+      "publishedAt": "2026-12-31T21:26:42Z",
       "locales": {
         "en": {
           "displayName": "Directing Social Visuals",
@@ -2624,6 +2655,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-01",
+      "publishedAt": "2026-09-01T22:54:04Z",
       "locales": {
         "en": {
           "displayName": "Documenting Architecture Decisions",
@@ -2695,6 +2727,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-01",
+      "publishedAt": "2026-09-02T09:51:42Z",
       "locales": {
         "en": {
           "displayName": "Editing for Clarity and Tone",
@@ -2771,6 +2804,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-08-26",
+      "publishedAt": "2026-08-27T14:59:28Z",
       "locales": {
         "en": {
           "displayName": "Engineering GSAP Animations",
@@ -2841,6 +2875,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-04",
+      "publishedAt": "2026-09-08T21:14:45Z",
       "locales": {
         "en": {
           "displayName": "Evaluating Developer Proficiency",
@@ -2918,6 +2953,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-01",
+      "publishedAt": "2026-09-01T21:38:45Z",
       "locales": {
         "en": {
           "displayName": "Evolving PostgreSQL Schemas Safely",
@@ -2989,6 +3025,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-01",
+      "publishedAt": "2026-09-02T09:51:42Z",
       "locales": {
         "en": {
           "displayName": "Humanizing Generated Prose",
@@ -3062,6 +3099,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-12-31",
+      "publishedAt": "2026-12-31T21:26:42Z",
       "locales": {
         "en": {
           "displayName": "Implementing Programmatic Video",
@@ -3130,6 +3168,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-08-26",
+      "publishedAt": "2026-08-27T14:59:28Z",
       "locales": {
         "en": {
           "displayName": "Implementing Reference-Faithful UI",
@@ -3199,6 +3238,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-02",
+      "publishedAt": "2026-09-02T20:06:10Z",
       "locales": {
         "en": {
           "displayName": "Investigating a Codebase Semantically",
@@ -3270,6 +3310,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-01",
+      "publishedAt": "2026-09-02T00:40:04Z",
       "locales": {
         "en": {
           "displayName": "Managing Implementation Slices",
@@ -3340,6 +3381,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-02",
+      "publishedAt": "2026-09-02T20:06:10Z",
       "locales": {
         "en": {
           "displayName": "Mapping Existing Codebase Structure",
@@ -3411,6 +3453,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-01",
+      "publishedAt": "2026-09-02T01:46:06Z",
       "locales": {
         "en": {
           "displayName": "Naming Brands and Products",
@@ -3480,6 +3523,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2027-01-02",
+      "publishedAt": "2027-01-02T12:23:30Z",
       "locales": {
         "en": {
           "displayName": "Optimizing Editorial Discoverability",
@@ -3549,6 +3593,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-08-26",
+      "publishedAt": "2026-08-27T14:59:28Z",
       "locales": {
         "en": {
           "displayName": "Optimizing Frontend Motion Performance",
@@ -3618,6 +3663,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-08-26",
+      "publishedAt": "2026-08-27T14:59:28Z",
       "locales": {
         "en": {
           "displayName": "Orchestrating Cinematic Web Motion",
@@ -3688,6 +3734,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-02",
+      "publishedAt": "2026-09-02T20:06:10Z",
       "locales": {
         "en": {
           "displayName": "Planning Codebase Changes with Evidence",
@@ -3757,6 +3804,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2027-01-02",
+      "publishedAt": "2027-01-02T12:23:30Z",
       "locales": {
         "en": {
           "displayName": "Planning Editorial Briefs",
@@ -3828,6 +3876,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-01",
+      "publishedAt": "2026-09-02T00:40:04Z",
       "locales": {
         "en": {
           "displayName": "Planning Engineering Work",
@@ -3898,6 +3947,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-27",
+      "publishedAt": "2026-09-28T11:46:10Z",
       "locales": {
         "en": {
           "displayName": "Planning Launch Distribution",
@@ -3968,6 +4018,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-01",
+      "publishedAt": "2026-09-01T22:54:04Z",
       "locales": {
         "en": {
           "displayName": "Planning Safe Refactors",
@@ -4040,6 +4091,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-12-31",
+      "publishedAt": "2026-12-31T21:26:42Z",
       "locales": {
         "en": {
           "displayName": "Planning Social Content Series",
@@ -4112,6 +4164,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-01",
+      "publishedAt": "2026-09-02T09:51:42Z",
       "locales": {
         "en": {
           "displayName": "Planning Written Communication",
@@ -4181,6 +4234,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-27",
+      "publishedAt": "2026-09-28T11:46:10Z",
       "locales": {
         "en": {
           "displayName": "Preparing a Project Launch",
@@ -4253,6 +4307,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-12-31",
+      "publishedAt": "2026-12-31T21:26:42Z",
       "locales": {
         "en": {
           "displayName": "Preparing Social Publication",
@@ -4325,6 +4380,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-12-31",
+      "publishedAt": "2026-12-31T21:26:42Z",
       "locales": {
         "en": {
           "displayName": "Producing Video Assets",
@@ -4402,6 +4458,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-01",
+      "publishedAt": "2026-09-01T21:38:45Z",
       "locales": {
         "en": {
           "displayName": "Profiling PostgreSQL Query Performance",
@@ -4478,6 +4535,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-08-26",
+      "publishedAt": "2026-08-27T14:59:28Z",
       "locales": {
         "en": {
           "displayName": "Reconstructing Images as Three.js",
@@ -4547,6 +4605,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2027-01-02",
+      "publishedAt": "2027-01-02T12:23:30Z",
       "locales": {
         "en": {
           "displayName": "Researching Editorial Evidence",
@@ -4618,6 +4677,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-01",
+      "publishedAt": "2026-09-02T00:03:43Z",
       "locales": {
         "en": {
           "displayName": "Reviewing API Security",
@@ -4689,6 +4749,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-27",
+      "publishedAt": "2026-09-28T11:37:07Z",
       "locales": {
         "en": {
           "displayName": "Reviewing Apple Platform Interfaces",
@@ -4758,6 +4819,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2027-01-02",
+      "publishedAt": "2027-01-02T12:23:30Z",
       "locales": {
         "en": {
           "displayName": "Reviewing Editorial Quality",
@@ -4829,6 +4891,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-01",
+      "publishedAt": "2026-09-02T00:40:04Z",
       "locales": {
         "en": {
           "displayName": "Reviewing Pull Requests",
@@ -4902,6 +4965,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-12-31",
+      "publishedAt": "2026-12-31T21:26:42Z",
       "locales": {
         "en": {
           "displayName": "Reviewing Video Deliverables",
@@ -4973,6 +5037,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-01",
+      "publishedAt": "2026-09-02T00:03:43Z",
       "locales": {
         "en": {
           "displayName": "Reviewing Web Security",
@@ -5046,6 +5111,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-12-31",
+      "publishedAt": "2026-12-31T21:26:42Z",
       "locales": {
         "en": {
           "displayName": "Scripting Cinematic Videos",
@@ -5115,6 +5181,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-01",
+      "publishedAt": "2026-09-02T01:05:07Z",
       "locales": {
         "en": {
           "displayName": "Selecting Working Methods",
@@ -5196,6 +5263,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-08-26",
+      "publishedAt": "2026-08-27T14:59:28Z",
       "locales": {
         "en": {
           "displayName": "Shipping GitHub and Vercel Changes",
@@ -5268,6 +5336,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-12-31",
+      "publishedAt": "2026-12-31T21:26:42Z",
       "locales": {
         "en": {
           "displayName": "Storyboarding Cinematic Videos",
@@ -5338,6 +5407,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2027-01-02",
+      "publishedAt": "2027-01-02T12:23:30Z",
       "locales": {
         "en": {
           "displayName": "Structuring Editorial E-books",
@@ -5408,6 +5478,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-04",
+      "publishedAt": "2026-09-08T21:14:45Z",
       "locales": {
         "en": {
           "displayName": "Teaching Developer Concepts",
@@ -5479,6 +5550,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-01",
+      "publishedAt": "2026-09-01T23:21:55Z",
       "locales": {
         "en": {
           "displayName": "Testing Integration Boundaries",
@@ -5547,6 +5619,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-08-26",
+      "publishedAt": "2026-08-27T14:59:28Z",
       "locales": {
         "en": {
           "displayName": "Testing Playable Games",
@@ -5618,6 +5691,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-01",
+      "publishedAt": "2026-09-01T23:21:55Z",
       "locales": {
         "en": {
           "displayName": "Testing Web Applications End to End",
@@ -5689,6 +5763,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-01",
+      "publishedAt": "2026-09-02T00:03:43Z",
       "locales": {
         "en": {
           "displayName": "Threat Modeling Applications",
@@ -5758,6 +5833,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-02",
+      "publishedAt": "2026-09-02T20:06:10Z",
       "locales": {
         "en": {
           "displayName": "Tracing Code Execution Paths",
@@ -5834,6 +5910,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-08-26",
+      "publishedAt": "2026-08-27T14:59:28Z",
       "locales": {
         "en": {
           "displayName": "Translating Figma to Next.js",
@@ -5898,6 +5975,7 @@
       "relatedSkills": [],
       "version": "1.1.0",
       "updatedAt": "2026-08-26",
+      "publishedAt": "2026-08-27T14:59:28Z",
       "locales": {
         "en": {
           "displayName": "Turning Techniques into Skills",
@@ -5969,6 +6047,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-01",
+      "publishedAt": "2026-09-02T01:46:06Z",
       "locales": {
         "en": {
           "displayName": "Writing Brand Voice and Messaging",
@@ -6041,6 +6120,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-01",
+      "publishedAt": "2026-09-02T09:51:42Z",
       "locales": {
         "en": {
           "displayName": "Writing Conversion Copy",
@@ -6112,6 +6192,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-01",
+      "publishedAt": "2026-09-02T00:40:04Z",
       "locales": {
         "en": {
           "displayName": "Writing Effective Technical Handoffs",
@@ -6181,6 +6262,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2027-01-02",
+      "publishedAt": "2027-01-02T12:23:30Z",
       "locales": {
         "en": {
           "displayName": "Writing Long-form Editorial",
@@ -6253,6 +6335,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-09-01",
+      "publishedAt": "2026-09-02T09:51:42Z",
       "locales": {
         "en": {
           "displayName": "Writing Product and UX Copy",
@@ -6325,6 +6408,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-12-31",
+      "publishedAt": "2026-12-31T21:26:42Z",
       "locales": {
         "en": {
           "displayName": "Writing Social Captions",
@@ -6397,6 +6481,7 @@
       ],
       "version": "1.1.0",
       "updatedAt": "2026-12-31",
+      "publishedAt": "2026-12-31T21:26:42Z",
       "locales": {
         "en": {
           "displayName": "Writing Social Narratives",
@@ -6436,6 +6521,8 @@
       "featured": false,
       "color": "amber",
       "version": "1.1.0",
+      "publishedAt": "2026-09-02T00:03:43Z",
+      "updatedAt": "2026-09-02",
       "locales": {
         "en": {
           "name": "Application Security",
@@ -6523,6 +6610,8 @@
       "featured": false,
       "color": "cyan",
       "version": "1.1.0",
+      "publishedAt": "2026-09-01T22:54:04Z",
+      "updatedAt": "2026-09-01",
       "locales": {
         "en": {
           "name": "Architecture & Engineering",
@@ -6610,6 +6699,8 @@
       "featured": false,
       "color": "violet",
       "version": "1.1.0",
+      "publishedAt": "2026-09-01T21:38:45Z",
+      "updatedAt": "2026-09-01",
       "locales": {
         "en": {
           "name": "Backend & Data",
@@ -6697,6 +6788,8 @@
       "featured": false,
       "color": "violet",
       "version": "1.1.0",
+      "publishedAt": "2026-12-31T21:26:42Z",
+      "updatedAt": "2026-12-31",
       "locales": {
         "en": {
           "name": "Cinematic Video Studio",
@@ -6814,6 +6907,8 @@
       "featured": false,
       "color": "indigo",
       "version": "1.1.0",
+      "publishedAt": "2026-09-02T20:06:10Z",
+      "updatedAt": "2026-09-02",
       "locales": {
         "en": {
           "name": "Codebase Intelligence",
@@ -6915,6 +7010,8 @@
       "featured": false,
       "color": "rose",
       "version": "1.1.0",
+      "publishedAt": "2026-09-02T01:46:06Z",
+      "updatedAt": "2026-09-02",
       "locales": {
         "en": {
           "name": "Design & Brand",
@@ -7016,6 +7113,8 @@
       "featured": false,
       "color": "violet",
       "version": "1.1.0",
+      "publishedAt": "2026-09-08T21:14:45Z",
+      "updatedAt": "2026-09-08",
       "locales": {
         "en": {
           "name": "Developer Career",
@@ -7131,6 +7230,8 @@
       "featured": false,
       "color": "teal",
       "version": "1.1.0",
+      "publishedAt": "2026-09-02T00:40:04Z",
+      "updatedAt": "2026-09-02",
       "locales": {
         "en": {
           "name": "Engineering Workflow",
@@ -7218,6 +7319,8 @@
       "featured": true,
       "color": "electric-blue",
       "version": "1.1.0",
+      "publishedAt": "2026-08-27T14:59:28Z",
+      "updatedAt": "2026-09-28",
       "locales": {
         "en": {
           "name": "Frontend & Product",
@@ -7391,6 +7494,8 @@
       "featured": true,
       "color": "amber",
       "version": "1.1.0",
+      "publishedAt": "2026-08-27T14:59:28Z",
+      "updatedAt": "2026-08-27",
       "locales": {
         "en": {
           "name": "Game Development",
@@ -7492,6 +7597,8 @@
       "featured": true,
       "color": "violet",
       "version": "1.1.0",
+      "publishedAt": "2026-08-27T14:59:28Z",
+      "updatedAt": "2026-08-27",
       "locales": {
         "en": {
           "name": "Motion",
@@ -7593,6 +7700,8 @@
       "featured": false,
       "color": "green",
       "version": "1.1.0",
+      "publishedAt": "2026-09-28T11:46:10Z",
+      "updatedAt": "2026-09-28",
       "locales": {
         "en": {
           "name": "Project Showcase & Launch",
@@ -7682,6 +7791,8 @@
       "featured": false,
       "color": "coral",
       "version": "1.1.0",
+      "publishedAt": "2026-09-01T23:21:55Z",
+      "updatedAt": "2026-09-01",
       "locales": {
         "en": {
           "name": "Quality & Testing",
@@ -7769,6 +7880,8 @@
       "featured": false,
       "color": "rose",
       "version": "1.1.0",
+      "publishedAt": "2026-12-31T21:26:42Z",
+      "updatedAt": "2026-12-31",
       "locales": {
         "en": {
           "name": "Social Content Studio",
@@ -7886,6 +7999,8 @@
       "featured": false,
       "color": "amber",
       "version": "1.1.0",
+      "publishedAt": "2027-01-02T12:23:30Z",
+      "updatedAt": "2027-01-02",
       "locales": {
         "en": {
           "name": "STRATA Editorial Engine",
@@ -8017,6 +8132,8 @@
       "featured": false,
       "color": "amber",
       "version": "1.1.0",
+      "publishedAt": "2026-09-02T09:51:42Z",
+      "updatedAt": "2026-09-02",
       "locales": {
         "en": {
           "name": "Writing & Communication",

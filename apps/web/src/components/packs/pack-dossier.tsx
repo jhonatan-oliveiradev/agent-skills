@@ -1,3 +1,5 @@
+import { catalogTitleStyle } from "@/lib/catalog-title";
+import { CatalogRecencyBadge } from "@/components/catalog-recency-badge";
 import type { Route } from "next";
 import Link from "next/link";
 import type { LocalizedPack } from "@/lib/catalog";
@@ -51,7 +53,7 @@ export function PackDossier({
                 : labels.compositionPending}
             </span>
           </div>
-          <h2>{pack.name}</h2>
+          <h2 className="catalog-fit-list-title" style={catalogTitleStyle(pack.name)}><CatalogRecencyBadge item={pack} locale={href.startsWith("/pt-BR/") ? "pt-BR" : "en"} />{pack.name}</h2>
           <p>{pack.summary}</p>
         </div>
 

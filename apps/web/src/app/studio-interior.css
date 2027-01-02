@@ -50,3 +50,76 @@ body:not(:has(.sg)) #main-content { overflow-x: clip; }
   #main-content :is(.editorial-page__hero, .field-manual__hero, .editorial-colophon__hero, .living-program__hero, .institutional-page__hero, .method-dossier__hero, .pack-blueprint__hero, .evidence-report__hero) { min-height: 0; padding-top: 22rem; }
   #main-content :is(.editorial-page__hero, .field-manual__hero, .editorial-colophon__hero, .living-program__hero, .institutional-page__hero, .method-dossier__hero, .pack-blueprint__hero, .evidence-report__hero) h1 { max-width: 13ch; font-size: clamp(2.6rem, 11.4vw, 5rem); }
 }
+
+/* Data-backed release flags use fixed, high-contrast colors on every canvas. */
+.catalog-recency-badge {
+  display: inline-block;
+  vertical-align: middle;
+  margin-inline-end: 8px;
+  padding: 4px 8px;
+  border: 1px solid #a9d9b5;
+  border-radius: 4px;
+  background: #e3f5e7;
+  color: #205b35;
+  font-family: var(--font-instrument);
+  font-size: 0.75rem;
+  font-weight: 650;
+  line-height: 1;
+  letter-spacing: 0;
+  white-space: nowrap;
+  text-transform: none;
+}
+.catalog-recency-badge[data-recency="updated"] {
+  background: #e8ecfc;
+  border-color: #c1c9ed;
+  color: #34468e;
+}
+.dark .catalog-recency-badge,
+[data-tone="dark"] .catalog-recency-badge,
+.pack-blueprint__hero .catalog-recency-badge,
+.method-dossier__hero .catalog-recency-badge {
+  background: #20382a;
+  border-color: #426c4c;
+  color: #b7ecc1;
+}
+.dark .catalog-recency-badge[data-recency="updated"],
+[data-tone="dark"] .catalog-recency-badge[data-recency="updated"],
+.pack-blueprint__hero .catalog-recency-badge[data-recency="updated"],
+.method-dossier__hero .catalog-recency-badge[data-recency="updated"] {
+  background: #262b46;
+  border-color: #4a557e;
+  color: #d0d8ff;
+}
+
+/* Size headlines to the text column, never a fixed 13-character width. */
+#main-content :is(.pack-blueprint__hero-copy, .method-dossier__identity) {
+  width: min(62%, 72rem);
+  min-width: 0;
+  max-width: 100%;
+  container-type: inline-size;
+}
+#main-content :is(.pack-blueprint__hero, .method-dossier__hero) h1.catalog-fit-title {
+  max-width: 100%;
+  font-size: min(clamp(2.25rem, 6.1vw, 6.5rem), calc(100cqi / var(--catalog-title-fit, 10)));
+  line-height: 1.02;
+  letter-spacing: -0.058em;
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: none;
+  text-wrap: pretty;
+}
+@media (max-width: 60rem) {
+  #main-content :is(.pack-blueprint__hero-copy, .method-dossier__identity) { width: 100%; }
+  #main-content :is(.pack-blueprint__hero, .method-dossier__hero) h1.catalog-fit-title {
+    font-size: min(clamp(1.875rem, 8.4vw, 4rem), calc(100cqi / var(--catalog-title-fit, 10)));
+  }
+}
+
+.pack-dossier__identity, .method-row__identity { container-type: inline-size; }
+.pack-dossier__identity h2.catalog-fit-list-title {
+  font-size: min(clamp(2rem, 4.4vw, 5rem), calc(100cqi / var(--catalog-title-fit, 10)));
+}
+.method-row__identity h2.catalog-fit-list-title {
+  font-size: min(clamp(1.7rem, 3.7vw, 3.6rem), calc(100cqi / var(--catalog-title-fit, 10)));
+}
+h2.catalog-fit-list-title { max-width: 100%; overflow-wrap: normal; word-break: normal; hyphens: none; line-height: 1.04; text-wrap: pretty; }

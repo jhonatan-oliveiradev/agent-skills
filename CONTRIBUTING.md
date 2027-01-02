@@ -224,3 +224,9 @@ endereço mostrado pelo Next.js. No PowerShell, defina
 `$env:NEXT_PUBLIC_SITE_URL = 'https://skills.jhonatanoliveira.com'` antes de
 `npm run web:build`. Se não conseguir rodar uma verificação, indique no PR
 qual faltou e por quê.
+
+### Catalog release dates
+
+For newly published skills and active packs, set `publishedAt` to the actual UTC publication timestamp (`YYYY-MM-DDTHH:mm:ssZ`). Keep it unchanged for later releases. For substantive method or pack updates, set `updatedAt` to the actual UTC release date (`YYYY-MM-DD`); do not refresh dates for a site-only deploy, metadata formatting or shared version bump. Planned packs never show a release badge. Unknown historical dates should remain absent rather than be invented. The website gives New precedence for 14 days from publication and Updated for 7 days from the update date, and sorts active packs by publication timestamp descending. Same-timestamp releases use a stable slug tie-breaker.
+
+Initial publication metadata was backfilled from first-parent integrations into main (first active record for packs). Pack update dates use the latest substantive manifest change, ignoring version-only changes, featured flags and presentation color. The initial skill update dates remain the canonical existing values.

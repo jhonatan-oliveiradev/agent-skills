@@ -265,6 +265,17 @@ function validateDate(value, field, report) {
   }
 }
 
+function validatePublication(value, field, report) {
+  if (typeof value !== "string" || !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/.test(value)) {
+    report(`${field} must be a valid UTC timestamp`);
+    return;
+  }
+  const timestamp = Date.parse(value);
+  if (!Number.isFinite(timestamp) || new Date(timestamp).toISOString().replace(".000Z", "Z") !== value) {
+    report(`${field} must be a valid UTC timestamp`);
+  }
+}
+
 function parseIpv4(value) {
   const octets = value.split(".");
   if (octets.length !== 4) return null;
@@ -450,6 +461,7 @@ const skillFields = new Set([
   "relatedSkills",
   "version",
   "updatedAt",
+  "publishedAt",
   "locales",
 ]);
 
@@ -487,10 +499,11 @@ function validateSkill(record, source, errors) {
   validateStringArray(record.relatedSkills, "relatedSkills", report, { slugItems: true });
   validateVersion(record.version, "version", report);
   validateDate(record.updatedAt, "updatedAt", report);
+  if (record.publishedAt !== undefined) validatePublication(record.publishedAt, "publishedAt", report);
   validateLocalizedSkill(record.locales, report);
 }
 
-const packFields = new Set(["$schema", "slug", "status", "featured", "color", "version", "skills", "locales"]);
+const packFields = new Set(["$schema", "slug", "status", "featured", "color", "version", "skills", "locales", "publishedAt", "updatedAt"]);
 const allowedPackStatuses = new Set(["active", "planned"]);
 
 function validatePack(record, source, errors) {
@@ -509,6 +522,8 @@ function validatePack(record, source, errors) {
   validateNonemptyString(record.color, "color", report);
   validateVersion(record.version, "version", report);
   validateStringArray(record.skills, "skills", report, { slugItems: true });
+  if (record.publishedAt !== undefined) validatePublication(record.publishedAt, "publishedAt", report);
+  if (record.updatedAt !== undefined) validateDate(record.updatedAt, "updatedAt", report);
   validateLocalizedPack(record.locales, report);
   if (record.status === "active" && Array.isArray(record.skills) && record.skills.length === 0) {
     report("active packs must contain at least one skill");

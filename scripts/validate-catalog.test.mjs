@@ -197,3 +197,23 @@ test("validates all real catalog records and packs", async () => {
     activePackCount: 16,
   });
 });
+
+test("accepts real publication timestamps and pack update dates", async () => {
+  const root = await catalogFixture({
+    mutateAlpha(record) { record.publishedAt = "2026-08-27T14:59:28Z"; },
+    mutateActivePack(record) {
+      record.publishedAt = "2026-08-27T14:59:28Z";
+      record.updatedAt = "2026-09-01";
+    },
+  });
+  assert.deepEqual((await validateCatalog(root)).errors, []);
+});
+test("rejects impossible publication timestamps and update dates", async () => {
+  const root = await catalogFixture({
+    mutateAlpha(record) { record.publishedAt = "2026-02-30T12:00:00Z"; },
+    mutateActivePack(record) { record.updatedAt = "2026-02-30"; },
+  });
+  const { errors } = await validateCatalog(root);
+  assert.ok(errors.some(error => error.includes("publishedAt must be a valid UTC timestamp")));
+  assert.ok(errors.some(error => error.includes("updatedAt") && error.includes("ISO YYYY-MM-DD")));
+});

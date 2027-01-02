@@ -1,5 +1,7 @@
 "use client";
 
+import { CatalogRecencyBadge } from "@/components/catalog-recency-badge";
+
 import Image from "next/image";
 import Link from "next/link";
 import type { Route } from "next";
@@ -8,7 +10,7 @@ import { useScrollSteps } from "./cinema/use-scroll-steps";
 import styles from "./agent-skill-index.module.css";
 
 type Locale = "en" | "pt-BR";
-type Skill = Readonly<{ slug: string; displayName: string; href: Route }>;
+type Skill = Readonly<{ slug: string; displayName: string; href: Route; publishedAt?: string; updatedAt?: string }>;
 
 const copy = {
   en: { preview: "Preview", open: "Open skill" },
@@ -52,7 +54,7 @@ export function AgentSkillIndex({ skills, locale }: Readonly<{ skills: Skill[]; 
               onClick={() => { setSelected(index); goTo(index); }}
             >
               <span className={styles.number}>{plate(index)}</span>
-              <span className={styles.title}>{skill.displayName}</span>
+              <span className={styles.title}><CatalogRecencyBadge item={skill} locale={locale} />{skill.displayName}</span>
             </button>
           </li>
         ))}

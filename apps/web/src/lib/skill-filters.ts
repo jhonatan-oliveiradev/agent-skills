@@ -8,6 +8,8 @@ export interface SkillCatalogItem {
   readonly displayName: string;
   readonly summary: string;
   readonly primaryBenefit: string;
+  readonly publishedAt?: string;
+  readonly updatedAt?: string;
 }
 
 export interface SkillFilters {
